@@ -4,42 +4,94 @@
   {
    "box": [
     1,
-    2,
-    31,
-    19
+    1,
+    46,
+    22
    ],
    "ko": "소지",
-   "weight": "heavy"
+   "weight": "heavy",
+   "nosnap": true,
+   "gh": 21,
+   "fill": [
+    240,
+    110,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   },
   {
    "box": [
-    66,
-    2,
-    82,
-    20
+    63,
+    1,
+    84,
+    22
    ],
    "ko": "년",
-   "weight": "heavy"
+   "weight": "heavy",
+   "nosnap": true,
+   "gh": 21,
+   "fill": [
+    225,
+    238,
+    255
+   ],
+   "outline": [
+    40,
+    70,
+    140
+   ],
+   "t": 2
   },
   {
    "box": [
-    85,
-    2,
-    101,
-    20
+    88,
+    1,
+    108,
+    22
    ],
    "ko": "월",
-   "weight": "heavy"
+   "weight": "heavy",
+   "nosnap": true,
+   "gh": 21,
+   "fill": [
+    225,
+    238,
+    255
+   ],
+   "outline": [
+    40,
+    70,
+    140
+   ],
+   "t": 2
   },
   {
    "box": [
-    112,
-    2,
-    128,
-    20
+    110,
+    1,
+    130,
+    22
    ],
    "ko": "일",
-   "weight": "heavy"
+   "weight": "heavy",
+   "nosnap": true,
+   "gh": 21,
+   "fill": [
+    225,
+    238,
+    255
+   ],
+   "outline": [
+    40,
+    70,
+    140
+   ],
+   "t": 2
   },
   {
    "box": [
@@ -63,23 +115,51 @@
   },
   {
    "box": [
-    72,
-    60,
-    170,
-    83
+    66,
+    58,
+    174,
+    85
    ],
    "ko": "아메리칸 리그",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "nosnap": true,
+   "align": "center",
+   "fill": [
+    200,
+    40,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   },
   {
    "box": [
-    72,
-    89,
-    170,
-    110
+    66,
+    87,
+    174,
+    112
    ],
    "ko": "내셔널 리그",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "nosnap": true,
+   "align": "center",
+   "fill": [
+    40,
+    80,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   }
  ]
 }

@@ -9,7 +9,18 @@
     208
    ],
    "ko": "메이저리그 모드",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    60,
+    170,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   },
   {
    "box": [
@@ -19,27 +30,66 @@
     236
    ],
    "ko": "30팀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    150,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   },
   {
+   "mode": "exact",
    "box": [
     234,
-    172,
-    444,
-    208
+    176,
+    445,
+    209
    ],
    "ko": "익스팬션 모드",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    240,
+    120,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 24,
+   "background_index": 247
   },
   {
+   "mode": "exact",
    "box": [
-    256,
-    208,
-    420,
+    234,
+    209,
+    445,
     236
    ],
    "ko": "32팀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    220,
+    100,
+    10
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 20,
+   "background_index": 247
   }
  ]
 }

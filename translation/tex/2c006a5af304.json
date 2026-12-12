@@ -2,14 +2,34 @@
  "hash": "2c006a5af304",
  "items": [
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "fill": [
+    40,
+    90,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
    "box": [
-    3,
+    12,
     96,
-    125,
-    116
+    114,
+    120
+   ],
+   "base_tile": [
+    114,
+    96,
+    116,
+    120
    ],
    "ko": "펫코 파크",
-   "weight": "heavy"
+   "gh": 17
   }
  ]
 }

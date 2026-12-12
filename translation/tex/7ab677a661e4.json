@@ -9,7 +9,36 @@
     40
    ],
    "ko": "월드 베이스볼 클래식",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 2
+  },
+  {
+   "mode": "exact",
+   "box": [
+    232,
+    39,
+    400,
+    44
+   ],
+   "background_index": 0,
+   "ko": " ",
+   "nores": true,
+   "base_tile": [
+    405,
+    39,
+    407,
+    44
+   ]
   }
  ]
 }

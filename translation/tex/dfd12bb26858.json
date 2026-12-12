@@ -2,14 +2,34 @@
  "hash": "dfd12bb26858",
  "items": [
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "fill": [
+    40,
+    90,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
    "box": [
     24,
-    97,
-    104,
-    116
+    96,
+    106,
+    120
+   ],
+   "base_tile": [
+    108,
+    96,
+    110,
+    120
    ],
    "ko": "PNC 파크",
-   "weight": "heavy"
+   "gh": 17
   }
  ]
 }

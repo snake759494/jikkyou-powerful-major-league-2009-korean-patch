@@ -1,15 +1,1 @@
-{
- "hash": "fa5cc305c4cd",
- "items": [
-  {
-   "box": [
-    77,
-    3,
-    141,
-    29
-   ],
-   "ko": "삿포로",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"fa5cc305c4cd","items":[{"mode":"exact","box":[77,1,143,30],"background_index":0,"text_box":[77,3,143,26],"ko":"삿포로","weight":"heavy","fill":[40,140,40],"outline":[255,255,255],"t":2,"pad":1}]}

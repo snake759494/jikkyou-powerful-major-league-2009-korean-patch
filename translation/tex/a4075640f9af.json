@@ -2,14 +2,34 @@
  "hash": "a4075640f9af",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    9,
+    7,
     5,
-    53,
+    56,
+    19
+   ],
+   "base_tile": [
+    7,
+    5,
+    8,
     19
    ],
    "ko": "부러졌다!",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 1,
+   "pad": 1,
+   "gh": 12
   }
  ]
 }

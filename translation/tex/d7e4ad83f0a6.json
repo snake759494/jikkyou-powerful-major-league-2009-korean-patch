@@ -3,43 +3,103 @@
  "items": [
   {
    "box": [
-    6,
-    1,
-    59,
-    17
+    4,
+    0,
+    61,
+    18
    ],
    "ko": "스타터",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    30,
+    30
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 15
   },
   {
    "box": [
-    2,
-    20,
-    62,
-    36
+    1,
+    19,
+    64,
+    37
    ],
    "ko": "스윙맨",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    30,
+    30
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 15
   },
   {
    "box": [
-    12,
-    39,
-    52,
-    55
+    10,
+    38,
+    54,
+    56
    ],
    "ko": "릴리프",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    30,
+    30
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 15
   },
   {
    "box": [
-    7,
-    57,
+    5,
     56,
-    74
+    58,
+    75
    ],
    "ko": "클로저",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    30,
+    30
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 15
   }
  ]
 }

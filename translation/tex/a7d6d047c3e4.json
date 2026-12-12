@@ -3,443 +3,1059 @@
  "items": [
   {
    "box": [
-    3,
+    2,
     1,
-    46,
+    141,
     23
    ],
    "ko": "기자",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    4,
+    2,
     25,
-    61,
+    141,
     47
    ],
    "ko": "아가씨",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    3,
+    2,
     49,
-    46,
+    141,
     71
    ],
    "ko": "의사",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    3,
+    2,
     73,
-    87,
+    141,
     95
    ],
    "ko": "농구 선수",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    4,
+    2,
     97,
-    121,
+    141,
     119
    ],
    "ko": "요리 누나",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    3,
-    122,
-    103,
-    142
+    2,
+    121,
+    141,
+    143
    ],
    "ko": "웨이트리스",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    3,
-    146,
-    48,
+    2,
+    145,
+    141,
     167
    ],
    "ko": "장인",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    3,
-    170,
-    98,
-    190
+    2,
+    169,
+    141,
+    191
    ],
    "ko": "세일즈맨",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    4,
-    194,
-    61,
+    2,
+    193,
+    141,
     215
    ],
    "ko": "대리인",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    3,
-    218,
-    78,
+    2,
+    217,
+    141,
     239
    ],
    "ko": "MLB 감독",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    3,
-    242,
-    89,
-    262
+    2,
+    241,
+    141,
+    263
    ],
    "ko": "MLB 코치",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    3,
+    2,
     313,
-    81,
+    141,
     335
    ],
    "ko": "AAA 감독",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    3,
-    338,
-    92,
-    358
+    2,
+    337,
+    141,
+    359
    ],
    "ko": "AAA 코치",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    146,
+    143,
     1,
-    189,
+    284,
     23
    ],
    "ko": "투수",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    145,
+    143,
     25,
-    189,
+    284,
     47
    ],
    "ko": "포수",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    146,
+    143,
     49,
-    203,
+    284,
     71
    ],
    "ko": "1루수",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    146,
+    143,
     73,
-    203,
+    284,
     95
    ],
    "ko": "2루수",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    145,
+    143,
     97,
-    203,
+    284,
     119
    ],
    "ko": "3루수",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    145,
+    143,
     121,
-    203,
+    284,
     143
    ],
    "ko": "유격수",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    146,
+    143,
     145,
-    203,
+    284,
     167
    ],
    "ko": "좌익수",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    145,
+    143,
     169,
-    202,
+    284,
     191
    ],
    "ko": "중견수",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    145,
+    143,
     193,
-    203,
+    284,
     215
    ],
    "ko": "우익수",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    145,
+    143,
     218,
-    224,
+    284,
     240
    ],
    "ko": "피처",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    145,
-    243,
+    143,
     242,
+    284,
     264
    ],
    "ko": "캐처",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    145,
-    267,
-    265,
+    143,
+    266,
+    284,
     288
    ],
    "ko": "퍼스트 베이스맨",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    146,
-    291,
-    265,
-    311
+    143,
+    290,
+    284,
+    312
    ],
    "ko": "세컨드 베이스맨",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    146,
-    315,
-    260,
-    335
+    143,
+    314,
+    284,
+    336
    ],
    "ko": "서드 베이스맨",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    145,
+    143,
     338,
-    265,
+    284,
     360
    ],
    "ko": "쇼트스톱",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    145,
+    143,
     362,
-    266,
+    284,
     384
    ],
    "ko": "레프트 필더",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    146,
+    143,
     386,
-    270,
+    284,
     408
    ],
    "ko": "센터 필더",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    145,
+    143,
     410,
-    267,
+    284,
     432
    ],
    "ko": "라이트 필더",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    288,
+    286,
     1,
-    307,
+    440,
     23
    ],
    "ko": "아내",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    288,
-    26,
-    331,
+    286,
+    25,
+    440,
     47
    ],
    "ko": "장남",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    287,
-    50,
-    331,
+    286,
+    49,
+    440,
     71
    ],
    "ko": "차남",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    287,
-    74,
-    331,
+    286,
+    73,
+    440,
     95
    ],
    "ko": "삼남",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    288,
-    98,
-    331,
+    286,
+    97,
+    440,
     119
    ],
    "ko": "사남",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    287,
-    122,
-    331,
+    286,
+    121,
+    440,
     143
    ],
    "ko": "오남",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    288,
-    146,
-    332,
+    286,
+    145,
+    440,
     167
    ],
    "ko": "장녀",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    287,
-    170,
-    332,
+    286,
+    169,
+    440,
     191
    ],
    "ko": "차녀",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    287,
-    194,
-    332,
+    286,
+    193,
+    440,
     215
    ],
    "ko": "삼녀",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    288,
-    218,
-    332,
+    286,
+    217,
+    440,
     239
    ],
    "ko": "사녀",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    287,
-    242,
-    332,
+    286,
+    241,
+    440,
     263
    ],
    "ko": "오녀",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    288,
-    266,
-    361,
-    286
+    286,
+    265,
+    440,
+    287
    ],
    "ko": "트레이너",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    287,
+    286,
     289,
-    412,
+    440,
     311
    ],
    "ko": "음악 프로듀서",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [

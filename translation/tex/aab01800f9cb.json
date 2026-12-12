@@ -2,114 +2,302 @@
  "hash": "aab01800f9cb",
  "items": [
   {
+   "mode": "exact",
    "box": [
     30,
-    2,
-    130,
+    0,
+    136,
+    4
+   ],
+   "background_index": 37,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    30,
+    28,
+    136,
+    32
+   ],
+   "base_tile": [
+    8,
+    28,
+    26,
+    32
+   ],
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    30,
+    4,
+    136,
+    28
+   ],
+   "base_tile": [
+    8,
+    4,
+    26,
     28
    ],
    "ko": "팀 이력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    20,
+    110,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 19,
+   "pad": 0,
+   "align": "center"
   },
   {
    "box": [
-    88,
-    33,
-    108,
+    78,
+    31,
+    107,
     62
    ],
    "ko": "년",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    190
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    195,
-    33,
-    218,
+    191,
+    31,
+    221,
     62
    ],
    "ko": "년",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    190
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    88,
-    67,
-    108,
+    78,
+    65,
+    107,
     96
    ],
    "ko": "년",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    190
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    195,
-    67,
-    218,
+    191,
+    65,
+    221,
     96
    ],
    "ko": "년",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    190
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    88,
-    101,
-    108,
+    78,
+    99,
+    107,
     130
    ],
    "ko": "년",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    190
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    195,
-    101,
-    218,
+    191,
+    99,
+    221,
     130
    ],
    "ko": "년",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    190
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    88,
-    135,
-    108,
+    78,
+    133,
+    107,
     164
    ],
    "ko": "년",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    190
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    195,
-    135,
-    218,
+    191,
+    133,
+    221,
     164
    ],
    "ko": "년",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    190
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    88,
-    169,
-    108,
+    78,
+    167,
+    107,
     198
    ],
    "ko": "년",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    190
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    195,
-    169,
-    218,
+    191,
+    167,
+    221,
     198
    ],
    "ko": "년",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    190
+   ],
+   "t": 2,
+   "align": "center"
   }
  ]
 }

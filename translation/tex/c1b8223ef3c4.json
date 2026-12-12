@@ -3,53 +3,123 @@
  "items": [
   {
    "box": [
-    6,
-    3,
-    90,
-    23
+    2,
+    1,
+    96,
+    25
    ],
    "ko": "에러 제거",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    250,
+    180,
+    210
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    12,
-    26,
-    84,
-    47
+    2,
+    25,
+    96,
+    48
    ],
    "ko": "삼진 제거",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    250,
+    180,
+    210
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    6,
+    2,
     48,
-    94,
-    70
+    96,
+    71
    ],
    "ko": "드롭 커브",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    250,
+    180,
+    210
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    6,
-    72,
-    90,
-    94
+    2,
+    71,
+    96,
+    95
    ],
    "ko": "S슬라이더",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    250,
+    180,
+    210
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    12,
+    2,
+    95,
     96,
-    85,
-    117
+    119
    ],
    "ko": "슬러브",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    250,
+    180,
+    210
+   ],
+   "t": 2,
+   "gh": 17
   }
  ]
 }

@@ -9,17 +9,43 @@
     65
    ],
    "ko": "투런",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    210,
+    80
+   ],
+   "outline": [
+    80,
+    20,
+    10
+   ],
+   "t": 3,
+   "gh": 50,
+   "align": "center"
   },
   {
    "box": [
-    116,
+    113,
     2,
-    228,
+    236,
     65
    ],
    "ko": "스리런",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    210,
+    80
+   ],
+   "outline": [
+    80,
+    20,
+    10
+   ],
+   "t": 3,
+   "gh": 50,
+   "align": "center"
   },
   {
    "box": [
@@ -29,7 +55,20 @@
     65
    ],
    "ko": "만루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    210,
+    80
+   ],
+   "outline": [
+    80,
+    20,
+    10
+   ],
+   "t": 3,
+   "gh": 50,
+   "align": "center"
   },
   {
    "box": [
@@ -39,7 +78,20 @@
     66
    ],
    "ko": "역전",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    210,
+    80
+   ],
+   "outline": [
+    80,
+    20,
+    10
+   ],
+   "t": 3,
+   "gh": 50,
+   "align": "center"
   },
   {
    "box": [
@@ -49,7 +101,20 @@
     133
    ],
    "ko": "대타",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    210,
+    80
+   ],
+   "outline": [
+    80,
+    20,
+    10
+   ],
+   "t": 3,
+   "gh": 50,
+   "align": "center"
   },
   {
    "box": [
@@ -59,7 +124,20 @@
     134
    ],
    "ko": "장외",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    210,
+    80
+   ],
+   "outline": [
+    80,
+    20,
+    10
+   ],
+   "t": 3,
+   "gh": 50,
+   "align": "center"
   },
   {
    "box": [
@@ -69,7 +147,20 @@
     132
    ],
    "ko": "끝내기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    210,
+    80
+   ],
+   "outline": [
+    80,
+    20,
+    10
+   ],
+   "t": 3,
+   "gh": 50,
+   "align": "center"
   },
   {
    "box": [
@@ -79,7 +170,20 @@
     199
    ],
    "ko": "홈런",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    210,
+    80
+   ],
+   "outline": [
+    80,
+    20,
+    10
+   ],
+   "t": 3,
+   "gh": 50,
+   "align": "center"
   },
   {
    "box": [
@@ -89,7 +193,20 @@
     201
    ],
    "ko": "2연속",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    210,
+    80
+   ],
+   "outline": [
+    80,
+    20,
+    10
+   ],
+   "t": 3,
+   "gh": 50,
+   "align": "center"
   },
   {
    "box": [
@@ -99,7 +216,20 @@
     270
    ],
    "ko": "3연속",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    210,
+    80
+   ],
+   "outline": [
+    80,
+    20,
+    10
+   ],
+   "t": 3,
+   "gh": 50,
+   "align": "center"
   }
  ]
 }

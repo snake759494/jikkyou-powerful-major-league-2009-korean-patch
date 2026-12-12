@@ -3,243 +3,723 @@
  "items": [
   {
    "box": [
-    2,
-    2,
-    146,
-    30
+    6,
+    5,
+    143,
+    28
    ],
    "ko": "선수 성적 랭킹",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    154,
+    6,
+    156,
+    27
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    56,
+    60
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    150,
-    2,
-    294,
-    30
+    154,
+    5,
+    291,
+    28
    ],
    "ko": "메모리얼",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    154,
+    6,
+    156,
+    27
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    56,
+    60
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    298,
-    2,
-    442,
-    30
+    302,
+    5,
+    439,
+    28
    ],
    "ko": "팀 성적 랭킹",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    154,
+    6,
+    156,
+    27
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    56,
+    60
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    2,
-    33,
-    146,
-    61
+    6,
+    36,
+    143,
+    59
    ],
    "ko": "팀 기록",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    6,
+    37,
+    8,
+    58
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    56,
+    60
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    150,
-    33,
-    294,
-    61
+    154,
+    36,
+    291,
+    59
    ],
    "ko": "순위표",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    154,
+    37,
+    156,
+    58
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    56,
+    60
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    298,
-    33,
-    442,
-    61
+    302,
+    36,
+    439,
+    59
    ],
    "ko": "대전표",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    302,
+    37,
+    304,
+    58
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    56,
+    60
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    2,
-    64,
-    146,
-    92
+    6,
+    67,
+    143,
+    90
    ],
    "ko": "포스트시즌",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    6,
+    68,
+    8,
+    89
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    56,
+    60
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    150,
-    64,
-    294,
-    92
+    154,
+    67,
+    291,
+    90
    ],
    "ko": "선수 목록",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    154,
+    68,
+    156,
+    89
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    56,
+    60
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    298,
-    64,
-    442,
-    92
+    302,
+    67,
+    439,
+    90
    ],
    "ko": "트랜잭션",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    302,
+    68,
+    304,
+    89
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    56,
+    60
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    2,
-    95,
-    146,
-    123
+    6,
+    98,
+    143,
+    121
    ],
    "ko": "선수 통산 성적 랭킹",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    154,
+    99,
+    156,
+    120
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    44,
+    57,
+    33
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    150,
-    95,
-    294,
-    123
+    154,
+    98,
+    291,
+    121
    ],
    "ko": "팀 통산 기록",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    154,
+    99,
+    156,
+    120
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    44,
+    57,
+    33
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    298,
-    95,
-    442,
-    123
+    302,
+    98,
+    439,
+    121
    ],
    "ko": "팀 이력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    302,
+    99,
+    304,
+    120
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    44,
+    57,
+    33
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    2,
-    126,
-    146,
-    154
+    6,
+    129,
+    143,
+    152
    ],
    "ko": "역대 시즌 기록",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    154,
+    99,
+    156,
+    120
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    44,
+    57,
+    33
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    150,
-    126,
-    294,
-    154
+    154,
+    129,
+    291,
+    152
    ],
    "ko": "역대 통산 기록",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    154,
+    130,
+    156,
+    151
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    44,
+    57,
+    33
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    298,
-    126,
-    442,
-    154
+    302,
+    129,
+    439,
+    152
    ],
    "ko": "주간 MVP",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    302,
+    130,
+    304,
+    151
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    62,
+    54,
+    31
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    2,
-    157,
-    146,
-    185
+    6,
+    160,
+    143,
+    183
    ],
    "ko": "월간 MVP",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    6,
+    161,
+    8,
+    182
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    62,
+    54,
+    31
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    150,
-    157,
-    294,
-    185
+    154,
+    160,
+    291,
+    183
    ],
    "ko": "개인 타이틀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    302,
+    130,
+    304,
+    151
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    62,
+    54,
+    31
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    298,
-    157,
-    442,
-    185
+    302,
+    160,
+    439,
+    183
    ],
    "ko": "어워드",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    302,
+    161,
+    304,
+    182
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    62,
+    54,
+    31
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    2,
-    188,
-    146,
-    216
+    6,
+    191,
+    143,
+    214
    ],
    "ko": "기념실",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    6,
+    192,
+    8,
+    213
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    62,
+    54,
+    31
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    150,
-    188,
-    294,
-    216
+    154,
+    191,
+    291,
+    214
    ],
    "ko": "올스타 팬 투표",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    302,
+    130,
+    304,
+    151
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    62,
+    54,
+    31
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    298,
-    188,
-    442,
-    216
+    302,
+    191,
+    439,
+    214
    ],
    "ko": "올스타 감독 추천",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    302,
+    130,
+    304,
+    151
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    62,
+    54,
+    31
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    2,
-    219,
-    146,
-    247
+    6,
+    222,
+    143,
+    245
    ],
    "ko": "역대 시즌 기록",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    154,
+    6,
+    156,
+    27
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    56,
+    60
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    150,
-    219,
-    294,
-    247
+    154,
+    222,
+    291,
+    245
    ],
    "ko": "드래프트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    154,
+    223,
+    156,
+    244
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    56,
+    60
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
-    298,
-    219,
-    442,
-    247
+    302,
+    222,
+    439,
+    245
    ],
    "ko": "팀 데이터",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    302,
+    223,
+    304,
+    244
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    56,
+    60
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center"
   }
  ]
 }

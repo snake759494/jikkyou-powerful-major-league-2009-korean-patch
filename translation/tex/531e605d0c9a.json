@@ -43,73 +43,185 @@
   },
   {
    "box": [
-    333,
-    5,
-    357,
-    23
+    332,
+    3,
+    370,
+    27
    ],
    "ko": "피로",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 16,
+   "t": 2,
+   "pad": 0,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    120,
+    40,
+    160
+   ]
   },
   {
    "box": [
-    333,
-    31,
-    357,
-    47
+    332,
+    29,
+    370,
+    51
    ],
    "ko": "체력",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 16,
+   "t": 2,
+   "pad": 0,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    80,
+    160
+   ]
   },
   {
    "box": [
-    10,
+    8,
     46,
     52,
-    66
+    64
    ],
    "ko": "배트",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 11,
+   "t": 2,
+   "pad": 0,
+   "align": "center",
+   "fill": [
+    110,
+    70,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ]
   },
   {
    "box": [
-    73,
+    70,
     46,
-    117,
-    66
+    118,
+    64
    ],
    "ko": "글러브",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 11,
+   "t": 2,
+   "pad": 0,
+   "align": "center",
+   "fill": [
+    110,
+    70,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ]
   },
   {
    "box": [
-    133,
-    47,
-    180,
-    63
+    132,
+    46,
+    182,
+    64
    ],
    "ko": "스파이크",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 11,
+   "t": 2,
+   "pad": 0,
+   "align": "center",
+   "fill": [
+    110,
+    70,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ]
   },
   {
    "box": [
-    190,
-    47,
-    252,
-    63
+    189,
+    46,
+    255,
+    64
    ],
    "ko": "손목밴드 좌",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 11,
+   "t": 2,
+   "pad": 0,
+   "align": "center",
+   "fill": [
+    110,
+    70,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ]
   },
   {
    "box": [
-    256,
-    47,
-    318,
-    63
+    255,
+    46,
+    322,
+    64
    ],
    "ko": "손목밴드 우",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 11,
+   "t": 2,
+   "pad": 0,
+   "align": "center",
+   "fill": [
+    110,
+    70,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ]
   },
   {
    "box": [

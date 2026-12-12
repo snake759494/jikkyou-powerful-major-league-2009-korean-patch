@@ -63,63 +63,147 @@
   },
   {
    "box": [
-    3,
-    68,
-    68,
-    98
+    8,
+    75,
+    62,
+    96
    ],
    "ko": "투수1",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 125,
+   "fill": [
+    200,
+    130,
+    200
+   ],
+   "outline": [
+    81,
+    1,
+    63
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    72,
-    68,
-    136,
-    98
+    76,
+    75,
+    130,
+    96
    ],
    "ko": "투수2",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 125,
+   "fill": [
+    170,
+    140,
+    210
+   ],
+   "outline": [
+    60,
+    20,
+    100
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    140,
-    68,
-    206,
-    98
+    144,
+    75,
+    200,
+    96
    ],
    "ko": "타격",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 125,
+   "fill": [
+    130,
+    150,
+    220
+   ],
+   "outline": [
+    10,
+    30,
+    90
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    3,
-    100,
-    68,
-    130
+    8,
+    108,
+    62,
+    129
    ],
    "ko": "야수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 125,
+   "fill": [
+    150,
+    200,
+    120
+   ],
+   "outline": [
+    30,
+    70,
+    10
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    72,
-    100,
-    136,
-    130
+    76,
+    108,
+    130,
+    129
    ],
    "ko": "기타",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 125,
+   "fill": [
+    210,
+    180,
+    110
+   ],
+   "outline": [
+    90,
+    60,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    140,
-    100,
-    206,
-    130
+    144,
+    108,
+    200,
+    129
    ],
    "ko": "변화구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 125,
+   "fill": [
+    230,
+    150,
+    110
+   ],
+   "outline": [
+    100,
+    30,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [

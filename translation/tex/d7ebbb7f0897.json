@@ -1,25 +1,7 @@
 {
  "hash": "d7ebbb7f0897",
  "items": [
-  {
-   "box": [
-    62,
-    10,
-    195,
-    40
-   ],
-   "ko": "주간 MVP",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    42,
-    60,
-    150,
-    90
-   ],
-   "ko": "월간 MVP",
-   "weight": "heavy"
-  }
+  {"mode":"exact","box":[62,7,198,44],"base_tile":[205,7,215,44],"ko":"주간 MVP","weight":"heavy","fill":[255,255,255],"outline":[80,80,80],"t":1.5,"pad":2},
+  {"mode":"exact","box":[40,57,156,94],"base_tile":[200,57,210,94],"ko":"월간 MVP","weight":"heavy","fill":[255,255,255],"outline":[80,80,80],"t":1.5,"pad":2}
  ]
 }

@@ -1,35 +1,5 @@
-{
- "hash": "aa7970a4b02d",
- "items": [
-  {
-   "box": [
-    5,
-    5,
-    93,
-    23
-   ],
-   "ko": "빈칸",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    5,
-    34,
-    93,
-    52
-   ],
-   "ko": "빈칸",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    5,
-    172,
-    93,
-    190
-   ],
-   "ko": "빈칸",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"aa7970a4b02d","items":[
+{"mode":"exact","box":[20,3,80,24],"base_tile":[10,3,11,24],"ko":"빈칸","weight":"heavy","align":"center","fill":[255,255,255],"outline":[180,30,40],"t":2,"gh":17},
+{"mode":"exact","box":[20,31,80,52],"base_tile":[10,31,11,52],"ko":"빈칸","weight":"heavy","align":"center","fill":[255,255,255],"outline":[190,100,20],"t":2,"gh":17},
+{"mode":"exact","box":[20,171,80,193],"base_tile":[10,171,11,193],"ko":"빈칸","weight":"heavy","align":"center","fill":[255,255,255],"outline":[90,90,90],"t":2,"gh":17}
+]}

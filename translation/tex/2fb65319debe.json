@@ -3,133 +3,447 @@
  "items": [
   {
    "box": [
+    9,
+    38,
+    96,
+    66
+   ],
+   "ko": "내야A",
+   "weight": "heavy",
+   "obox": [
     5,
     38,
     100,
     66
    ],
-   "ko": "내야A",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    90,
+    38,
+    92,
+    66
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    89,
+    81,
+    57
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
+    9,
+    72,
+    96,
+    101
+   ],
+   "ko": "내야B",
+   "weight": "heavy",
+   "obox": [
     5,
     72,
     100,
     101
    ],
-   "ko": "내야B",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    90,
+    72,
+    92,
+    101
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    89,
+    84,
+    68
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
+    9,
+    107,
+    96,
+    136
+   ],
+   "ko": "외야A",
+   "weight": "heavy",
+   "obox": [
     5,
     107,
     100,
     136
    ],
-   "ko": "외야A",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    90,
+    107,
+    92,
+    136
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    73,
+    84,
+    60
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
+    9,
+    142,
+    96,
+    171
+   ],
+   "ko": "외야B",
+   "weight": "heavy",
+   "obox": [
     5,
     142,
     100,
     171
    ],
-   "ko": "외야B",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    90,
+    142,
+    92,
+    171
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    73,
+    84,
+    60
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    5,
-    177,
-    100,
-    206
+    8,
+    179,
+    97,
+    204
    ],
    "ko": "취소",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    40,
+    120
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17,
+   "mode": "plate"
   },
   {
    "box": [
+    9,
+    212,
+    96,
+    241
+   ],
+   "ko": "1루수",
+   "weight": "heavy",
+   "obox": [
     5,
     212,
     100,
     241
    ],
-   "ko": "1루수",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    90,
+    212,
+    92,
+    241
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    89,
+    84,
+    68
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
+    114,
+    3,
+    201,
+    33
+   ],
+   "ko": "2루수",
+   "weight": "heavy",
+   "obox": [
     110,
     3,
     205,
     33
    ],
-   "ko": "2루수",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    195,
+    3,
+    197,
+    33
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    89,
+    78,
+    46
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
+    114,
+    38,
+    201,
+    66
+   ],
+   "ko": "3루수",
+   "weight": "heavy",
+   "obox": [
     110,
     38,
     205,
     66
    ],
-   "ko": "3루수",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    195,
+    38,
+    197,
+    66
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    89,
+    81,
+    57
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
+    114,
+    72,
+    201,
+    101
+   ],
+   "ko": "유격수",
+   "weight": "heavy",
+   "obox": [
     110,
     72,
     205,
     101
    ],
-   "ko": "유격수",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    195,
+    72,
+    197,
+    101
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    89,
+    84,
+    68
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    110,
-    107,
-    205,
-    136
+    113,
+    109,
+    202,
+    134
    ],
    "ko": "기본",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    40,
+    120
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17,
+   "mode": "plate"
   },
   {
    "box": [
+    114,
+    142,
+    201,
+    171
+   ],
+   "ko": "좌익수",
+   "weight": "heavy",
+   "obox": [
     110,
     142,
     205,
     171
    ],
-   "ko": "좌익수",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    195,
+    142,
+    197,
+    171
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    73,
+    84,
+    60
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
+    114,
+    177,
+    201,
+    206
+   ],
+   "ko": "중견수",
+   "weight": "heavy",
+   "obox": [
     110,
     177,
     205,
     206
    ],
-   "ko": "중견수",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    195,
+    177,
+    197,
+    206
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    73,
+    84,
+    60
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
+    114,
+    212,
+    201,
+    241
+   ],
+   "ko": "우익수",
+   "weight": "heavy",
+   "obox": [
     110,
     212,
     205,
     241
    ],
-   "ko": "우익수",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    195,
+    212,
+    197,
+    241
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    73,
+    84,
+    60
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   }
  ]
 }

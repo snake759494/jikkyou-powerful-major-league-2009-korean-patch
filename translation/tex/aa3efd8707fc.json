@@ -63,113 +63,267 @@
   },
   {
    "box": [
-    88,
-    40,
-    152,
-    60
+    84,
+    37,
+    160,
+    63
    ],
    "ko": "구장",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 3,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    110,
+    210
+   ],
+   "t": 2,
+   "gh": 19
   },
   {
    "box": [
-    175,
-    40,
-    222,
-    60
+    172,
+    37,
+    226,
+    63
    ],
    "ko": "순위",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 3,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    110,
+    210
+   ],
+   "t": 2,
+   "gh": 19
   },
   {
    "box": [
-    82,
-    72,
-    163,
-    95
+    80,
+    69,
+    166,
+    98
    ],
    "ko": "홈런 수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 3,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    110,
+    210
+   ],
+   "t": 2,
+   "gh": 19
   },
   {
    "box": [
-    172,
-    72,
-    250,
-    95
+    170,
+    69,
+    254,
+    98
    ],
    "ko": "홈런 수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 3,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    110,
+    210
+   ],
+   "t": 2,
+   "gh": 19
   },
   {
    "box": [
-    82,
-    105,
-    160,
-    127
+    80,
+    103,
+    164,
+    131
    ],
    "ko": "포인트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 3,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    110,
+    210
+   ],
+   "t": 2,
+   "gh": 19
   },
   {
    "box": [
-    172,
-    105,
-    222,
-    127
+    170,
+    103,
+    240,
+    131
    ],
    "ko": "비거리",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 3,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    110,
+    210
+   ],
+   "t": 2,
+   "gh": 19
   },
   {
    "box": [
-    85,
-    138,
-    150,
-    160
+    82,
+    136,
+    154,
+    164
    ],
    "ko": "선수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 3,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    110,
+    210
+   ],
+   "t": 2,
+   "gh": 19
   },
   {
    "box": [
-    172,
-    138,
-    250,
-    160
+    170,
+    136,
+    254,
+    164
    ],
    "ko": "포인트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 3,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    110,
+    210
+   ],
+   "t": 2,
+   "gh": 19
   },
   {
    "box": [
-    172,
     170,
-    238,
-    192
+    168,
+    242,
+    196
    ],
    "ko": "선수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 3,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    110,
+    210
+   ],
+   "t": 2,
+   "gh": 19
   },
   {
    "box": [
-    7,
-    235,
-    25,
-    253
+    5,
+    230,
+    28,
+    256
    ],
    "ko": "위",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 3,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    110,
+    210
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    47,
-    235,
-    63,
-    253
+    46,
+    230,
+    71,
+    256
    ],
    "ko": "개",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 3,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    110,
+    210
+   ],
+   "t": 2,
+   "gh": 17
   }
  ]
 }

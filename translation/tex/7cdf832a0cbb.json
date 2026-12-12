@@ -2,164 +2,484 @@
  "hash": "7cdf832a0cbb",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    62,
-    397,
-    130,
-    417
+    57,
+    398,
+    123,
+    418
    ],
+   "background_index": 0,
    "ko": "년도 성적",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    140,
-    397,
-    246,
-    417
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "메이저 통산 성적",
-   "weight": "xbold"
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "left",
+   "text_box": [
+    58,
+    400,
+    119,
+    416
+   ]
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    421,
-    73,
+    123,
+    398,
+    250,
+    418
+   ],
+   "background_index": 0,
+   "ko": "메이저 통산 성적",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "left",
+   "text_box": [
+    124,
+    400,
+    249,
+    416
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    420,
+    75,
     441
    ],
+   "background_index": 0,
    "ko": "포지션",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    140,
-    420,
-    184,
-    440
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "방어율",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    206,
-    421,
-    237,
-    440
-   ],
-   "ko": "타율",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    2,
-    443,
-    50,
-    463
-   ],
-   "ko": "출생지",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    54,
-    443,
-    121,
-    463
-   ],
-   "ko": "생년월일",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    139,
-    443,
-    184,
-    463
-   ],
-   "ko": "탈삼진",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    1,
-    465,
-    68,
-    485
-   ],
-   "ko": "신장/체중",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    72,
-    465,
-    109,
-    485
-   ],
-   "ko": "애칭",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    139,
-    466,
-    185,
-    485
-   ],
-   "ko": "승-패",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    207,
-    466,
-    238,
-    485
-   ],
-   "ko": "타점",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    1,
-    486,
+   "outline": [
     40,
-    507
+    40,
+    90
    ],
-   "ko": "투타",
-   "weight": "xbold"
+   "t": 1,
+   "align": "left",
+   "text_box": [
+    2,
+    422,
+    74,
+    439
+   ]
   },
   {
+   "mode": "exact",
    "box": [
-    80,
-    486,
-    128,
-    507
+    138,
+    420,
+    186,
+    441
    ],
-   "ko": "데뷔",
-   "weight": "xbold"
-  },
-  {
-   "box": [
+   "background_index": 0,
+   "ko": "방어율",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
     139,
-    486,
+    422,
     185,
-    507
-   ],
-   "ko": "세이브",
-   "weight": "xbold"
+    439
+   ]
   },
   {
+   "mode": "exact",
    "box": [
+    204,
+    420,
+    240,
+    441
+   ],
+   "background_index": 0,
+   "ko": "타율",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
     205,
-    487,
+    422,
+    239,
+    439
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    442,
+    62,
+    463
+   ],
+   "background_index": 0,
+   "ko": "출생지",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "left",
+   "text_box": [
+    2,
+    444,
+    61,
+    461
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    62,
+    442,
+    122,
+    463
+   ],
+   "background_index": 0,
+   "ko": "생년월일",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "left",
+   "text_box": [
+    63,
+    444,
+    121,
+    461
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    138,
+    442,
+    186,
+    463
+   ],
+   "background_index": 0,
+   "ko": "탈삼진",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
+    139,
+    444,
+    185,
+    461
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    464,
+    70,
+    485
+   ],
+   "background_index": 0,
+   "ko": "신장/체중",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "left",
+   "text_box": [
+    2,
+    466,
+    69,
+    483
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    70,
+    464,
+    122,
+    485
+   ],
+   "background_index": 0,
+   "ko": "애칭",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "left",
+   "text_box": [
+    71,
+    466,
+    121,
+    483
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    138,
+    464,
+    186,
+    485
+   ],
+   "background_index": 0,
+   "ko": "승-패",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
+    139,
+    466,
+    185,
+    483
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    204,
+    464,
+    240,
+    485
+   ],
+   "background_index": 0,
+   "ko": "타점",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
+    205,
+    466,
+    239,
+    483
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    486,
+    44,
+    508
+   ],
+   "background_index": 0,
+   "ko": "투타",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "left",
+   "text_box": [
+    2,
+    488,
+    43,
+    506
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    48,
+    486,
+    132,
+    508
+   ],
+   "background_index": 0,
+   "ko": "MLB 데뷔",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "left",
+   "text_box": [
+    49,
+    488,
+    131,
+    506
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    138,
+    486,
+    186,
+    508
+   ],
+   "background_index": 0,
+   "ko": "세이브",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
+    139,
+    488,
+    185,
+    506
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    204,
+    486,
+    240,
+    508
+   ],
+   "background_index": 0,
+   "ko": "도루",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
+    205,
+    488,
     239,
     506
-   ],
-   "ko": "도루",
-   "weight": "xbold"
+   ]
   }
  ]
 }

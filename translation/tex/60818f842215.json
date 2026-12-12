@@ -2,14 +2,65 @@
  "hash": "60818f842215",
  "items": [
   {
+   "mode": "exact",
    "box": [
     8,
-    97,
-    122,
-    116
+    108,
+    121,
+    110
+   ],
+   "background_index": 36,
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    110,
+    128,
+    124
+   ],
+   "background_index": 0,
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    8,
+    94,
+    121,
+    108
+   ],
+   "base_tile": [
+    8,
+    84,
+    121,
+    94
+   ],
+   "text_box": [
+    8,
+    94,
+    121,
+    108
    ],
    "ko": "다저 스타디움",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    90,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 13,
+   "nores": true,
+   "pad": 0
   }
  ]
 }

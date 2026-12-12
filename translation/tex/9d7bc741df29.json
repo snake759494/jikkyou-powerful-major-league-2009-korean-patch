@@ -2,34 +2,94 @@
  "hash": "9d7bc741df29",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    98,
-    125,
+    99,
+    126,
     128,
-    150
+    151
+   ],
+   "base_tile": [
+    7,
+    226,
+    9,
+    251
    ],
    "ko": "소",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    150,
+    50,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 19
   },
   {
+   "mode": "exact",
    "box": [
-    83,
-    158,
+    88,
+    161,
     128,
-    183
+    186
+   ],
+   "base_tile": [
+    7,
+    226,
+    9,
+    251
    ],
    "ko": "취",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    150,
+    50,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "right",
+   "gh": 19
   },
   {
+   "mode": "exact",
    "box": [
-    5,
-    225,
-    77,
-    247
+    11,
+    226,
+    72,
+    251
+   ],
+   "base_tile": [
+    7,
+    226,
+    9,
+    251
    ],
    "ko": "삽입",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    150,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 19
   }
  ]
 }

@@ -12,94 +12,269 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
    "box": [
-    27,
+    22,
+    28,
+    121,
+    51
+   ],
+   "background_index": 231,
+   "text_box": [
+    24,
     30,
-    122,
-    50
+    120,
+    48
    ],
    "ko": "전 주자 귀루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "right",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 2,
+   "gh": 16
   },
   {
+   "mode": "exact",
    "box": [
-    27,
-    55,
-    122,
-    75
+    22,
+    54,
+    121,
+    73
+   ],
+   "background_index": 231,
+   "text_box": [
+    24,
+    54,
+    120,
+    72
    ],
    "ko": "개별 귀루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "right",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 2,
+   "gh": 16
   },
   {
+   "mode": "exact",
    "box": [
-    27,
-    78,
-    122,
-    96
+    22,
+    76,
+    121,
+    97
+   ],
+   "background_index": 231,
+   "text_box": [
+    24,
+    77,
+    120,
+    95
    ],
    "ko": "전 주자 도루·진루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "right",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 2,
+   "gh": 16
   },
   {
+   "mode": "exact",
    "box": [
-    27,
+    22,
     100,
-    122,
+    121,
+    119
+   ],
+   "background_index": 231,
+   "text_box": [
+    24,
+    100,
+    120,
     118
    ],
    "ko": "개별 도루·진루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "right",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 2,
+   "gh": 16
   },
   {
+   "mode": "exact",
    "box": [
-    27,
+    22,
     122,
-    115,
-    142
+    121,
+    143
+   ],
+   "background_index": 231,
+   "text_box": [
+    24,
+    123,
+    120,
+    141
    ],
    "ko": "주자 정지",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "right",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 2,
+   "gh": 16
   },
   {
+   "mode": "exact",
    "box": [
     50,
-    152,
-    80,
-    168
+    151,
+    86,
+    169
    ],
+   "background_index": 0,
    "ko": "1루",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 16,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
     50,
-    170,
-    85,
-    186
+    169,
+    86,
+    187
    ],
+   "background_index": 0,
    "ko": "2루",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 16,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
     50,
-    188,
-    85,
-    204
+    187,
+    86,
+    205
    ],
+   "background_index": 0,
    "ko": "3루",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 16,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
     50,
-    206,
-    85,
-    222
+    205,
+    86,
+    226
    ],
+   "background_index": 0,
    "ko": "홈",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 16,
+   "align": "left",
+   "text_box": [
+    50,
+    205,
+    86,
+    223
+   ]
   }
  ]
 }

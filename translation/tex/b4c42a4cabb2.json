@@ -63,23 +63,55 @@
   },
   {
    "box": [
-    1,
-    146,
-    79,
-    164
+    0,
+    147,
+    93,
+    165
    ],
    "ko": "플레이어",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "t": 1.5,
+   "pad": 1,
+   "gh": 15,
+   "align": "left",
+   "fill": [
+    225,
+    238,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    110
+   ]
   },
   {
    "box": [
-    141,
-    146,
-    211,
-    164
+    139,
+    147,
+    236,
+    165
    ],
    "ko": "역대 기록",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "t": 1.5,
+   "pad": 1,
+   "gh": 15,
+   "align": "left",
+   "fill": [
+    210,
+    245,
+    225
+   ],
+   "outline": [
+    40,
+    110,
+    80
+   ]
   },
   {
    "box": [
@@ -89,87 +121,213 @@
     164
    ],
    "ko": "팀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "nores": true
   },
   {
    "box": [
-    1,
+    0,
     167,
-    48,
-    184
+    60,
+    185
    ],
    "ko": "팀",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "t": 1.5,
+   "pad": 1,
+   "gh": 15,
+   "align": "left",
+   "fill": [
+    225,
+    238,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    110
+   ]
   },
   {
    "box": [
-    300,
-    170,
-    460,
-    212
+    305,
+    175,
+    428,
+    209
    ],
    "ko": "MLB 정보",
-   "weight": "heavy"
+   "weight": "heavy",
+   "plate": true,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    110,
+    110,
+    110
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
     0,
     187,
-    92,
-    204
+    93,
+    205
    ],
    "ko": "스케줄",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "t": 1.5,
+   "pad": 1,
+   "gh": 15,
+   "align": "left",
+   "fill": [
+    225,
+    238,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    110
+   ]
   },
   {
    "box": [
-    141,
+    139,
     187,
-    202,
-    204
+    236,
+    205
    ],
    "ko": "어워드",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "t": 1.5,
+   "pad": 1,
+   "gh": 15,
+   "align": "left",
+   "fill": [
+    250,
+    235,
+    210
+   ],
+   "outline": [
+    110,
+    70,
+    40
+   ]
   },
   {
    "box": [
-    1,
+    0,
     207,
-    63,
-    224
+    93,
+    225
    ],
    "ko": "로스터",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "t": 1.5,
+   "pad": 1,
+   "gh": 15,
+   "align": "left",
+   "fill": [
+    225,
+    238,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    110
+   ]
   },
   {
    "box": [
-    140,
-    206,
-    193,
-    224
+    139,
+    207,
+    236,
+    225
    ],
    "ko": "기념실",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "t": 1.5,
+   "pad": 1,
+   "gh": 15,
+   "align": "left",
+   "fill": [
+    250,
+    235,
+    210
+   ],
+   "outline": [
+    110,
+    70,
+    40
+   ]
   },
   {
    "box": [
-    1,
-    226,
-    79,
-    244
+    0,
+    227,
+    93,
+    245
    ],
    "ko": "플레이어",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "t": 1.5,
+   "pad": 1,
+   "gh": 15,
+   "align": "left",
+   "fill": [
+    210,
+    245,
+    225
+   ],
+   "outline": [
+    40,
+    110,
+    80
+   ]
   },
   {
    "box": [
-    141,
+    139,
     227,
-    234,
-    244
+    236,
+    245
    ],
    "ko": "올스타",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "t": 1.5,
+   "pad": 1,
+   "gh": 15,
+   "align": "left",
+   "fill": [
+    250,
+    235,
+    210
+   ],
+   "outline": [
+    110,
+    70,
+    40
+   ]
   }
  ]
 }

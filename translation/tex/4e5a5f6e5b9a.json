@@ -13,33 +13,103 @@
   },
   {
    "box": [
-    170,
+    172,
+    29,
+    209,
+    47
+   ],
+   "ko": "탈락",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 255,
+   "fill": [
+    120,
     30,
-    210,
-    50
+    230
    ],
-   "ko": "탈락",
-   "weight": "heavy"
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0
   },
   {
    "box": [
-    40,
+    45,
+    93,
+    79,
+    111
+   ],
+   "ko": "탈락",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 255,
+   "fill": [
+    120,
+    30,
+    230
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0
+  },
+  {
+   "box": [
+    164,
+    73,
+    215,
+    92
+   ],
+   "ko": "준결승",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 255,
+   "fill": [
+    120,
+    30,
+    230
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "gh": 15,
+   "align": "center"
+  },
+  {
+   "box": [
+    170,
     92,
-    85,
-    113
+    210,
+    112
    ],
    "ko": "탈락",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    160,
-    70,
-    220,
-    115
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 255,
+   "fill": [
+    120,
+    30,
+    230
    ],
-   "ko": "준결승\n탈락",
-   "weight": "heavy"
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "gh": 15,
+   "align": "center"
   },
   {
    "box": [

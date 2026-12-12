@@ -3,13 +3,15 @@
  "items": [
   {
    "box": [
-    19,
-    2,
-    46,
-    28
+    1,
+    1,
+    61,
+    29
    ],
    "ko": "검정",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 21,
+   "align": "center"
   },
   {
    "box": [
@@ -53,13 +55,15 @@
   },
   {
    "box": [
-    14,
+    1,
     87,
-    44,
-    119
+    61,
+    120
    ],
    "ko": "보라",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 26,
+   "align": "center"
   }
  ]
 }

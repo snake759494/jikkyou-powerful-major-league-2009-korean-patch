@@ -1,14 +1,1 @@
-{
- "hash": "6459ece2a66e",
- "items": [
-  {
-   "box": [
-    20,
-    19,
-    89,
-    38
-   ],
-   "ko": "현재 운세"
-  }
- ]
-}
+{"hash":"6459ece2a66e","items":[{"mode":"exact","box":[19,16,91,42],"base_tile":[17,16,19,42],"text_box":[20,19,89,39],"ko":"현재 운세","weight":"heavy","fill":[255,255,255],"outline":[20,40,140],"t":2,"align":"center"}]}

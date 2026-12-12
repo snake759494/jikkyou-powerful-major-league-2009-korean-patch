@@ -5,621 +5,807 @@
    "box": [
     2,
     0,
-    62,
+    125,
     23
    ],
    "ko": "주먹밥",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     25,
-    77,
+    125,
     47
    ],
    "ko": "오므라이스",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     50,
-    63,
+    125,
     71
    ],
    "ko": "라면",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     73,
-    91,
+    125,
     95
    ],
    "ko": "카레라이스",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     97,
-    51,
+    125,
     120
    ],
    "ko": "가츠동",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     121,
-    105,
+    125,
     144
    ],
    "ko": "연어알 덮밥",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     145,
-    105,
+    125,
     168
    ],
    "ko": "야키소바",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     169,
-    105,
+    125,
     192
    ],
    "ko": "스파게티",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     193,
-    105,
+    125,
     215
    ],
    "ko": "자루소바",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    4,
+    2,
     216,
-    50,
+    125,
     239
    ],
    "ko": "우동",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     241,
-    77,
+    125,
     264
    ],
    "ko": "타코야키",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     265,
-    77,
+    125,
     287
    ],
    "ko": "롤빵",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     288,
-    78,
+    125,
     311
    ],
    "ko": "햄버그",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     312,
-    65,
+    125,
     335
    ],
    "ko": "만두",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     337,
-    50,
+    125,
     360
    ],
    "ko": "고기만두",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     362,
-    64,
+    125,
     384
    ],
    "ko": "고로케",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     385,
-    63,
+    125,
     408
    ],
    "ko": "군고구마",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     130,
     1,
-    165,
+    255,
     24
    ],
    "ko": "연어구이",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    131,
+    130,
     25,
-    205,
+    255,
     48
    ],
    "ko": "은어구이",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    131,
+    130,
     49,
-    205,
+    255,
     71
    ],
    "ko": "새우튀김",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    131,
+    130,
     73,
-    191,
+    255,
     96
    ],
    "ko": "계란프라이",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     130,
     96,
-    206,
+    255,
     119
    ],
    "ko": "삶은 달걀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     130,
     121,
-    165,
+    255,
     144
    ],
    "ko": "두부",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    131,
+    130,
     145,
-    190,
+    255,
     168
    ],
    "ko": "오이",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    133,
+    130,
     169,
-    177,
+    255,
     191
    ],
    "ko": "토마토",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     130,
     193,
-    179,
+    255,
     216
    ],
    "ko": "된장국",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     130,
     217,
-    179,
+    255,
     240
    ],
    "ko": "식빵",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     130,
     241,
-    165,
+    255,
     264
    ],
    "ko": "우유",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     130,
     265,
-    191,
+    255,
     288
    ],
    "ko": "붕어빵",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     130,
     289,
-    165,
+    255,
     312
    ],
    "ko": "찹쌀떡",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    131,
+    130,
     313,
-    191,
+    255,
     335
    ],
    "ko": "도라야키",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     432,
-    92,
+    125,
     455
    ],
    "ko": "워킹",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     456,
-    92,
+    125,
     479
    ],
    "ko": "조깅",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     481,
-    64,
+    125,
     504
    ],
    "ko": "계단 오르기",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     505,
-    65,
+    125,
     528
    ],
    "ko": "복근 운동",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     529,
-    91,
+    125,
     552
    ],
    "ko": "스트레칭",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     553,
-    91,
+    125,
     575
    ],
    "ko": "에어로빅",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     576,
-    78,
+    125,
     599
    ],
    "ko": "하이킹",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    5,
+    2,
     600,
-    65,
+    125,
     623
    ],
    "ko": "드라이브",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     624,
-    92,
+    125,
     647
    ],
    "ko": "사이클링",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     648,
-    50,
+    125,
     671
    ],
    "ko": "골프",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     674,
-    50,
+    125,
     695
    ],
    "ko": "테니스",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     696,
-    78,
+    125,
     719
    ],
    "ko": "볼링",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     721,
-    51,
+    125,
     743
    ],
    "ko": "스키",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     745,
-    51,
+    125,
     768
    ],
    "ko": "승마",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     769,
-    51,
+    125,
     792
    ],
    "ko": "평영",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    3,
+    2,
     793,
-    64,
+    125,
     815
    ],
    "ko": "자유형",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     817,
-    37,
+    125,
     840
    ],
    "ko": "수면",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     841,
-    37,
+    125,
     864
    ],
    "ko": "청소",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     865,
-    37,
+    125,
     888
    ],
    "ko": "목욕",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     2,
     889,
-    50,
+    125,
     911
    ],
    "ko": "사우나",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
-    131,
+    130,
     433,
-    165,
+    190,
     456
    ],
    "ko": "개",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     130,
     457,
-    165,
+    190,
     480
    ],
    "ko": "접시",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     130,
     481,
-    165,
+    190,
     504
    ],
    "ko": "잔",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     194,
     433,
-    229,
+    250,
     456
    ],
    "ko": "조각",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     194,
     457,
-    229,
+    250,
     480
    ],
    "ko": "마리",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     194,
     481,
-    229,
+    250,
     504
    ],
    "ko": "마리",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     194,
     505,
-    229,
+    250,
     528
    ],
    "ko": "모",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     194,
     529,
-    229,
+    250,
     552
    ],
    "ko": "개",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     194,
     553,
-    229,
+    250,
     576
    ],
    "ko": "장",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     194,
     577,
-    216,
+    250,
     600
    ],
    "ko": "분",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   },
   {
    "box": [
     130,
     505,
-    165,
+    190,
     528
    ],
    "ko": "그릇",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "gh": 19,
+   "nosnap": true
   }
  ]
 }

@@ -3,203 +3,703 @@
  "items": [
   {
    "box": [
-    3,
+    9,
     2,
-    128,
+    122,
     28
    ],
    "ko": "5남",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    3,
+    2,
+    128,
+    28
+   ],
+   "mode": "exact",
+   "base_tile": [
+    13,
+    2,
+    15,
+    28
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    79,
+    89,
+    100
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
-    133,
+    139,
     2,
-    258,
+    252,
     28
    ],
    "ko": "4남 1녀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    133,
+    2,
+    258,
+    28
+   ],
+   "mode": "exact",
+   "base_tile": [
+    143,
+    2,
+    145,
+    28
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    102,
+    85,
+    52
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
+    270,
+    2,
+    384,
+    28
+   ],
+   "ko": "3남 2녀",
+   "weight": "heavy",
+   "obox": [
     264,
     2,
     390,
     28
    ],
-   "ko": "3남 2녀",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    274,
+    2,
+    276,
+    28
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    102,
+    85,
+    52
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
-    3,
+    9,
     30,
-    128,
+    122,
     56
    ],
    "ko": "2남 3녀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    3,
+    30,
+    128,
+    56
+   ],
+   "mode": "exact",
+   "base_tile": [
+    13,
+    30,
+    15,
+    56
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    100,
+    84,
+    49
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
-    133,
+    139,
     30,
-    258,
+    252,
     56
    ],
    "ko": "1남 4녀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    133,
+    30,
+    258,
+    56
+   ],
+   "mode": "exact",
+   "base_tile": [
+    143,
+    30,
+    145,
+    56
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    102,
+    85,
+    52
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
+    270,
+    30,
+    384,
+    56
+   ],
+   "ko": "5녀",
+   "weight": "heavy",
+   "obox": [
     264,
     30,
     390,
     56
    ],
-   "ko": "5녀",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    274,
+    30,
+    276,
+    56
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    102,
+    67,
+    91
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
-    3,
+    9,
     58,
-    128,
+    122,
     84
    ],
    "ko": "4남",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    3,
+    58,
+    128,
+    84
+   ],
+   "mode": "exact",
+   "base_tile": [
+    13,
+    58,
+    15,
+    84
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    79,
+    89,
+    100
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
-    133,
+    139,
     58,
-    258,
+    252,
     84
    ],
    "ko": "3남 1녀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    133,
+    58,
+    258,
+    84
+   ],
+   "mode": "exact",
+   "base_tile": [
+    143,
+    58,
+    145,
+    84
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    102,
+    85,
+    52
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
+    270,
+    58,
+    384,
+    84
+   ],
+   "ko": "2남 2녀",
+   "weight": "heavy",
+   "obox": [
     264,
     58,
     390,
     84
    ],
-   "ko": "2남 2녀",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    274,
+    58,
+    276,
+    84
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    102,
+    85,
+    52
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
-    3,
+    9,
     86,
-    128,
+    122,
     112
    ],
    "ko": "1남 3녀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    3,
+    86,
+    128,
+    112
+   ],
+   "mode": "exact",
+   "base_tile": [
+    13,
+    86,
+    15,
+    112
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    100,
+    84,
+    49
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
-    133,
+    139,
     86,
-    258,
+    252,
     112
    ],
    "ko": "4녀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    133,
+    86,
+    258,
+    112
+   ],
+   "mode": "exact",
+   "base_tile": [
+    143,
+    86,
+    145,
+    112
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    102,
+    67,
+    91
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
+    270,
+    86,
+    384,
+    112
+   ],
+   "ko": "3남",
+   "weight": "heavy",
+   "obox": [
     264,
     86,
     390,
     112
    ],
-   "ko": "3남",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    274,
+    86,
+    276,
+    112
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    75,
+    87,
+    100
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
-    3,
+    9,
     114,
-    128,
+    122,
     140
    ],
    "ko": "2남 1녀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    3,
+    114,
+    128,
+    140
+   ],
+   "mode": "exact",
+   "base_tile": [
+    13,
+    114,
+    15,
+    140
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    100,
+    84,
+    49
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
-    133,
+    139,
     114,
-    258,
+    252,
     140
    ],
    "ko": "1남 2녀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    133,
+    114,
+    258,
+    140
+   ],
+   "mode": "exact",
+   "base_tile": [
+    143,
+    114,
+    145,
+    140
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    102,
+    85,
+    52
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
+    270,
+    114,
+    384,
+    140
+   ],
+   "ko": "3녀",
+   "weight": "heavy",
+   "obox": [
     264,
     114,
     390,
     140
    ],
-   "ko": "3녀",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    274,
+    114,
+    276,
+    140
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    102,
+    67,
+    91
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
+    9,
+    142,
+    122,
+    168
+   ],
+   "ko": "2남",
+   "weight": "heavy",
+   "obox": [
     3,
     142,
     128,
     168
    ],
-   "ko": "2남",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    13,
+    142,
+    15,
+    168
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    79,
+    89,
+    100
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
+    139,
+    142,
+    252,
+    168
+   ],
+   "ko": "1남 1녀",
+   "weight": "heavy",
+   "obox": [
     133,
     142,
     258,
     168
    ],
-   "ko": "1남 1녀",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    143,
+    142,
+    145,
+    168
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    102,
+    85,
+    52
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
+    270,
+    142,
+    384,
+    168
+   ],
+   "ko": "2녀",
+   "weight": "heavy",
+   "obox": [
     264,
     142,
     390,
     168
    ],
-   "ko": "2녀",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    274,
+    142,
+    276,
+    168
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    102,
+    67,
+    91
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
+    9,
+    170,
+    122,
+    196
+   ],
+   "ko": "1남",
+   "weight": "heavy",
+   "obox": [
     3,
     170,
     128,
     196
    ],
-   "ko": "1남",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    13,
+    170,
+    15,
+    196
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    79,
+    89,
+    100
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
+    139,
+    170,
+    252,
+    196
+   ],
+   "ko": "1녀",
+   "weight": "heavy",
+   "obox": [
     133,
     170,
     258,
     196
    ],
-   "ko": "1녀",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    143,
+    170,
+    145,
+    196
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    102,
+    67,
+    91
+   ],
+   "align": "center",
+   "t": 2
   }
  ]
 }

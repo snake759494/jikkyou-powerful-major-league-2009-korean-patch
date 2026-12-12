@@ -3,43 +3,121 @@
  "items": [
   {
    "box": [
-    67,
-    2,
-    127,
-    41
+    70,
+    5,
+    125,
+    39
    ],
-   "ko": "팀에서 제외",
-   "weight": "heavy"
+   "ko": "팀에서\n제외",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    5,
+    5,
+    7,
+    39
+   ],
+   "fill": [
+    150,
+    60,
+    210
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    133,
-    2,
-    192,
-    41
+    136,
+    5,
+    190,
+    39
    ],
    "ko": "야수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    136,
+    5,
+    138,
+    39
+   ],
+   "fill": [
+    40,
+    170,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 20
   },
   {
    "box": [
-    2,
-    46,
-    62,
-    86
+    5,
+    49,
+    60,
+    84
    ],
    "ko": "투수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    5,
+    49,
+    7,
+    84
+   ],
+   "fill": [
+    230,
+    40,
+    140
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 20
   },
   {
    "box": [
-    67,
-    46,
-    127,
-    86
+    70,
+    49,
+    125,
+    84
    ],
-   "ko": "선수 검색",
-   "weight": "heavy"
+   "ko": "선수\n검색",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    5,
+    49,
+    7,
+    84
+   ],
+   "fill": [
+    150,
+    60,
+    210
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   }
  ]
 }

@@ -3,1003 +3,2403 @@
  "items": [
   {
    "box": [
-    4,
-    4,
-    74,
-    26
+    6,
+    6,
+    72,
+    25
    ],
-   "ko": "애버리지 히터",
-   "weight": "heavy"
+   "ko": "애버리지히터",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    4,
-    153,
-    26
+    84,
+    6,
+    150,
+    25
    ],
    "ko": "볼넷",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 219,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    161,
+    0,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    4,
-    231,
-    26
+    162,
+    6,
+    228,
+    25
    ],
    "ko": "에러",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 219,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    161,
+    0,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    34,
-    74,
-    56
+    6,
+    36,
+    72,
+    55
    ],
    "ko": "파워 히터",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    34,
-    153,
-    56
+    84,
+    36,
+    150,
+    55
    ],
    "ko": "후반 강세",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    34,
-    231,
-    56
+    162,
+    36,
+    228,
+    55
    ],
    "ko": "팀플레이○",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    64,
-    74,
-    86
+    6,
+    66,
+    72,
+    85
    ],
    "ko": "광각 타법",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    82,
-    64,
-    153,
-    86
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "슬로 스타터",
-   "weight": "heavy"
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    64,
-    231,
-    86
+    84,
+    66,
+    150,
+    85
+   ],
+   "ko": "슬로스타터",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 219,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    161,
+    0,
+    0
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    162,
+    66,
+    228,
+    85
    ],
    "ko": "팀플레이×",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    94,
-    74,
-    116
+    6,
+    96,
+    72,
+    115
    ],
    "ko": "밀어치기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    94,
-    153,
-    116
+    84,
+    96,
+    150,
+    115
    ],
    "ko": "탈삼진",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    94,
-    231,
-    116
+    162,
+    96,
+    228,
+    115
    ],
    "ko": "철완",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    124,
-    74,
-    146
+    6,
+    126,
+    72,
+    145
    ],
    "ko": "몰아치기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    124,
-    153,
-    146
+    84,
+    126,
+    150,
+    145
    ],
    "ko": "견제○",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    124,
-    231,
-    146
+    162,
+    126,
+    228,
+    145
    ],
    "ko": "강구",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    4,
-    154,
-    74,
-    176
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "끈질긴 타격",
-   "weight": "heavy"
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    154,
-    153,
-    176
+    6,
+    156,
+    72,
+    175
+   ],
+   "ko": "끈질긴타격",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    84,
+    156,
+    150,
+    175
    ],
    "ko": "릴리스○",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    154,
-    231,
-    176
+    162,
+    156,
+    228,
+    175
    ],
    "ko": "절륜",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    184,
-    74,
-    206
+    6,
+    186,
+    72,
+    205
    ],
    "ko": "번트○",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    82,
-    184,
-    153,
-    206
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "타구 반응○",
-   "weight": "heavy"
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    184,
-    231,
-    206
+    84,
+    186,
+    150,
+    205
+   ],
+   "ko": "타구반응○",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    162,
+    186,
+    228,
+    205
    ],
    "ko": "주박",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    4,
-    214,
-    74,
-    236
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "번트 마스터",
-   "weight": "heavy"
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    214,
-    153,
-    236
+    6,
+    216,
+    72,
+    235
+   ],
+   "ko": "번트마스터",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    84,
+    216,
+    150,
+    235
    ],
    "ko": "승운",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    214,
-    231,
-    236
+    162,
+    216,
+    228,
+    235
    ],
    "ko": "기백",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    4,
-    244,
-    74,
-    266
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "내야 안타○",
-   "weight": "heavy"
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    244,
-    153,
-    266
+    6,
+    246,
+    72,
+    265
+   ],
+   "ko": "내야안타○",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    84,
+    246,
+    150,
+    265
    ],
    "ko": "패운",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 219,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    161,
+    0,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    244,
-    231,
-    266
+    162,
+    246,
+    228,
+    265
    ],
    "ko": "투기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    274,
-    74,
-    296
+    6,
+    276,
+    72,
+    295
    ],
    "ko": "연타○",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    274,
-    153,
-    296
+    84,
+    276,
+    150,
+    295
    ],
    "ko": "다혈질",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 219,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    161,
+    0,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    274,
-    231,
-    296
+    162,
+    276,
+    228,
+    295
    ],
    "ko": "탈력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    304,
-    74,
-    326
+    6,
+    306,
+    72,
+    325
    ],
    "ko": "초구○",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    304,
-    153,
-    326
+    84,
+    306,
+    150,
+    325
    ],
    "ko": "투지",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    304,
-    231,
-    326
+    162,
+    306,
+    228,
+    325
    ],
    "ko": "신속",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    4,
-    334,
-    74,
-    356
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "찬스 메이커",
-   "weight": "heavy"
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    334,
-    153,
-    356
+    6,
+    336,
+    72,
+    355
+   ],
+   "ko": "찬스메이커",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    84,
+    336,
+    150,
+    355
    ],
    "ko": "포커페이스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    334,
-    231,
-    356
+    162,
+    336,
+    228,
+    355
    ],
    "ko": "호력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    364,
-    74,
-    386
+    6,
+    366,
+    72,
+    385
    ],
    "ko": "삼진",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 219,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    161,
+    0,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    364,
-    153,
-    386
+    84,
+    366,
+    150,
+    385
    ],
    "ko": "슈트 회전",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 219,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    161,
+    0,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    364,
-    231,
-    386
+    162,
+    366,
+    228,
+    385
    ],
    "ko": "긴박",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    394,
-    74,
-    416
+    6,
+    396,
+    72,
+    415
    ],
    "ko": "만루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    394,
-    153,
-    416
+    84,
+    396,
+    150,
+    415
    ],
    "ko": "힘 배분",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 219,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    161,
+    0,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    394,
-    231,
-    416
+    162,
+    396,
+    228,
+    415
    ],
    "ko": "맡기기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    424,
-    74,
-    446
+    6,
+    426,
+    72,
+    445
    ],
    "ko": "게임 엔더",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    424,
-    153,
-    446
+    84,
+    426,
+    150,
+    445
    ],
    "ko": "인기인",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    424,
-    231,
-    446
+    162,
+    426,
+    228,
+    445
    ],
    "ko": "완투",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    454,
-    74,
-    476
+    6,
+    456,
+    72,
+    475
    ],
    "ko": "역경○",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    454,
-    153,
-    476
+    84,
+    456,
+    150,
+    475
    ],
    "ko": "강타 다용",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    160,
-    454,
-    231,
-    476
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "컨디션 나름",
-   "weight": "heavy"
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    484,
-    74,
-    506
+    162,
+    456,
+    228,
+    475
+   ],
+   "ko": "컨디션나름",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    6,
+    486,
+    72,
+    505
    ],
    "ko": "대타○",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    484,
-    153,
-    506
+    84,
+    486,
+    150,
+    505
    ],
    "ko": "미트 다용",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    160,
-    484,
-    231,
-    506
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "스태미나 한계",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    4,
-    514,
-    74,
-    536
+   "outline": [
+    21,
+    99,
+    12
    ],
-   "ko": "하이볼 히터",
-   "weight": "heavy"
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    514,
-    153,
-    536
+    162,
+    486,
+    228,
+    505
+   ],
+   "ko": "스태미나한계",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    6,
+    516,
+    72,
+    535
+   ],
+   "ko": "하이볼히터",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    84,
+    516,
+    150,
+    535
    ],
    "ko": "적극 타법",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    160,
-    514,
-    231,
-    536
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "스태미나 온존",
-   "weight": "heavy"
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    544,
-    74,
-    566
+    162,
+    516,
+    228,
+    535
+   ],
+   "ko": "스태미나온존",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    6,
+    546,
+    72,
+    565
    ],
    "ko": "로볼 히터",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    544,
-    153,
-    566
+    84,
+    546,
+    150,
+    565
    ],
    "ko": "신중 타법",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    544,
-    231,
-    566
+    162,
+    546,
+    228,
+    565
    ],
    "ko": "승리 투수",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    4,
-    574,
-    74,
-    596
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "헤드 슬라이딩",
-   "weight": "heavy"
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    574,
-    153,
-    596
+    6,
+    576,
+    72,
+    595
+   ],
+   "ko": "헤드슬라이딩",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    84,
+    576,
+    150,
+    595
    ],
    "ko": "적극 도루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    574,
-    231,
-    596
+    162,
+    576,
+    228,
+    595
    ],
    "ko": "리드 시",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    604,
-    74,
-    626
+    6,
+    606,
+    72,
+    625
    ],
    "ko": "위압감",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    604,
-    153,
-    626
+    84,
+    606,
+    150,
+    625
    ],
    "ko": "신중 도루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    604,
-    231,
-    626
+    162,
+    606,
+    228,
+    625
    ],
    "ko": "접전 리드",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    4,
-    634,
-    74,
-    656
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "숨은 실력파",
-   "weight": "heavy"
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    634,
-    153,
-    656
+    6,
+    636,
+    72,
+    655
+   ],
+   "ko": "숨은실력파",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    84,
+    636,
+    150,
+    655
    ],
    "ko": "적극 주루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    634,
-    231,
-    656
+    162,
+    636,
+    228,
+    655
    ],
    "ko": "뒤져도",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    664,
-    74,
-    686
+    6,
+    666,
+    72,
+    685
    ],
    "ko": "레이저 빔",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    664,
-    153,
-    686
+    84,
+    666,
+    150,
+    685
    ],
    "ko": "적극 수비",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    664,
-    231,
-    686
+    162,
+    666,
+    228,
+    685
    ],
    "ko": "패전 처리",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    4,
-    694,
-    74,
-    716
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "골드 글러브",
-   "weight": "heavy"
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    694,
-    153,
-    716
+    6,
+    696,
+    72,
+    715
+   ],
+   "ko": "골드글러브",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    84,
+    696,
+    150,
+    715
    ],
    "ko": "속구 중심",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    160,
-    694,
-    231,
-    716
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "좌완 원포인트",
-   "weight": "heavy"
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    724,
-    74,
-    746
+    162,
+    696,
+    228,
+    715
+   ],
+   "ko": "좌완원포인트",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    6,
+    726,
+    72,
+    745
    ],
    "ko": "블로킹○",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    82,
-    724,
-    153,
-    746
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "변화구 중심",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    160,
-    724,
-    231,
-    746
+   "outline": [
+    1,
+    25,
+    162
    ],
-   "ko": "세이브 노림",
-   "weight": "heavy"
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    754,
-    74,
-    776
+    84,
+    726,
+    150,
+    745
+   ],
+   "ko": "변화구중심",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    162,
+    726,
+    228,
+    745
+   ],
+   "ko": "세이브노림",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    6,
+    756,
+    72,
+    775
    ],
    "ko": "캐처○",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    754,
-    153,
-    776
+    84,
+    756,
+    150,
+    775
    ],
    "ko": "템포○",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    754,
-    231,
-    776
+    162,
+    756,
+    228,
+    775
    ],
    "ko": "세이브(종)",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    784,
-    74,
-    806
+    6,
+    786,
+    72,
+    805
    ],
    "ko": "캐처◎",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    82,
-    784,
-    153,
-    806
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "무드 메이커",
-   "weight": "heavy"
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    784,
-    231,
-    806
+    84,
+    786,
+    150,
+    805
+   ],
+   "ko": "무드메이커",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    162,
+    786,
+    228,
+    805
    ],
    "ko": "대타 요원",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    814,
-    74,
-    836
+    6,
+    816,
+    72,
+    835
    ],
    "ko": "자이로볼",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    814,
-    153,
-    836
+    84,
+    816,
+    150,
+    835
    ],
    "ko": "무드○",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    160,
-    814,
-    231,
-    836
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "대주자 요원",
-   "weight": "heavy"
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    844,
-    74,
-    866
+    162,
+    816,
+    228,
+    835
+   ],
+   "ko": "대주자요원",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    6,
+    846,
+    72,
+    865
    ],
    "ko": "낮은 공○",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    844,
-    153,
-    866
+    84,
+    846,
+    150,
+    865
    ],
    "ko": "무드×",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 219,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    161,
+    0,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    844,
-    231,
-    866
+    162,
+    846,
+    228,
+    865
    ],
    "ko": "수비 요원",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    874,
-    74,
-    896
+    6,
+    876,
+    72,
+    895
    ],
    "ko": "묵직한 공",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    874,
-    153,
-    896
+    84,
+    876,
+    150,
+    895
    ],
    "ko": "4번○",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    874,
-    231,
-    896
+    162,
+    876,
+    228,
+    895
    ],
    "ko": "도중 교체",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 226,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    21,
+    99,
+    12
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    904,
-    74,
-    926
+    6,
+    906,
+    72,
+    925
    ],
    "ko": "가벼운 공",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 219,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    161,
+    0,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    904,
-    153,
-    926
+    84,
+    906,
+    150,
+    925
    ],
    "ko": "4번×",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 219,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    161,
+    0,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    904,
-    231,
-    926
+    162,
+    906,
+    228,
+    925
    ],
    "ko": "설정 없음",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    4,
-    934,
-    74,
-    956
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 195,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "도망가는 공",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    82,
-    934,
-    153,
-    956
+   "outline": [
+    39,
+    39,
+    39
    ],
-   "ko": "몸통 박치기",
-   "weight": "heavy"
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    160,
-    934,
-    231,
-    956
+    6,
+    936,
+    72,
+    955
    ],
-   "ko": "스파이더 캐치",
-   "weight": "heavy"
+   "ko": "도망가는공",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    964,
-    74,
-    986
+    84,
+    936,
+    150,
+    955
+   ],
+   "ko": "몸통박치기",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    162,
+    936,
+    228,
+    955
+   ],
+   "ko": "스파이더캐치",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "box": [
+    6,
+    966,
+    72,
+    985
    ],
    "ko": "한 방",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 219,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    161,
+    0,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    964,
-    153,
-    986
+    84,
+    966,
+    150,
+    985
    ],
    "ko": "병살 방해",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    994,
-    74,
-    1016
+    6,
+    996,
+    72,
+    1015
    ],
    "ko": "직전×",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 219,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    161,
+    0,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    994,
-    153,
-    1016
+    84,
+    996,
+    150,
+    1015
    ],
-   "ko": "트래시 토크",
-   "weight": "heavy"
+   "ko": "트래시토크",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 215,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    1,
+    25,
+    162
+   ],
+   "t": 2,
+   "align": "center"
   }
  ]
 }

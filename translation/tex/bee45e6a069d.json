@@ -3,13 +3,33 @@
  "items": [
   {
    "box": [
-    3,
-    1,
-    189,
+    0,
+    0,
+    200,
     32
    ],
    "ko": "교체할까요?",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    80,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    1,
+    190,
+    30
+   ]
   }
  ]
 }

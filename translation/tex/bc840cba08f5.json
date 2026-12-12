@@ -3,863 +3,2153 @@
  "items": [
   {
    "box": [
-    4,
-    2,
-    185,
-    21
+    1,
+    1,
+    189,
+    22
    ],
    "ko": "50m 5초대의 준족",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    23,
-    185,
-    42
+    1,
+    22,
+    189,
+    43
    ],
    "ko": "발군의 배트 컨트롤",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    44,
-    185,
-    63
+    1,
+    43,
+    189,
+    64
    ],
    "ko": "펀치력 있는 호타",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    65,
-    185,
-    84
+    1,
+    64,
+    189,
+    85
    ],
    "ko": "화려한 수비",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    86,
-    185,
-    105
+    1,
+    85,
+    189,
+    106
    ],
    "ko": "수수하지만 견실한 수비",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    107,
-    185,
-    126
+    1,
+    106,
+    189,
+    127
    ],
    "ko": "승부에 강한 타격",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    128,
-    185,
-    147
+    1,
+    127,
+    189,
+    148
    ],
    "ko": "어디든 맡는 다재다능",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    149,
-    185,
-    168
+    1,
+    148,
+    189,
+    169
    ],
    "ko": "작은 체구다운 풋워크",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    170,
-    185,
-    189
+    1,
+    169,
+    189,
+    190
    ],
    "ko": "인사이드워크가 비범",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    191,
-    185,
-    210
+    1,
+    190,
+    189,
+    211
    ],
    "ko": "빠른 송구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    212,
-    185,
-    231
+    1,
+    211,
+    189,
+    232
    ],
    "ko": "좌투수에 강함",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    233,
-    185,
-    252
+    1,
+    232,
+    189,
+    253
    ],
    "ko": "베이스러닝 13초대",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    254,
-    185,
-    273
+    1,
+    253,
+    189,
+    274
    ],
    "ko": "정확한 송구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    275,
-    185,
-    294
+    1,
+    274,
+    189,
+    295
    ],
    "ko": "끈질긴 타격",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    296,
-    185,
-    315
+    1,
+    295,
+    189,
+    316
    ],
    "ko": "번트가 능숙",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    317,
-    185,
-    336
+    1,
+    316,
+    189,
+    337
    ],
    "ko": "찬스를 부르는 남자",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    338,
-    185,
-    357
+    1,
+    337,
+    189,
+    358
    ],
    "ko": "거친 플레이도 능숙",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    359,
-    185,
-    378
+    1,
+    358,
+    189,
+    379
    ],
    "ko": "철벽 수비",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    380,
-    185,
-    399
+    1,
+    379,
+    189,
+    400
    ],
    "ko": "동료의 두터운 신뢰",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    401,
-    185,
-    420
+    1,
+    400,
+    189,
+    421
    ],
    "ko": "타고난 홈런 타자",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    422,
-    185,
-    441
+    1,
+    421,
+    189,
+    442
    ],
    "ko": "총알 라이너",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    443,
-    185,
-    462
+    1,
+    442,
+    189,
+    463
    ],
    "ko": "원투 120m 넘는 강견",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    464,
-    185,
-    483
+    1,
+    463,
+    189,
+    484
    ],
    "ko": "배근력 230kg 이상",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    4,
-    485,
-    185,
-    504
+    1,
+    484,
+    189,
+    505
    ],
    "ko": "투지 넘치는 플레이",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    2,
-    370,
-    21
+    187,
+    1,
+    374,
+    22
    ],
    "ko": "아이돌급 달콤한 외모",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    23,
-    370,
-    42
+    187,
+    22,
+    374,
+    43
    ],
    "ko": "타고난 체격",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    44,
-    370,
-    63
+    187,
+    43,
+    374,
+    64
    ],
    "ko": "손재주가 좋음",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    65,
-    370,
-    84
+    187,
+    64,
+    374,
+    85
    ],
    "ko": "밝은 분위기 메이커",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    86,
-    370,
-    105
+    187,
+    85,
+    374,
+    106
    ],
    "ko": "튼튼한 몸",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    107,
-    370,
-    126
+    187,
+    106,
+    374,
+    127
    ],
    "ko": "다재다능",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    128,
-    370,
-    147
+    187,
+    127,
+    374,
+    148
    ],
    "ko": "컨디션 기복이 적음",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    149,
-    370,
-    168
+    187,
+    148,
+    374,
+    169
    ],
    "ko": "불같은 강속구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    170,
-    370,
-    189
+    187,
+    169,
+    374,
+    190
    ],
    "ko": "비길 데 없는 터프함",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
+    187,
     190,
-    191,
-    370,
-    210
+    374,
+    211
    ],
    "ko": "발군의 제구력",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    212,
-    370,
-    231
+    187,
+    211,
+    374,
+    232
    ],
    "ko": "예리한 변화구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    233,
-    370,
-    252
+    187,
+    232,
+    374,
+    253
    ],
    "ko": "변화무쌍한 투구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    254,
-    370,
-    273
+    187,
+    253,
+    374,
+    274
    ],
    "ko": "지치지 않는 투수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    275,
-    370,
-    294
+    187,
+    274,
+    374,
+    295
    ],
    "ko": "작지만 발군의 제구와 구위",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    296,
-    370,
-    315
+    187,
+    295,
+    374,
+    316
    ],
    "ko": "140km대 후반의 속구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    317,
-    370,
-    336
+    187,
+    316,
+    374,
+    337
    ],
    "ko": "배짱 두둑한 투구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    338,
-    370,
-    357
+    187,
+    337,
+    374,
+    358
    ],
    "ko": "바늘구멍 제구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    359,
-    370,
-    378
+    187,
+    358,
+    374,
+    379
    ],
    "ko": "크게 휘는 변화구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    380,
-    370,
-    399
+    187,
+    379,
+    374,
+    400
    ],
    "ko": "좌타 킬러",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    401,
-    370,
-    420
+    187,
+    400,
+    374,
+    421
    ],
    "ko": "대담한 신경",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    422,
-    370,
-    441
+    187,
+    421,
+    374,
+    442
    ],
    "ko": "뻗는 속구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    443,
-    370,
-    462
+    187,
+    442,
+    374,
+    463
    ],
    "ko": "퀵모션이 능숙",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    464,
-    370,
-    483
+    187,
+    463,
+    374,
+    484
    ],
    "ko": "경이로운 회복력",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    190,
-    485,
-    370,
-    504
+    187,
+    484,
+    374,
+    505
    ],
    "ko": "위력 있는 속구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    2,
-    556,
-    21
+    373,
+    1,
+    560,
+    22
    ],
    "ko": "잘 안 맞음",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    23,
-    556,
-    42
+    373,
+    22,
+    560,
+    43
    ],
    "ko": "낮게 꽂히는 제구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    44,
-    556,
-    63
+    373,
+    43,
+    560,
+    64
    ],
    "ko": "공이 무거움",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    65,
-    556,
-    84
+    373,
+    64,
+    560,
+    85
    ],
    "ko": "갈수록 컨디션 상승",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    86,
-    556,
-    105
+    373,
+    85,
+    560,
+    106
    ],
    "ko": "발군의 견제술",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    107,
-    556,
-    126
+    373,
+    106,
+    560,
+    127
    ],
    "ko": "기백 넘치는 투구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    128,
-    556,
-    147
+    373,
+    127,
+    560,
+    148
    ],
    "ko": "표정을 드러내지 않음",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    149,
-    556,
-    168
+    373,
+    148,
+    560,
+    169
    ],
    "ko": "변화 많은 직구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    170,
-    556,
-    189
+    373,
+    169,
+    560,
+    190
    ],
    "ko": "새가슴",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    191,
-    556,
-    210
+    373,
+    190,
+    560,
+    211
    ],
    "ko": "좌타자에 약함",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    212,
-    556,
-    231
+    373,
+    211,
+    560,
+    232
    ],
    "ko": "울보",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    233,
-    556,
-    252
+    373,
+    232,
+    560,
+    253
    ],
    "ko": "안 뻗는 속구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    254,
-    556,
-    273
+    373,
+    253,
+    560,
+    274
    ],
    "ko": "공이 가벼움",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    275,
-    556,
-    294
+    373,
+    274,
+    560,
+    295
    ],
    "ko": "역회전성 직구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    296,
-    556,
-    315
+    373,
+    295,
+    560,
+    316
    ],
    "ko": "무딘 변화구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    317,
-    556,
-    336
+    373,
+    316,
+    560,
+    337
    ],
    "ko": "실투가 많음",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    338,
-    556,
-    357
+    373,
+    337,
+    560,
+    358
    ],
    "ko": "볼넷이 많음",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    359,
-    556,
-    378
+    373,
+    358,
+    560,
+    379
    ],
    "ko": "발동이 늦게 걸림",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    380,
-    556,
-    399
+    373,
+    379,
+    560,
+    400
    ],
    "ko": "세트포지션이 불안",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    401,
-    556,
-    420
+    373,
+    400,
+    560,
+    421
    ],
    "ko": "퀵모션을 못함",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    422,
-    556,
-    441
+    373,
+    421,
+    560,
+    442
    ],
    "ko": "마무리가 허술함",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    443,
-    556,
-    462
+    373,
+    442,
+    560,
+    463
    ],
    "ko": "대충 함",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    464,
-    556,
-    483
+    373,
+    463,
+    560,
+    484
    ],
    "ko": "회복이 느림",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    376,
-    485,
-    556,
-    504
+    373,
+    484,
+    560,
+    505
    ],
    "ko": "갑자기 제구가 흔들림",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    562,
-    2,
-    740,
-    21
+    559,
+    1,
+    744,
+    22
    ],
    "ko": "부상이 잦음",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    562,
-    23,
-    740,
-    42
+    559,
+    22,
+    744,
+    43
    ],
    "ko": "컨디션 기복이 심함",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    562,
-    44,
-    740,
-    63
+    559,
+    43,
+    744,
+    64
    ],
    "ko": "눈치가 없음",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    562,
-    65,
-    740,
-    84
+    559,
+    64,
+    744,
+    85
    ],
    "ko": "성미가 급함",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    562,
-    86,
-    740,
-    105
+    559,
+    85,
+    744,
+    106
    ],
    "ko": "얼굴이 별로",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    562,
-    107,
-    740,
-    126
+    559,
+    106,
+    744,
+    127
    ],
    "ko": "찬스에 약함",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    562,
-    128,
-    740,
-    147
+    559,
+    127,
+    744,
+    148
    ],
    "ko": "좌투수에 약함",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    562,
-    149,
-    740,
-    168
+    559,
+    148,
+    744,
+    169
    ],
    "ko": "몰리면 힘이 들어감",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    562,
-    170,
-    740,
-    189
+    559,
+    169,
+    744,
+    190
    ],
    "ko": "도루가 서툼",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    562,
-    191,
-    740,
-    210
+    559,
+    190,
+    744,
+    211
    ],
    "ko": "베이스러닝이 서툼",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    562,
-    212,
-    740,
-    231
+    559,
+    211,
+    744,
+    232
    ],
    "ko": "송구가 불안정",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    562,
-    233,
-    740,
-    252
+    559,
+    232,
+    744,
+    253
    ],
    "ko": "압박에 약함",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    562,
-    254,
-    740,
-    273
+    559,
+    253,
+    744,
+    274
    ],
    "ko": "높은 공에 강함",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   },
   {
    "box": [
-    562,
-    275,
-    740,
-    294
+    559,
+    274,
+    744,
+    295
    ],
    "ko": "낮은 공에 강함",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    130
+   ],
+   "t": 1,
+   "align": "left",
+   "gh": 15
   }
  ]
 }

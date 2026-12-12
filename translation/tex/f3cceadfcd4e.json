@@ -3,173 +3,471 @@
  "items": [
   {
    "box": [
+    265,
+    13,
+    328,
+    34
+   ],
+   "ko": "총연봉",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 252,
+   "fill": [
+    240,
+    100,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
     268,
     14,
     325,
     32
-   ],
-   "ko": "총연봉",
-   "weight": "xbold"
+   ]
   },
   {
    "box": [
+    49,
+    43,
+    108,
+    64
+   ],
+   "ko": "종합력",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 252,
+   "fill": [
+    30,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
     52,
     44,
     105,
     62
-   ],
-   "ko": "종합력",
-   "weight": "xbold"
+   ]
   },
   {
    "box": [
+    267,
+    43,
+    413,
+    64
+   ],
+   "ko": "2008년도 성적",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 252,
+   "fill": [
+    30,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
     270,
     44,
     410,
     62
-   ],
-   "ko": "2008년도 성적",
-   "weight": "xbold"
+   ]
   },
   {
    "box": [
+    49,
+    69,
+    108,
+    90
+   ],
+   "ko": "타격력",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 252,
+   "fill": [
+    30,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
     52,
     70,
     105,
     88
-   ],
-   "ko": "타격력",
-   "weight": "xbold"
+   ]
   },
   {
    "box": [
+    421,
+    69,
+    445,
+    90
+   ],
+   "ko": "위",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 252,
+   "fill": [
+    30,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
     424,
     70,
     442,
     88
-   ],
-   "ko": "위",
-   "weight": "xbold"
+   ]
   },
   {
    "box": [
+    49,
+    94,
+    108,
+    115
+   ],
+   "ko": "투수력",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 252,
+   "fill": [
+    30,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
     52,
     95,
     105,
     113
-   ],
-   "ko": "투수력",
-   "weight": "xbold"
+   ]
   },
   {
    "box": [
+    357,
+    94,
+    383,
+    115
+   ],
+   "ko": "승",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 252,
+   "fill": [
+    30,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
     360,
     95,
     380,
     113
-   ],
-   "ko": "승",
-   "weight": "xbold"
+   ]
   },
   {
    "box": [
+    421,
+    94,
+    445,
+    115
+   ],
+   "ko": "패",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 252,
+   "fill": [
+    30,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
     424,
     95,
     442,
     113
-   ],
-   "ko": "패",
-   "weight": "xbold"
+   ]
   },
   {
    "box": [
+    49,
+    118,
+    108,
+    139
+   ],
+   "ko": "수비력",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 252,
+   "fill": [
+    30,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
     52,
     119,
     105,
     137
-   ],
-   "ko": "수비력",
-   "weight": "xbold"
+   ]
   },
   {
    "box": [
+    345,
+    119,
+    383,
+    140
+   ],
+   "ko": "승률",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 252,
+   "fill": [
+    30,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
     348,
     120,
     380,
     138
-   ],
-   "ko": "승률",
-   "weight": "xbold"
+   ]
   },
   {
    "box": [
     2,
-    170,
+    169,
     118,
-    187
+    189
    ],
    "ko": "AL 동부지구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    170
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [
     120,
-    170,
+    169,
     236,
-    187
+    189
    ],
    "ko": "NL 서부지구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    170
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [
     238,
-    170,
+    169,
     255,
-    187
+    189
    ],
    "ko": "위",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    170
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [
     2,
     189,
     118,
-    206
+    207
    ],
    "ko": "AL 서부지구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    170
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [
     120,
     189,
     236,
-    206
+    207
    ],
    "ko": "NL 중부지구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    170
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [
     2,
     207,
     118,
-    224
+    226
    ],
    "ko": "AL 중부지구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    170
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [
     2,
     226,
     118,
-    243
+    245
    ],
    "ko": "NL 동부지구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    170
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [

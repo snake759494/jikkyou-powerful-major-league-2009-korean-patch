@@ -2,14 +2,65 @@
  "hash": "6c018cb254e1",
  "items": [
   {
+   "mode": "exact",
+   "box": [
+    5,
+    106,
+    123,
+    108
+   ],
+   "background_index": 36,
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    108,
+    128,
+    124
+   ],
+   "background_index": 0,
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
    "box": [
     4,
-    96,
+    93,
     124,
-    115
+    106
+   ],
+   "base_tile": [
+    4,
+    86,
+    124,
+    92
+   ],
+   "text_box": [
+    4,
+    93,
+    124,
+    106
    ],
    "ko": "푸에르토리코 스타디움",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    90,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 12,
+   "nores": true,
+   "pad": 0
   }
  ]
 }

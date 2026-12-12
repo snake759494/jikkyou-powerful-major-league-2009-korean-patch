@@ -2,44 +2,115 @@
  "hash": "4c38cd376008",
  "items": [
   {
+   "mode": "exact",
    "box": [
     25,
     10,
-    180,
-    40
+    182,
+    42
+   ],
+   "base_tile": [
+    182,
+    10,
+    184,
+    42
    ],
    "ko": "프로필",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    60
+   ],
+   "t": 2,
+   "gh": 26,
+   "pad": 1
   },
   {
    "box": [
-    55,
-    68,
-    220,
-    88
+    88,
+    61,
+    190,
+    86
    ],
    "ko": "연봉 이력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    60,
+    61,
+    85,
+    86
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    40,
+    90
+   ],
+   "t": 2,
+   "gh": 19
   },
   {
    "box": [
-    52,
-    100,
-    66,
-    112
+    51,
+    96,
+    68,
+    114
    ],
    "ko": "년",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 14,
+   "pad": 0,
+   "t": 2,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    140
+   ],
+   "align": "center"
   },
   {
    "box": [
-    72,
-    97,
-    95,
-    112
+    69,
+    96,
+    100,
+    114
    ],
    "ko": "달러",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 14,
+   "pad": 0,
+   "t": 2,
+   "fill": [
+    200,
+    150,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "align": "left"
   }
  ]
 }

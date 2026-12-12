@@ -2,664 +2,1309 @@
  "hash": "b94354495f86",
  "items": [
   {
+   "mode": "exact",
    "box": [
     2,
     3,
     212,
     29
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "웨이트 트레이닝",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     3,
     426,
     29
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "티배팅",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     430,
     3,
     640,
     29
    ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
+   ],
    "ko": "수비 연계",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     33,
     212,
     59
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "튜브 트레이닝",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     33,
     426,
     59
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "토스배팅",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     430,
     33,
     640,
     59
    ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
+   ],
    "ko": "휴식",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     63,
     212,
     89
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "송구 체크",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     63,
     426,
     89
    ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
+   ],
    "ko": "특타",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     430,
     63,
     640,
     89
    ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
+   ],
    "ko": "컨디션 올리기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     93,
     212,
     119
    ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
+   ],
    "ko": "원투",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     93,
     426,
     119
    ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
+   ],
    "ko": "팔굽혀펴기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     430,
     93,
     640,
     119
    ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
+   ],
    "ko": "컨디션 유지",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     123,
     212,
+    149
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
     149
    ],
    "ko": "불펜 연습",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     123,
     426,
+    149
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
     149
    ],
    "ko": "덤벨",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     153,
     212,
     179
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "투구폼 체크",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     153,
     426,
     179
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "롱티",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     183,
     212,
     209
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "캐치볼",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     183,
     426,
     209
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "벤치프레스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     213,
     212,
     239
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "섀도 피칭",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     213,
     426,
     239
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "프리배팅",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     243,
     212,
     269
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "배팅볼 투수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     243,
     426,
     269
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "단거리 대시",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     273,
     212,
     299
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "코스 투구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     273,
     426,
     299
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "언덕 대시",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     303,
     212,
     329
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "대시",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     303,
     426,
     329
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "베이스러닝",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     333,
     212,
     359
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "러닝",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     333,
     426,
     359
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "펑고",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     363,
     212,
     389
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "계단 대시",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     363,
     426,
     389
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "근거리 펑고",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     393,
     212,
     419
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "장거리 달리기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     393,
     426,
     419
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "특별 수비",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     423,
     212,
     449
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "마라톤",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     423,
     426,
     449
    ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
+   ],
    "ko": "100구 펑고",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     453,
     212,
     479
+   ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
    ],
    "ko": "스윙 연습",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     453,
     426,
     479
    ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
+   ],
    "ko": "송구 체크",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     2,
     483,
     212,
     509
    ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
+   ],
    "ko": "타격폼 체크",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
     216,
     483,
     426,
     509
    ],
+   "base_tile": [
+    430,
+    123,
+    640,
+    149
+   ],
    "ko": "오버헤드 프레스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    0,
+    90
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
    "box": [
     645,
     3,
-    686,
+    900,
     29
    ],
-   "ko": "연습",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    691,
-    3,
-    733,
-    29
-   ],
-   "ko": "강화",
-   "weight": "heavy"
+   "ko": "연습 강화",
+   "weight": "heavy",
+   "align": "left"
   },
   {
    "box": [
     645,
     33,
-    758,
+    900,
     59
    ],
-   "ko": "H슬라이더",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    765,
-    33,
-    878,
-    59
-   ],
-   "ko": "커터",
-   "weight": "heavy"
+   "ko": "H슬라이더  커터",
+   "weight": "heavy",
+   "align": "left"
   },
   {
    "box": [
     645,
     63,
-    715,
+    900,
     89
    ],
-   "ko": "슈트",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    722,
-    63,
-    828,
-    89
-   ],
-   "ko": "H슈트",
-   "weight": "heavy"
+   "ko": "슈트  H슈트",
+   "weight": "heavy",
+   "align": "left"
   },
   {
    "box": [
     645,
     93,
-    760,
+    900,
     119
    ],
-   "ko": "싱킹F",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    767,
-    93,
-    847,
-    119
-   ],
-   "ko": "포크",
-   "weight": "heavy"
+   "ko": "싱킹F  포크",
+   "weight": "heavy",
+   "align": "left"
   },
   {
    "box": [
     645,
     123,
-    693,
+    900,
     149
    ],
-   "ko": "팜볼",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    700,
-    123,
-    830,
-    149
-   ],
-   "ko": "체인지업",
-   "weight": "heavy"
+   "ko": "팜볼  체인지업",
+   "weight": "heavy",
+   "align": "left"
   },
   {
    "box": [
     645,
     153,
-    760,
+    900,
     179
    ],
-   "ko": "서클체인지",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    765,
-    153,
-    898,
-    179
-   ],
-   "ko": "V슬라이더",
-   "weight": "heavy"
+   "ko": "서클체인지  V슬라이더",
+   "weight": "heavy",
+   "align": "left"
   },
   {
    "box": [
     645,
     183,
-    735,
+    900,
     209
    ],
-   "ko": "투심",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    745,
-    183,
-    840,
-    209
-   ],
-   "ko": "슬라이더",
-   "weight": "heavy"
+   "ko": "투심  슬라이더",
+   "weight": "heavy",
+   "align": "left"
   },
   {
    "box": [
     645,
     213,
-    715,
+    900,
     239
    ],
-   "ko": "드롭",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    722,
-    213,
-    845,
-    239
-   ],
-   "ko": "슬로커브",
-   "weight": "heavy"
+   "ko": "드롭  슬로커브",
+   "weight": "heavy",
+   "align": "left"
   },
   {
    "box": [
     645,
     243,
-    757,
+    900,
     269
    ],
-   "ko": "드롭커브",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    763,
-    243,
-    880,
-    269
-   ],
-   "ko": "S슬라이더",
-   "weight": "heavy"
+   "ko": "드롭커브  S슬라이더",
+   "weight": "heavy",
+   "align": "left"
   },
   {
    "box": [
     645,
     273,
-    727,
+    900,
     299
    ],
-   "ko": "슬러브",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    733,
-    273,
-    848,
-    299
-   ],
-   "ko": "너클커브",
-   "weight": "heavy"
+   "ko": "슬러브  너클커브",
+   "weight": "heavy",
+   "align": "left"
   },
   {
    "box": [
     645,
     303,
-    727,
+    900,
     329
    ],
-   "ko": "싱커",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    733,
-    303,
-    835,
-    329
-   ],
-   "ko": "H싱커",
-   "weight": "heavy"
+   "ko": "싱커  H싱커",
+   "weight": "heavy",
+   "align": "left"
   },
   {
    "box": [
     645,
     333,
-    735,
+    900,
     359
    ],
-   "ko": "스크루",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    745,
-    333,
-    840,
-    359
-   ],
-   "ko": "오리지널",
-   "weight": "heavy"
+   "ko": "스크루  오리지널",
+   "weight": "heavy",
+   "align": "left"
   },
   {
    "box": [
     645,
     363,
-    735,
+    900,
     389
    ],
-   "ko": "포시",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    745,
-    363,
-    805,
-    389
-   ],
-   "ko": "커브",
-   "weight": "heavy"
+   "ko": "포시  커브",
+   "weight": "heavy",
+   "align": "left"
   },
   {
    "box": [
     645,
     393,
-    713,
+    900,
     419
    ],
-   "ko": "너클",
-   "weight": "heavy"
+   "ko": "너클  SFF",
+   "weight": "heavy",
+   "align": "left"
   },
   {
    "box": [
     645,
     423,
-    783,
+    900,
     449
    ],
    "ko": "무빙패스트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left"
   }
  ]
 }

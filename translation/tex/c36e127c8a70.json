@@ -1,15 +1,1 @@
-{
- "hash": "c36e127c8a70",
- "items": [
-  {
-   "box": [
-    2,
-    2,
-    122,
-    22
-   ],
-   "ko": "오늘의 대전 상대",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"c36e127c8a70","items":[{"mode":"exact","box":[6,3,122,23],"base_tile":[4,3,5,23],"ko":"오늘의 대전 상대","weight":"heavy","fill":[215,235,255],"outline":[57,89,143],"t":2,"pad":1,"gh":17,"nores":true}]}

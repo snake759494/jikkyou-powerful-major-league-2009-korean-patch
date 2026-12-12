@@ -3,73 +3,175 @@
  "items": [
   {
    "box": [
-    112,
-    2,
-    176,
-    22
+    110,
+    1,
+    177,
+    24
    ],
    "ko": "우투",
-   "weight": "heavy"
+   "weight": "heavy",
+   "nosnap": true,
+   "gh": 19,
+   "fill": [
+    255,
+    100,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    112,
+    110,
     26,
-    176,
-    46
+    177,
+    49
    ],
    "ko": "좌투",
-   "weight": "heavy"
+   "weight": "heavy",
+   "nosnap": true,
+   "gh": 19,
+   "fill": [
+    20,
+    170,
+    60
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    112,
-    50,
-    176,
-    70
+    110,
+    51,
+    177,
+    74
    ],
    "ko": "양투",
-   "weight": "heavy"
+   "weight": "heavy",
+   "nosnap": true,
+   "gh": 19,
+   "fill": [
+    30,
+    90,
+    230
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    112,
+    110,
     76,
-    176,
-    96
+    177,
+    99
    ],
    "ko": "우타",
-   "weight": "heavy"
+   "weight": "heavy",
+   "nosnap": true,
+   "gh": 19,
+   "fill": [
+    255,
+    100,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    112,
-    100,
-    176,
-    120
+    110,
+    101,
+    177,
+    124
    ],
    "ko": "좌타",
-   "weight": "heavy"
+   "weight": "heavy",
+   "nosnap": true,
+   "gh": 19,
+   "fill": [
+    20,
+    170,
+    60
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    2,
-    64,
+    0,
+    60,
     110,
-    90
+    92
    ],
    "ko": "품절!",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "gh": 22,
+   "t": 2,
+   "pad": 0,
+   "align": "center",
+   "fill": [
+    215,
+    35,
+    35
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ]
   },
   {
    "box": [
-    2,
-    94,
+    0,
+    92,
     110,
-    120
+    125
    ],
    "ko": "입고 대기!",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "gh": 22,
+   "t": 2,
+   "pad": 0,
+   "align": "center",
+   "fill": [
+    40,
+    90,
+    220
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ]
   }
  ]
 }

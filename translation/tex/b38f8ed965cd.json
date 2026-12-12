@@ -2,44 +2,119 @@
  "hash": "b38f8ed965cd",
  "items": [
   {
-   "box": [
-    22,
-    135,
-    72,
-    155
-   ],
+   "mode": "exact",
+   "weight": "heavy",
+   "align": "center",
+   "t": 2,
    "ko": "타격",
-   "weight": "heavy"
+   "box": [
+    26,
+    136,
+    72,
+    156
+   ],
+   "background_index": 196,
+   "fill": [
+    200,
+    90,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "gh": 16
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "align": "center",
+   "t": 2,
+   "ko": "번트",
    "box": [
     30,
-    162,
-    85,
+    159,
+    86,
     182
    ],
-   "ko": "번트",
-   "weight": "heavy"
+   "base_tile": [
+    8,
+    159,
+    26,
+    181
+   ],
+   "fill": [
+    60,
+    60,
+    60
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "gh": 18
   },
   {
-   "box": [
-    28,
-    185,
-    85,
-    205
-   ],
+   "mode": "exact",
+   "weight": "heavy",
+   "align": "center",
+   "t": 2,
    "ko": "스윙",
-   "weight": "heavy"
+   "box": [
+    27,
+    185,
+    86,
+    207
+   ],
+   "base_tile": [
+    8,
+    185,
+    26,
+    207
+   ],
+   "fill": [
+    60,
+    60,
+    60
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "gh": 18
   },
   {
-   "box": [
-    30,
-    226,
-    115,
-    248
-   ],
+   "mode": "exact",
+   "weight": "heavy",
+   "align": "center",
+   "t": 2,
    "ko": "중계 송구",
-   "weight": "heavy"
+   "box": [
+    33,
+    227,
+    116,
+    251
+   ],
+   "base_tile": [
+    20,
+    227,
+    30,
+    251
+   ],
+   "fill": [
+    60,
+    60,
+    60
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "gh": 18
   },
   {
    "box": [
@@ -62,44 +137,104 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "align": "center",
+   "t": 2,
+   "ko": "송구",
    "box": [
-    155,
+    160,
     152,
-    205,
+    206,
     172
    ],
-   "ko": "송구",
-   "weight": "heavy"
+   "background_index": 206,
+   "fill": [
+    120,
+    50,
+    160
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "gh": 16
   },
   {
-   "box": [
-    115,
-    178,
-    250,
-    200
-   ],
+   "mode": "exact",
+   "weight": "heavy",
+   "align": "center",
+   "t": 2,
    "ko": "각 루 송구·견제",
-   "weight": "heavy"
-  },
-  {
    "box": [
-    162,
-    210,
-    208,
-    250
+    116,
+    180,
+    246,
+    201
    ],
-   "ko": "공격 조작",
-   "weight": "heavy"
+   "fill": [
+    60,
+    60,
+    60
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "gh": 16,
+   "background_index": 231
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "align": "center",
+   "t": 2,
+   "ko": "공격\n조작",
+   "box": [
+    163,
+    211,
+    205,
+    252
+   ],
+   "background_index": 185,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    140,
+    60,
+    20
+   ],
+   "gh": 36
+  },
+  {
+   "mode": "exact",
+   "weight": "heavy",
+   "align": "center",
+   "t": 2,
+   "ko": "수비\n조작",
    "box": [
     212,
-    210,
-    256,
-    250
+    211,
+    254,
+    252
    ],
-   "ko": "수비 조작",
-   "weight": "heavy"
+   "background_index": 179,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    40,
+    130
+   ],
+   "gh": 36
   }
  ]
 }

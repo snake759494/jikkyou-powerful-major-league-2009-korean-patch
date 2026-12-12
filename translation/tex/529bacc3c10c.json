@@ -22,104 +22,264 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
    "box": [
-    72,
-    296,
+    57,
+    295,
     256,
-    312
+    314
    ],
+   "background_index": 0,
    "ko": "마크는 전 경기에 등판한 투수",
-   "weight": "bold"
-  },
-  {
-   "box": [
-    40,
-    318,
-    85,
-    334
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    55
    ],
-   "ko": "입니다.",
-   "weight": "bold"
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
-    90,
-    318,
-    165,
-    334
+    38,
+    316,
+    87,
+    335
+   ],
+   "background_index": 0,
+   "ko": "입니다.",
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    55
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    94,
+    316,
+    158,
+    336
+   ],
+   "base_tile": [
+    94,
+    316,
+    96,
+    336
    ],
    "ko": "컨디션 마크",
-   "weight": "bold"
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    55
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
     172,
-    318,
-    256,
-    334
+    316,
+    250,
+    336
+   ],
+   "base_tile": [
+    94,
+    316,
+    96,
+    336
    ],
    "ko": "전 경기 등판 투수",
-   "weight": "bold"
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    55
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    66,
-    340,
+    64,
+    338,
     256,
-    357
+    359
    ],
+   "background_index": 0,
    "ko": "를 누르면 투수 정보를 전환할 수 있",
-   "weight": "bold"
-  },
-  {
-   "box": [
-    40,
-    362,
-    90,
-    378
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    55
    ],
-   "ko": "습니다.",
-   "weight": "bold"
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
-    120,
-    362,
-    210,
-    378
+    64,
+    361,
+    108,
+    380
+   ],
+   "background_index": 0,
+   "ko": "습니다.",
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    55
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    153,
+    361,
+    225,
+    381
+   ],
+   "base_tile": [
+    94,
+    316,
+    96,
+    336
    ],
    "ko": "스태미나 게이지",
-   "weight": "bold"
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    55
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
     45,
-    385,
-    120,
-    401
+    384,
+    119,
+    404
+   ],
+   "base_tile": [
+    94,
+    316,
+    96,
+    336
    ],
    "ko": "불펜 게이지",
-   "weight": "bold"
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    55
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    148,
-    415,
-    195,
-    428
+    140,
+    416,
+    190,
+    433
    ],
+   "background_index": 0,
    "ko": "컨트롤",
-   "weight": "bold"
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    55
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    197,
-    415,
-    235,
-    428
+    190,
+    416,
+    234,
+    433
    ],
+   "background_index": 0,
    "ko": "스태미나",
-   "weight": "bold"
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    55
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
    "box": [

@@ -3,83 +3,259 @@
  "items": [
   {
    "box": [
-    10,
-    2,
-    90,
-    25
+    5,
+    5,
+    89,
+    22
    ],
    "ko": "가타카나",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    2,
+    2,
+    92,
+    25
+   ],
+   "mode": "exact",
+   "background_index": 232,
+   "outline": [
+    65,
+    82,
+    47
+   ],
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "gh": 15,
+   "pad": 1
   },
   {
    "box": [
-    2,
-    30,
-    92,
-    50
+    5,
+    32,
+    89,
+    49
    ],
    "ko": "알파벳",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    2,
+    29,
+    92,
+    52
+   ],
+   "mode": "exact",
+   "background_index": 232,
+   "outline": [
+    65,
+    82,
+    47
+   ],
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "gh": 15,
+   "pad": 1
   },
   {
    "box": [
-    2,
-    57,
-    92,
-    75
+    5,
+    59,
+    89,
+    76
    ],
    "ko": "지우기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    2,
+    56,
+    92,
+    79
+   ],
+   "mode": "exact",
+   "background_index": 226,
+   "outline": [
+    88,
+    59,
+    79
+   ],
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "gh": 15,
+   "pad": 1
   },
   {
    "box": [
-    2,
-    85,
-    92,
+    5,
+    86,
+    89,
     103
    ],
    "ko": "취소",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    2,
+    83,
+    92,
+    106
+   ],
+   "mode": "exact",
+   "background_index": 178,
+   "outline": [
+    64,
+    40,
+    73
+   ],
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "gh": 15,
+   "pad": 1
   },
   {
    "box": [
+    5,
+    113,
+    89,
+    130
+   ],
+   "ko": "기본",
+   "weight": "heavy",
+   "obox": [
     2,
-    112,
+    110,
     92,
     133
    ],
-   "ko": "기본",
-   "weight": "heavy"
+   "mode": "exact",
+   "background_index": 232,
+   "outline": [
+    65,
+    82,
+    47
+   ],
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "gh": 15,
+   "pad": 1
   },
   {
    "box": [
-    2,
+    5,
     140,
+    89,
+    157
+   ],
+   "ko": "한글",
+   "weight": "heavy",
+   "obox": [
+    2,
+    137,
     92,
     160
    ],
-   "ko": "한글",
-   "weight": "heavy"
+   "mode": "exact",
+   "background_index": 232,
+   "outline": [
+    65,
+    82,
+    47
+   ],
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "gh": 15,
+   "pad": 1
   },
   {
    "box": [
-    2,
+    5,
     167,
-    92,
-    185
+    89,
+    184
    ],
    "ko": "특수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    2,
+    164,
+    92,
+    187
+   ],
+   "mode": "exact",
+   "background_index": 232,
+   "outline": [
+    65,
+    82,
+    47
+   ],
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "gh": 15,
+   "pad": 1
   },
   {
    "box": [
+    100,
+    200,
+    184,
+    217
+   ],
+   "ko": "영숫자",
+   "weight": "heavy",
+   "obox": [
     97,
     197,
     187,
     220
    ],
-   "ko": "영숫자",
-   "weight": "heavy"
+   "mode": "exact",
+   "background_index": 232,
+   "outline": [
+    65,
+    82,
+    47
+   ],
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "gh": 15,
+   "pad": 1
   },
   {
    "box": [
@@ -89,17 +265,47 @@
     23
    ],
    "ko": "팀 로고",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 16,
+   "pad": 1
   },
   {
    "box": [
-    185,
+    177,
     5,
     225,
     23
    ],
    "ko": "홈",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 16,
+   "pad": 1
   },
   {
    "box": [
@@ -109,17 +315,47 @@
     50
    ],
    "ko": "팀 깃발",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 16,
+   "pad": 1
   },
   {
    "box": [
-    182,
+    174,
     33,
     227,
     55
    ],
    "ko": "원정",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 16,
+   "pad": 1
   },
   {
    "box": [
@@ -129,17 +365,47 @@
     78
    ],
    "ko": "팀 마크",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 16,
+   "pad": 1
   },
   {
    "box": [
-    185,
+    177,
     60,
     223,
     78
    ],
    "ko": "마크",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 16,
+   "pad": 1
   },
   {
    "box": [
@@ -149,17 +415,47 @@
     105
    ],
    "ko": "팀 이름",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 16,
+   "pad": 1
   },
   {
    "box": [
-    184,
-    88,
+    182,
+    86,
     256,
-    123
+    124
    ],
-   "ko": "스프링 트레이닝",
-   "weight": "heavy"
+   "ko": "스프링\n트레이닝",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 30,
+   "pad": 1
   },
   {
    "box": [
@@ -169,17 +465,47 @@
     135
    ],
    "ko": "연고지",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 16,
+   "pad": 1
   },
   {
    "box": [
     176,
-    129,
-    251,
+    128,
+    252,
     162
    ],
    "ko": "홈구장",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 20,
+   "pad": 1
   },
   {
    "box": [
@@ -189,7 +515,22 @@
     163
    ],
    "ko": "캠프지",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 16,
+   "pad": 1
   },
   {
    "box": [
@@ -199,37 +540,97 @@
     190
    ],
    "ko": "팀 이니셜",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 16,
+   "pad": 1
   },
   {
    "box": [
-    200,
+    192,
     165,
     250,
     183
    ],
    "ko": "팀 깃발",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 16,
+   "pad": 1
   },
   {
    "box": [
-    200,
+    192,
     192,
     248,
     213
    ],
    "ko": "팀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 20,
+   "pad": 1
   },
   {
    "box": [
-    200,
-    220,
-    250,
-    240
+    192,
+    218,
+    252,
+    246
    ],
    "ko": "마크",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 20,
+   "pad": 1
   },
   {
    "box": [
@@ -239,7 +640,22 @@
     248
    ],
    "ko": "팀 로고",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 20,
+   "pad": 1
   }
  ]
 }

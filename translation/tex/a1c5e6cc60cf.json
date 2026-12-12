@@ -2,14 +2,57 @@
  "hash": "a1c5e6cc60cf",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    8,
-    96,
-    122,
-    116
+    0,
+    110,
+    128,
+    120
+   ],
+   "background_index": 0,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    3,
+    108,
+    125,
+    110
+   ],
+   "background_index": 255,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    4,
+    90,
+    124,
+    108
+   ],
+   "base_tile": [
+    4,
+    80,
+    124,
+    90
    ],
    "ko": "빵빠카 파크",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    80,
+    170
+   ],
+   "t": 2,
+   "gh": 15,
+   "pad": 0,
+   "align": "center"
   }
  ]
 }

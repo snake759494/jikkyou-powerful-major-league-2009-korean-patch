@@ -3,73 +3,177 @@
  "items": [
   {
    "box": [
-    70,
-    33,
-    420,
-    62
+    66,
+    28,
+    430,
+    66
    ],
    "ko": "「표시 설정」의 「얼굴 타입」에 대해",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 247,
+   "text_box": [
+    70,
+    32,
+    426,
+    62
+   ],
+   "fill": [
+    245,
+    80,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    60,
-    76,
-    450,
-    96
+    56,
+    75,
+    456,
+    97
    ],
    "ko": "현재 「선수 오리지널 얼굴」이 꺼져 있으므로",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 247,
+   "fill": [
+    150,
+    70,
+    20
+   ],
+   "outline": [
+    250,
+    250,
+    250
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [
-    60,
+    56,
     97,
-    450,
-    117
+    456,
+    118
    ],
    "ko": "외모 설정의 「액세서리 1」「액세서리 2」는",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 247,
+   "fill": [
+    150,
+    70,
+    20
+   ],
+   "outline": [
+    250,
+    250,
+    250
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [
-    60,
+    56,
     118,
-    450,
-    138
+    456,
+    140
    ],
    "ko": "경기 중에 표시되지 않습니다.",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 247,
+   "fill": [
+    150,
+    70,
+    20
+   ],
+   "outline": [
+    250,
+    250,
+    250
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [
-    60,
-    158,
-    450,
-    178
+    56,
+    157,
+    456,
+    179
    ],
    "ko": "「액세서리 1」「액세서리 2」를 표시하려면",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 247,
+   "fill": [
+    150,
+    70,
+    20
+   ],
+   "outline": [
+    250,
+    250,
+    250
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [
-    60,
+    56,
     179,
-    450,
-    199
+    456,
+    200
    ],
    "ko": "「표시 설정」의 「얼굴 타입」을 「선수 오리지널 얼굴」로",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 247,
+   "fill": [
+    150,
+    70,
+    20
+   ],
+   "outline": [
+    250,
+    250,
+    250
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [
-    60,
+    56,
     200,
-    450,
-    220
+    456,
+    222
    ],
    "ko": "설정해 주세요.",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 247,
+   "fill": [
+    150,
+    70,
+    20
+   ],
+   "outline": [
+    250,
+    250,
+    250
+   ],
+   "t": 1,
+   "align": "left"
   }
  ]
 }

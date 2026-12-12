@@ -3,53 +3,148 @@
  "items": [
   {
    "box": [
-    311,
-    24,
-    473,
-    53
+    300,
+    20,
+    484,
+    57
    ],
    "ko": "리그 모드에서",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 255,
+   "text_box": [
+    304,
+    23,
+    480,
+    54
+   ],
+   "fill": [
+    30,
+    160,
+    140
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1
   },
   {
    "box": [
-    296,
-    60,
-    485,
-    89
+    290,
+    56,
+    492,
+    92
    ],
    "ko": "1일째 경기 전에",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 255,
+   "text_box": [
+    294,
+    59,
+    488,
+    89
+   ],
+   "fill": [
+    30,
+    160,
+    140
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1
   },
   {
    "box": [
-    343,
-    130,
-    437,
-    159
+    330,
+    126,
+    450,
+    161
    ],
    "ko": "을 누르면",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 255,
+   "text_box": [
+    334,
+    129,
+    446,
+    158
+   ],
+   "fill": [
+    30,
+    160,
+    140
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1
   },
   {
    "box": [
-    298,
+    292,
     161,
-    482,
-    195
+    488,
+    199
    ],
    "ko": "플레이오프 모드",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 255,
+   "text_box": [
+    296,
+    164,
+    484,
+    196
+   ],
+   "fill": [
+    170,
+    0,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1
   },
   {
    "box": [
-    332,
-    200,
-    450,
-    228
+    320,
+    197,
+    462,
+    232
    ],
    "ko": "가 됩니다",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 255,
+   "text_box": [
+    324,
+    200,
+    458,
+    229
+   ],
+   "fill": [
+    30,
+    160,
+    140
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1
   }
  ]
 }

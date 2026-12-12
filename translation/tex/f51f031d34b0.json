@@ -2,14 +2,77 @@
  "hash": "f51f031d34b0",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    5,
-    96,
+    4,
+    112,
+    124,
+    114
+   ],
+   "background_index": 253,
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    4,
+    114,
     124,
     115
    ],
+   "background_index": 220,
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    4,
+    115,
+    124,
+    124
+   ],
+   "background_index": 0,
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    4,
+    94,
+    124,
+    112
+   ],
+   "base_tile": [
+    4,
+    84,
+    124,
+    94
+   ],
+   "text_box": [
+    4,
+    95,
+    124,
+    112
+   ],
    "ko": "돌핀 스타디움",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    90,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 15,
+   "nores": true,
+   "pad": 1
   }
  ]
 }

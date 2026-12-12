@@ -1,15 +1,1 @@
-{
- "hash": "e9cde98d9deb",
- "items": [
-  {
-   "box": [
-    2,
-    6,
-    111,
-    25
-   ],
-   "ko": "주간 커맨드 횟수",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"e9cde98d9deb","items":[{"box":[2,5,111,26],"ko":"주간 커맨드 횟수","weight":"heavy","nores":true,"nosnap":true,"gh":21}]}

@@ -3,93 +3,228 @@
  "items": [
   {
    "box": [
-    15,
+    13,
     1,
-    191,
-    19
+    193,
+    20
    ],
    "ko": "그룹 연습 가능 인원 남은",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    217,
-    1,
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
     235,
-    19
+    235
    ],
-   "ko": "명",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    6,
-    22,
-    230,
-    42
-   ],
-   "ko": "연습 정원은 16명까지입니다",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    118,
-    43,
-    174,
+   "outline": [
+    180,
+    50,
     60
    ],
-   "ko": "빈칸 ×",
-   "weight": "xbold"
+   "t": 1.5,
+   "pad": 1,
+   "gh": 16
   },
   {
    "box": [
-    21,
+    215,
+    1,
+    237,
+    20
+   ],
+   "ko": "명",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    235,
+    235
+   ],
+   "outline": [
+    180,
+    50,
+    60
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 16
+  },
+  {
+   "box": [
+    4,
+    22,
+    232,
+    43
+   ],
+   "ko": "연습 정원은 16명까지입니다",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    235,
+    235
+   ],
+   "outline": [
+    180,
+    50,
+    60
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 16
+  },
+  {
+   "box": [
+    116,
+    43,
+    176,
+    61
+   ],
+   "ko": "빈칸 ×",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    235,
+    235
+   ],
+   "outline": [
+    180,
+    50,
+    60
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 16
+  },
+  {
+   "box": [
+    19,
     67,
-    205,
-    86
+    207,
+    87
    ],
    "ko": "연습을 선택하세요",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    235,
+    235
+   ],
+   "outline": [
+    180,
+    50,
+    60
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 16
   },
   {
    "box": [
-    118,
+    116,
     87,
-    174,
-    104
+    176,
+    105
    ],
    "ko": "빈칸 ×",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    235,
+    235
+   ],
+   "outline": [
+    180,
+    50,
+    60
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 16
   },
   {
    "box": [
-    40,
+    38,
     111,
-    195,
-    129
+    197,
+    130
    ],
    "ko": "그룹으로 묶을",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    235,
+    235
+   ],
+   "outline": [
+    180,
+    50,
+    60
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 16
   },
   {
    "box": [
-    26,
+    24,
     130,
-    205,
-    148
+    207,
+    149
    ],
    "ko": "상대를 선택하세요",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    235,
+    235
+   ],
+   "outline": [
+    180,
+    50,
+    60
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 16
   },
   {
    "box": [
-    21,
+    19,
     164,
-    211,
-    183
+    213,
+    184
    ],
    "ko": "그룹은 3명까지입니다",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    235,
+    235
+   ],
+   "outline": [
+    180,
+    50,
+    60
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 16
   },
   {
    "box": [
@@ -123,53 +258,131 @@
   },
   {
    "box": [
-    245,
-    125,
-    305,
-    145
+    243,
+    124,
+    308,
+    146
    ],
    "ko": "그룹",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    312,
+    124,
+    318,
+    146
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    60,
+    140
+   ],
+   "t": 1.5,
+   "gh": 14
   },
   {
    "box": [
-    5,
-    203,
-    115,
-    245
+    0,
+    198,
+    122,
+    250
    ],
    "ko": "만원입니다",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    215,
+    40
+   ],
+   "outline": [
+    30,
+    60,
+    200
+   ],
+   "t": 2,
+   "gh": 26
   },
   {
    "box": [
-    136,
+    134,
     199,
-    200,
-    221
+    202,
+    222
    ],
    "ko": "연습 중",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    80
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 16
   },
   {
    "box": [
-    235,
+    233,
     190,
-    320,
-    210
+    322,
+    211
    ],
    "ko": "연습 항목",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    80
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 16
   },
   {
    "box": [
-    245,
+    243,
     215,
-    310,
-    236
+    312,
+    237
    ],
    "ko": "선수명",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    80
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 16
   }
  ]
 }

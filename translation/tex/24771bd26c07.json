@@ -3,73 +3,171 @@
  "items": [
   {
    "box": [
+    1,
     2,
-    2,
-    38,
+    104,
     23
    ],
    "ko": "경력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    235,
+    250,
+    220
+   ],
+   "outline": [
+    40,
+    140,
+    40
+   ],
+   "t": 2,
+   "align": "left",
+   "nosnap": true,
+   "gh": 18
   },
   {
    "box": [
-    2,
+    1,
     26,
-    52,
-    45
+    104,
+    47
    ],
    "ko": "능력형",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    235,
+    250,
+    220
+   ],
+   "outline": [
+    40,
+    140,
+    40
+   ],
+   "t": 2,
+   "align": "left",
+   "nosnap": true,
+   "gh": 18
   },
   {
    "box": [
-    2,
+    1,
     50,
-    99,
-    70
+    104,
+    71
    ],
    "ko": "어필 포인트1",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    235,
+    250,
+    220
+   ],
+   "outline": [
+    40,
+    140,
+    40
+   ],
+   "t": 2,
+   "align": "left",
+   "nosnap": true,
+   "gh": 18
   },
   {
    "box": [
-    2,
+    1,
     73,
-    99,
+    104,
     94
    ],
    "ko": "어필 포인트2",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    235,
+    250,
+    220
+   ],
+   "outline": [
+    40,
+    140,
+    40
+   ],
+   "t": 2,
+   "align": "left",
+   "nosnap": true,
+   "gh": 18
   },
   {
    "box": [
-    2,
+    1,
     97,
-    90,
-    117
+    104,
+    118
    ],
    "ko": "약점",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    235,
+    250,
+    220
+   ],
+   "outline": [
+    40,
+    140,
+    40
+   ],
+   "t": 2,
+   "align": "left",
+   "nosnap": true,
+   "gh": 18
   },
   {
    "box": [
-    2,
+    1,
     120,
-    38,
-    142
+    104,
+    141
    ],
    "ko": "가족",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    235,
+    250,
+    220
+   ],
+   "outline": [
+    40,
+    140,
+    40
+   ],
+   "t": 2,
+   "align": "left",
+   "nosnap": true,
+   "gh": 18
   },
   {
    "box": [
-    2,
+    1,
     145,
-    67,
-    168
+    104,
+    166
    ],
    "ko": "드래프트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    235,
+    250,
+    220
+   ],
+   "outline": [
+    40,
+    140,
+    40
+   ],
+   "t": 2,
+   "align": "left",
+   "nosnap": true,
+   "gh": 18
   }
  ]
 }

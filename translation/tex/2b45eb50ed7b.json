@@ -9,7 +9,22 @@
     23
    ],
    "ko": "통산",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -19,7 +34,22 @@
     23
    ],
    "ko": "본",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -29,7 +59,22 @@
     23
    ],
    "ko": "루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -39,7 +84,22 @@
     23
    ],
    "ko": "타",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -49,7 +109,22 @@
     23
    ],
    "ko": "사이클",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -59,7 +134,22 @@
     23
    ],
    "ko": "앞으로",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -69,7 +159,22 @@
     47
    ],
    "ko": "점",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -79,7 +184,22 @@
     47
    ],
    "ko": "이",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -89,7 +209,22 @@
     47
    ],
    "ko": "삼",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -99,7 +234,22 @@
     47
    ],
    "ko": "진",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -109,7 +259,22 @@
     47
    ],
    "ko": "희",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -119,7 +284,22 @@
     47
    ],
    "ko": "가 나오면",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -129,7 +309,22 @@
     47
    ],
    "ko": "아웃",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -139,7 +334,22 @@
     71
    ],
    "ko": "최다",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -149,7 +359,22 @@
     71
    ],
    "ko": "경신",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -159,7 +384,22 @@
     71
    ],
    "ko": "기록",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -169,7 +409,22 @@
     71
    ],
    "ko": "단타",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -179,7 +434,22 @@
     71
    ],
    "ko": "명",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -189,7 +459,22 @@
     95
    ],
    "ko": "까지",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -199,7 +484,22 @@
     95
    ],
    "ko": "승",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -209,7 +509,22 @@
     95
    ],
    "ko": "안",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -219,7 +534,22 @@
     95
    ],
    "ko": "리",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -229,7 +559,22 @@
     95
    ],
    "ko": "노히트노런",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -239,7 +584,22 @@
     119
    ],
    "ko": "탈",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -249,7 +609,22 @@
     119
    ],
    "ko": "달성",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -259,7 +634,22 @@
     119
    ],
    "ko": "퍼펙트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -269,7 +659,22 @@
     119
    ],
    "ko": "시즌",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -279,7 +684,22 @@
     119
    ],
    "ko": "세이브",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -289,7 +709,22 @@
     143
    ],
    "ko": "메이저",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -299,7 +734,22 @@
     143
    ],
    "ko": "첫",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -309,7 +759,22 @@
     143
    ],
    "ko": "최종",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -319,7 +784,22 @@
     143
    ],
    "ko": "타석",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   },
   {
    "box": [
@@ -329,7 +809,22 @@
     143
    ],
    "ko": "등판",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   }
  ]
 }

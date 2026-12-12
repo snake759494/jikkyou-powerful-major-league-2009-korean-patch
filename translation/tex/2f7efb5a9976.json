@@ -9,7 +9,9 @@
     63
    ],
    "ko": "표준",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
@@ -19,7 +21,9 @@
     89
    ],
    "ko": "고속",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 17,
+   "align": "center"
   },
   {
    "box": [
@@ -29,7 +33,9 @@
     116
    ],
    "ko": "배",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center"
   },
   {
    "box": [
@@ -39,7 +45,9 @@
     141
    ],
    "ko": "배",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center"
   },
   {
    "box": [
@@ -49,7 +57,9 @@
     166
    ],
    "ko": "배",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center"
   },
   {
    "box": [
@@ -59,7 +69,9 @@
     193
    ],
    "ko": "초고속",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 17,
+   "align": "center"
   }
  ]
 }

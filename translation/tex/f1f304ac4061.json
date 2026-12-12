@@ -3,83 +3,245 @@
  "items": [
   {
    "box": [
-    8,
-    43,
+    7,
+    41,
     108,
-    60
+    63
    ],
    "ko": "이번 시즌",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    104,
+    41,
+    105,
+    63
+   ],
+   "fill": [
+    210,
+    240,
+    255
+   ],
+   "outline": [
+    20,
+    70,
+    140
+   ],
+   "t": 2,
+   "gh": 15,
+   "nores": true
   },
   {
    "box": [
-    28,
-    71,
-    48,
-    88
+    7,
+    69,
+    108,
+    91
    ],
    "ko": "대",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    104,
+    69,
+    105,
+    91
+   ],
+   "fill": [
+    210,
+    240,
+    255
+   ],
+   "outline": [
+    20,
+    70,
+    140
+   ],
+   "t": 2,
+   "gh": 15,
+   "nores": true,
+   "align": "left",
+   "text_box": [
+    22,
+    69,
+    60,
+    91
+   ]
   },
   {
    "box": [
-    8,
-    99,
+    7,
+    97,
     108,
-    116
+    119
    ],
    "ko": "득점권",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    104,
+    97,
+    105,
+    119
+   ],
+   "fill": [
+    210,
+    240,
+    255
+   ],
+   "outline": [
+    20,
+    70,
+    140
+   ],
+   "t": 2,
+   "gh": 15,
+   "nores": true
   },
   {
    "box": [
-    8,
-    127,
+    7,
+    125,
     108,
-    144
+    147
    ],
    "ko": "최근 5경기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    104,
+    125,
+    105,
+    147
+   ],
+   "fill": [
+    210,
+    240,
+    255
+   ],
+   "outline": [
+    20,
+    70,
+    140
+   ],
+   "t": 2,
+   "gh": 15,
+   "nores": true
   },
   {
    "box": [
-    8,
-    155,
+    7,
+    153,
     108,
-    172
+    175
    ],
    "ko": "올스타",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    104,
+    153,
+    105,
+    175
+   ],
+   "fill": [
+    210,
+    240,
+    255
+   ],
+   "outline": [
+    20,
+    70,
+    140
+   ],
+   "t": 2,
+   "gh": 15,
+   "nores": true
   },
   {
    "box": [
-    8,
-    183,
+    7,
+    181,
     108,
-    200
+    203
    ],
    "ko": "월드 시리즈",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    104,
+    69,
+    105,
+    91
+   ],
+   "fill": [
+    210,
+    240,
+    255
+   ],
+   "outline": [
+    20,
+    70,
+    140
+   ],
+   "t": 2,
+   "gh": 15,
+   "nores": true
   },
   {
    "box": [
     2,
-    208,
-    75,
-    224
+    206,
+    60,
+    226
    ],
    "ko": "정보 전환",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 1.5,
+   "gh": 14,
+   "pad": 1
   },
   {
    "box": [
-    8,
-    230,
+    7,
+    228,
     108,
-    248
+    251
    ],
    "ko": "포스트시즌",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    104,
+    69,
+    105,
+    91
+   ],
+   "fill": [
+    210,
+    240,
+    255
+   ],
+   "outline": [
+    20,
+    70,
+    140
+   ],
+   "t": 2,
+   "gh": 15,
+   "nores": true
   }
  ]
 }

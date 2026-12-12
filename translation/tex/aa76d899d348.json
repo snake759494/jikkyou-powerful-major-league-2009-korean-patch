@@ -33,33 +33,96 @@
   },
   {
    "box": [
-    2,
-    145,
-    40,
-    168
+    1,
+    139,
+    62,
+    175
    ],
    "ko": "만들기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    150,
+    215,
+    50
+   ],
+   "outline": [
+    40,
+    90,
+    10
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 24,
+   "text_box": [
+    3,
+    142,
+    59,
+    172
+   ]
   },
   {
    "box": [
-    67,
-    145,
-    112,
-    168
+    63,
+    139,
+    120,
+    175
    ],
    "ko": "지우기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    235,
+    195,
+    80
+   ],
+   "outline": [
+    110,
+    70,
+    10
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 24,
+   "text_box": [
+    65,
+    142,
+    117,
+    172
+   ]
   },
   {
    "box": [
-    127,
-    145,
-    190,
-    168
+    121,
+    139,
+    198,
+    175
    ],
    "ko": "복사",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    245,
+    120,
+    150
+   ],
+   "outline": [
+    130,
+    20,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 24,
+   "text_box": [
+    123,
+    142,
+    195,
+    172
+   ]
   },
   {
    "box": [
@@ -90,6 +153,28 @@
    ],
    "ko": "지우기",
    "weight": "heavy"
+  },
+  {
+   "box": [
+    0,
+    62,
+    24,
+    112
+   ],
+   "ko": "성",
+   "weight": "heavy",
+   "gh": 26,
+   "nosnap": true,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ]
   }
  ]
 }

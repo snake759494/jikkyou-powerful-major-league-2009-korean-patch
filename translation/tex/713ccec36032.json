@@ -2,74 +2,202 @@
  "hash": "713ccec36032",
  "items": [
   {
+   "mode": "exact",
    "box": [
+    146,
+    20,
+    354,
+    53
+   ],
+   "background_index": 249,
+   "ko": "선수 카드에 대해",
+   "weight": "heavy",
+   "fill": [
+    240,
+    90,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "text_box": [
     150,
     24,
     350,
     50
-   ],
-   "ko": "선수 카드에 대해",
-   "weight": "heavy"
+   ]
   },
   {
+   "mode": "exact",
    "box": [
-    76,
-    64,
-    432,
-    84
+    74,
+    63,
+    434,
+    85
    ],
+   "background_index": 249,
    "ko": "「숍」에서 구입한 선수 카드는 「선수 카드」",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    150,
+    70,
+    20
+   ],
+   "outline": [
+    250,
+    250,
+    250
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
-    76,
-    86,
-    432,
-    104
+    74,
+    85,
+    434,
+    105
    ],
+   "background_index": 249,
    "ko": "모드에서 볼 수 있습니다.",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    150,
+    70,
+    20
+   ],
+   "outline": [
+    250,
+    250,
+    250
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
-    76,
-    106,
-    432,
-    124
+    74,
+    105,
+    434,
+    125
    ],
+   "background_index": 249,
    "ko": "이미 가진 카드는 중복 카드로",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    150,
+    70,
+    20
+   ],
+   "outline": [
+    250,
+    250,
+    250
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
-    76,
-    126,
-    432,
-    144
+    74,
+    125,
+    434,
+    145
    ],
+   "background_index": 249,
    "ko": "보관됩니다.",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    150,
+    70,
+    20
+   ],
+   "outline": [
+    250,
+    250,
+    250
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
-    76,
-    146,
-    432,
-    166
+    74,
+    145,
+    142,
+    167
    ],
-   "ko": "중복 카드 20장마다 아직 없는",
-   "weight": "xbold"
+   "background_index": 249,
+   "ko": "중복 카드",
+   "weight": "heavy",
+   "fill": [
+    230,
+    60,
+    40
+   ],
+   "outline": [
+    250,
+    250,
+    250
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
-    76,
-    168,
-    432,
-    188
+    145,
+    145,
+    434,
+    167
    ],
+   "background_index": 249,
+   "ko": "20장마다 아직 없는",
+   "weight": "heavy",
+   "fill": [
+    150,
+    70,
+    20
+   ],
+   "outline": [
+    250,
+    250,
+    250
+   ],
+   "t": 1,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    74,
+    167,
+    434,
+    189
+   ],
+   "background_index": 249,
    "ko": "선수 카드 1장과 자동으로 교환됩니다.",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    150,
+    70,
+    20
+   ],
+   "outline": [
+    250,
+    250,
+    250
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [

@@ -1,15 +1,1 @@
-{
- "hash": "dc5be004e2b3",
- "items": [
-  {
-   "box": [
-    172,
-    27,
-    344,
-    75
-   ],
-   "ko": "경기 종료",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"dc5be004e2b3","items":[{"mode":"exact","box":[165,22,352,80],"base_tile":[150,22,152,80],"text_box":[172,27,344,75],"ko":"경기 종료","weight":"heavy","fill":[80,130,235],"outline":[20,40,120],"t":2,"align":"center"}]}

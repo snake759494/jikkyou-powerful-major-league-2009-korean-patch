@@ -10,7 +10,13 @@
    ],
    "ko": "밀러 파크",
    "weight": "heavy",
-   "mode": "mask"
+   "mode": "mask",
+   "erase_box": [
+    108,
+    1,
+    256,
+    31
+   ]
   }
  ]
 }

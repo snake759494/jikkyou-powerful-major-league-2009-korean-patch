@@ -3,163 +3,387 @@
  "items": [
   {
    "box": [
-    4,
     5,
-    74,
+    4,
+    73,
     26
    ],
    "ko": "찬스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    5,
-    152,
+    83,
+    4,
+    151,
     26
    ],
    "ko": "안정도",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    35,
-    74,
+    5,
+    34,
+    73,
     56
    ],
    "ko": "대좌투수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    35,
-    152,
+    83,
+    34,
+    151,
     56
    ],
    "ko": "대핀치",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    65,
-    74,
+    5,
+    64,
+    73,
     86
    ],
-   "ko": "서브포지",
-   "weight": "heavy"
+   "ko": "서브포지션",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    65,
-    152,
+    83,
+    64,
+    151,
     86
    ],
    "ko": "대좌타자",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    159,
-    65,
-    230,
+    160,
+    64,
+    229,
     86
    ],
    "ko": "맷집",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    95,
-    74,
+    5,
+    94,
+    73,
     116
    ],
    "ko": "부상 내성",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    95,
-    152,
+    83,
+    94,
+    151,
     116
    ],
    "ko": "대주자",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    125,
-    74,
+    5,
+    124,
+    73,
     146
    ],
    "ko": "도루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    125,
-    152,
+    83,
+    124,
+    151,
     146
    ],
    "ko": "볼끝",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    155,
-    74,
+    5,
+    154,
+    73,
     176
    ],
    "ko": "주루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    155,
-    152,
+    83,
+    154,
+    151,
     176
    ],
    "ko": "예리함",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    4,
-    185,
-    74,
+    5,
+    184,
+    73,
     206
    ],
    "ko": "송구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    185,
-    152,
+    83,
+    184,
+    151,
     206
    ],
    "ko": "퀵",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    82,
-    215,
-    152,
+    83,
+    214,
+    151,
     236
    ],
    "ko": "회복",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 11,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   }
  ]
 }

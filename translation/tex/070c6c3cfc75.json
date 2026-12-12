@@ -3,83 +3,243 @@
  "items": [
   {
    "box": [
-    5,
-    4,
-    101,
-    24
+    6,
+    2,
+    100,
+    25
    ],
    "ko": "파워포켓",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    10,
+    58,
+    12,
+    81
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    60,
+    200
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
    "box": [
     112,
-    4,
+    2,
     208,
-    24
+    25
    ],
    "ko": "파워프로15",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    10,
+    58,
+    12,
+    81
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    60,
+    200
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
    "box": [
-    5,
-    32,
-    101,
-    51
+    6,
+    30,
+    100,
+    53
    ],
    "ko": "파워포켓11",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    10,
+    58,
+    12,
+    81
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    60,
+    200
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
    "box": [
     112,
-    32,
+    30,
     208,
-    51
+    53
    ],
    "ko": "메이저 라이프",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    10,
+    58,
+    12,
+    81
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    60,
+    200
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
    "box": [
-    5,
-    60,
-    101,
-    80
+    6,
+    58,
+    100,
+    81
    ],
    "ko": "석세스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    10,
+    58,
+    12,
+    81
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    60,
+    200
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
    "box": [
     112,
-    60,
+    58,
     208,
-    80
+    81
    ],
    "ko": "마이 라이프",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    10,
+    58,
+    12,
+    81
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    60,
+    200
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
    "box": [
-    5,
-    88,
-    101,
-    108
+    6,
+    86,
+    100,
+    109
    ],
    "ko": "공인",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    10,
+    58,
+    12,
+    81
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    60,
+    200
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   },
   {
    "box": [
     112,
-    88,
+    86,
     208,
-    108
+    109
    ],
    "ko": "파워포타3",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    10,
+    58,
+    12,
+    81
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    60,
+    200
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 18
   }
  ]
 }

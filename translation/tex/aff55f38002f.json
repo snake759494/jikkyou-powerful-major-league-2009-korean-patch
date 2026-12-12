@@ -6,55 +6,65 @@
     1,
     0,
     77,
-    14
+    15
    ],
    "ko": "오리올스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     2,
-    17,
+    16,
     89,
     31
    ],
    "ko": "레드삭스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     1,
-    33,
+    32,
     63,
-    46
+    47
    ],
    "ko": "양키스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     2,
     48,
     39,
-    62
+    63
    ],
    "ko": "레이스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     1,
     64,
     90,
-    78
+    79
    ],
    "ko": "블루제이스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
@@ -65,7 +75,9 @@
    ],
    "ko": "화이트삭스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
@@ -76,7 +88,9 @@
    ],
    "ko": "레즈",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
@@ -87,106 +101,126 @@
    ],
    "ko": "인디언스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     1,
     112,
     63,
-    126
+    127
    ],
    "ko": "타이거스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     1,
     128,
     64,
-    142
+    143
    ],
    "ko": "로열스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     1,
     144,
     52,
-    158
+    159
    ],
    "ko": "트윈스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     1,
     160,
     63,
-    174
+    175
    ],
    "ko": "에인절스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     1,
-    177,
+    176,
     89,
     191
    ],
    "ko": "애슬레틱스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     1,
     192,
     64,
-    206
+    207
    ],
    "ko": "매리너스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     2,
-    207,
+    208,
     77,
     223
    ],
    "ko": "레인저스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     1,
     224,
     63,
-    238
+    239
    ],
    "ko": "브레이브스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     1,
     240,
     64,
-    254
+    255
    ],
    "ko": "말린스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
@@ -197,18 +231,22 @@
    ],
    "ko": "다이아몬드백스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     105,
-    17,
+    16,
     142,
     31
    ],
    "ko": "메츠",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
@@ -219,73 +257,87 @@
    ],
    "ko": "필리스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     105,
-    47,
+    48,
     181,
-    62
+    63
    ],
    "ko": "내셔널스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     105,
-    63,
+    64,
     142,
-    78
+    79
    ],
    "ko": "컵스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     105,
     96,
     168,
-    110
+    111
    ],
    "ko": "애스트로스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     105,
     112,
     168,
-    126
+    127
    ],
    "ko": "브루어스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     105,
     128,
     167,
-    142
+    143
    ],
    "ko": "파이리츠",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     105,
     144,
     180,
-    158
+    159
    ],
    "ko": "카디널스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
@@ -296,40 +348,48 @@
    ],
    "ko": "로키스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     107,
     176,
     167,
-    190
+    191
    ],
    "ko": "다저스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     105,
     192,
     155,
-    206
+    207
    ],
    "ko": "파드리스",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   },
   {
    "box": [
     105,
     208,
     180,
-    222
+    223
    ],
    "ko": "자이언츠",
    "weight": "xbold",
-   "align": "left"
+   "align": "left",
+   "gh": 11,
+   "nosnap": true
   }
  ]
 }

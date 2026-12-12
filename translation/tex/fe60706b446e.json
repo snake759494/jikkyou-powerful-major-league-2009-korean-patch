@@ -3,23 +3,53 @@
  "items": [
   {
    "box": [
-    366,
-    25,
-    412,
-    70
+    365,
+    17,
+    415,
+    72
    ],
+   "mode": "exact",
+   "background_index": 0,
    "ko": "월",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    200,
+    230
+   ],
+   "outline": [
+    190,
+    20,
+    110
+   ],
+   "t": 3,
+   "gh": 40,
+   "align": "center"
   },
   {
    "box": [
-    350,
-    205,
-    396,
-    250
+    348,
+    198,
+    400,
+    255
    ],
+   "mode": "exact",
+   "background_index": 0,
    "ko": "월",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    205,
+    205
+   ],
+   "outline": [
+    190,
+    20,
+    30
+   ],
+   "t": 3,
+   "gh": 40,
+   "align": "center"
   }
  ]
 }

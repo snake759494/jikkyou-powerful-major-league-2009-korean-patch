@@ -9,7 +9,18 @@
     29
    ],
    "ko": "아메리칸 리그",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    230,
+    60,
+    100
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   },
   {
    "box": [
@@ -19,17 +30,54 @@
     29
    ],
    "ko": "내셔널 리그",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    160,
+    120
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   },
   {
+   "mode": "exact",
    "box": [
-    0,
+    5,
     30,
-    345,
-    62
+    338,
+    63
+   ],
+   "base_tile": [
+    212,
+    30,
+    213,
+    63
+   ],
+   "text_box": [
+    16,
+    35,
+    334,
+    59
    ],
    "ko": "리그 팀 수가 홀수입니다. 짝수로 해 주세요.",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    160,
+    40,
+    50
+   ],
+   "t": 2,
+   "gh": 22,
+   "align": "center"
   },
   {
    "box": [
@@ -39,7 +87,20 @@
     86
    ],
    "ko": "서부지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    160
+   ],
+   "t": 3,
+   "gh": 18,
+   "nosnap": true
   },
   {
    "box": [
@@ -49,7 +110,20 @@
     86
    ],
    "ko": "중부지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    160
+   ],
+   "t": 3,
+   "gh": 18,
+   "nosnap": true
   },
   {
    "box": [
@@ -59,37 +133,89 @@
     86
    ],
    "ko": "동부지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    160
+   ],
+   "t": 3,
+   "gh": 18,
+   "nosnap": true
   },
   {
    "box": [
     4,
-    92,
+    90,
     74,
-    113
+    115
    ],
    "ko": "서부지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    20,
+    40
+   ],
+   "t": 3,
+   "gh": 18,
+   "nosnap": true
   },
   {
    "box": [
     80,
-    92,
+    90,
     150,
-    113
+    115
    ],
    "ko": "중부지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    20,
+    40
+   ],
+   "t": 3,
+   "gh": 18,
+   "nosnap": true
   },
   {
    "box": [
     155,
-    92,
+    90,
     225,
-    113
+    115
    ],
    "ko": "동부지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    20,
+    40
+   ],
+   "t": 3,
+   "gh": 18,
+   "nosnap": true
   },
   {
    "box": [
@@ -99,7 +225,20 @@
     78
    ],
    "ko": "앞으로",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    200,
+    30,
+    110
+   ],
+   "t": 2,
+   "gh": 13,
+   "nosnap": true
   },
   {
    "box": [
@@ -109,7 +248,20 @@
     78
    ],
    "ko": "앞으로",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    200,
+    30,
+    110
+   ],
+   "t": 2,
+   "gh": 13,
+   "nosnap": true
   },
   {
    "box": [
@@ -119,7 +271,20 @@
     98
    ],
    "ko": "팀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    200,
+    30,
+    110
+   ],
+   "t": 2,
+   "gh": 13,
+   "nosnap": true
   },
   {
    "box": [
@@ -129,7 +294,20 @@
     98
    ],
    "ko": "팀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    200,
+    30,
+    110
+   ],
+   "t": 2,
+   "gh": 13,
+   "nosnap": true
   },
   {
    "box": [
@@ -142,14 +320,40 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
    "box": [
-    0,
-    170,
-    345,
-    200
+    5,
+    168,
+    338,
+    202
+   ],
+   "base_tile": [
+    187,
+    168,
+    188,
+    202
+   ],
+   "text_box": [
+    16,
+    173,
+    334,
+    197
    ],
    "ko": "3팀 이하인 지구가 있습니다. 4팀 이상으로 해 주세요.",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    160,
+    40,
+    50
+   ],
+   "t": 2,
+   "gh": 22,
+   "align": "center"
   }
  ]
 }

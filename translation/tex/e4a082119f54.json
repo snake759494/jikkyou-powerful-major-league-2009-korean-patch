@@ -3,43 +3,114 @@
  "items": [
   {
    "box": [
-    2,
-    34,
-    94,
-    60
+    4,
+    37,
+    85,
+    59
    ],
    "ko": "아이템",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "fill": [
+    60,
+    140,
+    240
+   ],
+   "outline": [
+    20,
+    50,
+    150
+   ],
+   "t": 2,
+   "gh": 17,
+   "background_index": 168
   },
   {
    "box": [
-    2,
-    62,
-    94,
+    4,
+    65,
+    84,
     88
    ],
    "ko": "탈것",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    84,
+    65,
+    86,
+    88
+   ],
+   "fill": [
+    110,
+    180,
+    40
+   ],
+   "outline": [
+    50,
+    100,
+    20
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    2,
-    90,
-    94,
+    4,
+    93,
+    84,
     115
    ],
    "ko": "집",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    84,
+    93,
+    86,
+    115
+   ],
+   "fill": [
+    220,
+    160,
+    40
+   ],
+   "outline": [
+    120,
+    80,
+    10
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    2,
-    117,
-    94,
+    4,
+    121,
+    84,
     142
    ],
    "ko": "기부",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    84,
+    121,
+    86,
+    142
+   ],
+   "fill": [
+    230,
+    80,
+    200
+   ],
+   "outline": [
+    130,
+    20,
+    110
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [

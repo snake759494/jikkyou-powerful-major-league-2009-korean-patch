@@ -1,28 +1,28 @@
 {
-  "version": "v1.3",
-  "date": "2026-10-26",
-  "game": "Jikkyou Powerful Major League 2009 (Japan)",
-  "platform": "PS2",
-  "serial": "SLPM-55155",
-  "asset": "PowerfulMajorLeague2009_PS2_KO_v1.3.xdelta",
-  "xdelta_options": "xdelta3 3.1.0 -e -9 -S none -A",
-  "source": {
-    "bytes": 2243690496,
-    "md5": "829d72b0c23e934438f5114135736441",
-    "sha1": "bfc2f87d8e1f2bb142010d3489b7bd5ba6369537",
-    "sha256": "452d333097a9fa25b260e4272e6ac5434561e9d9547fca6a05bcb66d9e3328e6"
-  },
-  "output": {
-    "bytes": 2243690496,
-    "md5": "1f8381686cb8b197f21b194df8a1792c",
-    "sha1": "76f14eb39968cc76e4bfc30aded7f57b0a83a778",
-    "sha256": "eea14b15ef9b77c45d1b795867d022bdae72ecf987e5117f68c426c7d62f6529"
-  },
-  "patch": {
-    "bytes": 14354002,
-    "md5": "ebd3f1bbc21dd3c96e65670acf333aaf",
-    "sha1": "3197183c070fb9cedddfc94dc454b5b196051ee3",
-    "sha256": "6fc842cc560fa6e9f3699ce81d8fe9d2f4a5944a9ffb31e6d18dad0e962857df"
-  },
-  "runtime_verified": false
+ "version": "v1.4",
+ "date": "2026-12-13",
+ "game": "Jikkyou Powerful Major League 2009 (Japan)",
+ "platform": "PS2",
+ "serial": "SLPM-55155",
+ "asset": "PowerfulMajorLeague2009_PS2_KO_v1.4.xdelta",
+ "xdelta_options": "xdelta3 3.1.0 -e -9 -S none -A",
+ "source": {
+  "bytes": 2243690496,
+  "md5": "829d72b0c23e934438f5114135736441",
+  "sha1": "bfc2f87d8e1f2bb142010d3489b7bd5ba6369537",
+  "sha256": "452d333097a9fa25b260e4272e6ac5434561e9d9547fca6a05bcb66d9e3328e6"
+ },
+ "output": {
+  "bytes": 2243690496,
+  "md5": "729f5a109f9d18329d93854c064c14ea",
+  "sha1": "f495e9beed74792c1626d305e03f4bd454b8594f",
+  "sha256": "5f5850854e33804b0b935cc65c3d4720cb23282baa95e5cd239a77fee0dcf9c4"
+ },
+ "patch": {
+  "bytes": 13423058,
+  "md5": "1555e571bd468ccf17fea6f4a875e623",
+  "sha1": "578cb61696c26b47212486d82e8b4d3c4299c92d",
+  "sha256": "225d4e70533d5ea2f8f0ab77810ee67db83005af0035e2255dd686fef358d0c4"
+ },
+ "runtime_verified": false
 }

@@ -1,1 +1,36 @@
-{"hash": "7d1afeb44184", "items": [{"box": [78, 3, 140, 30], "ko": "고후", "weight": "heavy"}]}
+{
+ "hash": "7d1afeb44184",
+ "items": [
+  {
+   "box": [
+    76,
+    2,
+    146,
+    32
+   ],
+   "ko": "고후",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    40,
+    140,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 22,
+   "text_box": [
+    78,
+    3,
+    144,
+    30
+   ]
+  }
+ ]
+}

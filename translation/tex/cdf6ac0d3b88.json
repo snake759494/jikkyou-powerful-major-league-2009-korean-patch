@@ -3,23 +3,53 @@
  "items": [
   {
    "box": [
-    296,
-    133,
+    299,
+    134,
     419,
     152
    ],
    "ko": "아메리칸 리그",
-   "weight": "xbold"
+   "weight": "heavy",
+   "nosnap": true,
+   "nores": true,
+   "gh": 18,
+   "fill": [
+    150,
+    25,
+    35
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
-    296,
+    299,
     153,
     419,
-    172
+    171
    ],
    "ko": "내셔널 리그",
-   "weight": "xbold"
+   "weight": "heavy",
+   "nosnap": true,
+   "nores": true,
+   "gh": 18,
+   "fill": [
+    30,
+    50,
+    160
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   }
  ]
 }

@@ -2,74 +2,172 @@
  "hash": "cb909b0549c1",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    82,
-    2,
-    126,
-    18
+    81,
+    1,
+    128,
+    21
    ],
+   "background_index": 0,
    "ko": "A지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    82,
+    81,
     21,
-    126,
-    36
+    128,
+    42
    ],
+   "background_index": 0,
    "ko": "B지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    82,
-    40,
-    126,
-    55
+    81,
+    42,
+    128,
+    63
    ],
+   "background_index": 0,
    "ko": "C지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    82,
-    59,
-    126,
-    74
+    81,
+    63,
+    128,
+    84
    ],
+   "background_index": 0,
    "ko": "D지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    82,
-    77,
-    126,
-    92
+    81,
+    84,
+    128,
+    104
    ],
+   "background_index": 0,
    "ko": "E지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    82,
-    97,
-    126,
-    113
+    81,
+    104,
+    128,
+    124
    ],
+   "background_index": 0,
    "ko": "F지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    35,
-    97,
-    80,
-    113
+    34,
+    104,
+    81,
+    124
    ],
+   "background_index": 0,
    "ko": "G지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 1,
+   "align": "center"
   }
  ]
 }

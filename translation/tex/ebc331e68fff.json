@@ -3,73 +3,186 @@
  "items": [
   {
    "box": [
-    2,
-    82,
-    92,
-    110
+    6,
+    85,
+    88,
+    108
    ],
    "ko": "플레이오프",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    88,
+    85,
+    89,
+    108
+   ],
+   "fill": [
+    20,
+    80,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "gh": 16
   },
   {
    "box": [
-    95,
-    87,
-    130,
-    106
+    96,
+    82,
+    134,
+    108
    ],
    "ko": "회전",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    215,
+    215,
+    215
+   ],
+   "outline": [
+    30,
+    30,
+    30
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17
   },
   {
    "box": [
-    95,
-    108,
-    115,
-    125
+    96,
+    107,
+    120,
+    129
    ],
    "ko": "승",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    215,
+    215,
+    215
+   ],
+   "outline": [
+    30,
+    30,
+    30
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 16
   },
   {
    "box": [
-    7,
-    120,
-    25,
-    138
+    6,
+    116,
+    28,
+    141
    ],
    "ko": "제",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    20,
+    80,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "base_tile": [
+    40,
+    116,
+    44,
+    141
+   ],
+   "gh": 16
   },
   {
    "box": [
-    70,
-    120,
-    85,
-    138
+    65,
+    116,
+    88,
+    141
    ],
    "ko": "일",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    20,
+    80,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "base_tile": [
+    40,
+    116,
+    44,
+    141
+   ],
+   "gh": 16
   },
   {
    "box": [
-    87,
-    147,
-    107,
-    165
+    86,
+    146,
+    109,
+    169
    ],
    "ko": "제",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    20,
+    80,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 16
   },
   {
    "box": [
-    87,
-    170,
-    107,
-    190
+    86,
+    169,
+    109,
+    193
    ],
    "ko": "일",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    20,
+    80,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 16
   }
  ]
 }

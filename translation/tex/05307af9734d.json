@@ -3,23 +3,27 @@
  "items": [
   {
    "box": [
-    161,
-    45,
-    197,
-    66
+    158,
+    42,
+    198,
+    68
    ],
    "ko": "사용",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center"
   },
   {
    "box": [
-    203,
-    45,
-    252,
-    66
+    199,
+    42,
+    254,
+    68
    ],
    "ko": "버리기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center"
   },
   {
    "box": [

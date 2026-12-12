@@ -2,44 +2,126 @@
  "hash": "5b8348c640b2",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    8,
-    12,
-    140,
+    15,
+    14,
+    129,
+    59
+   ],
+   "base_tile": [
+    127,
+    14,
+    129,
+    59
+   ],
+   "text_box": [
+    16,
+    15,
+    128,
     58
    ],
-   "ko": "익스팬션 팀 작성",
-   "weight": "heavy"
+   "ko": "익스팬션\n팀 작성",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    70,
+    70,
+    70
+   ],
+   "t": 2,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    8,
-    82,
-    140,
+    15,
+    84,
+    129,
+    129
+   ],
+   "base_tile": [
+    127,
+    84,
+    129,
+    129
+   ],
+   "text_box": [
+    16,
+    85,
+    128,
     128
    ],
-   "ko": "오리지널 팀 작성",
-   "weight": "heavy"
+   "ko": "오리지널\n팀 작성",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    70,
+    70,
+    70
+   ],
+   "t": 2,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    4,
-    145,
-    78,
-    170
+    2,
+    143,
+    80,
+    172
    ],
+   "background_index": 0,
    "ko": "애리조나",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    150,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 20,
+   "align": "left",
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    4,
-    179,
-    78,
-    202
+    2,
+    175,
+    80,
+    204
    ],
+   "background_index": 0,
    "ko": "플로리다",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    150,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 20,
+   "align": "left",
+   "pad": 1
   }
  ]
 }

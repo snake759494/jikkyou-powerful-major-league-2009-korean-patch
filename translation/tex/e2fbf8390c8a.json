@@ -3,53 +3,132 @@
  "items": [
   {
    "box": [
-    117,
-    10,
-    239,
-    36
+    114,
+    6,
+    238,
+    38
    ],
    "ko": "지명하지 않고 종료",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    114,
+    6,
+    115,
+    38
+   ],
+   "fill": [
+    150,
+    60,
+    210
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    40,
-    57,
-    96,
-    76
+    38,
+    55,
+    100,
+    79
    ],
    "ko": "지명도",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    25,
+    112,
+    155
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    40,
-    86,
-    96,
-    106
+    38,
+    85,
+    100,
+    109
    ],
    "ko": "장래성",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    25,
+    112,
+    155
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    44,
-    117,
-    92,
-    136
+    38,
+    115,
+    100,
+    139
    ],
    "ko": "투타",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    25,
+    112,
+    155
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    44,
-    147,
-    92,
-    166
+    38,
+    145,
+    100,
+    169
    ],
    "ko": "나이",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    25,
+    112,
+    155
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 17
   }
  ]
 }

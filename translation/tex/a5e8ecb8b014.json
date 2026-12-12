@@ -53,33 +53,57 @@
   },
   {
    "box": [
-    111,
+    110,
     55,
-    138,
-    80
+    139,
+    77
    ],
    "ko": "투수",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    111,
-    105,
-    138,
-    130
+   "weight": "heavy",
+   "fill": [
+    230,
+    40,
+    150
    ],
-   "ko": "야수",
-   "weight": "heavy"
+   "t": 1,
+   "mode": "exact",
+   "background_index": 254
   },
   {
    "box": [
     110,
-    145,
+    103,
+    139,
+    125
+   ],
+   "ko": "야수",
+   "weight": "heavy",
+   "fill": [
+    40,
+    160,
+    40
+   ],
+   "t": 1,
+   "mode": "exact",
+   "background_index": 254
+  },
+  {
+   "box": [
+    110,
+    150,
     168,
-    175
+    170
    ],
    "ko": "수비 시프트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    160,
+    40
+   ],
+   "t": 1,
+   "mode": "exact",
+   "background_index": 254
   }
  ]
 }

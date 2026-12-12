@@ -6,20 +6,22 @@
     80,
     41,
     128,
-    56
+    55
    ],
    "ko": "일시정지",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 12
   },
   {
    "box": [
     83,
-    57,
+    58,
     126,
     72
    ],
    "ko": "정지 중",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 12
   }
  ]
 }

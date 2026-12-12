@@ -3,123 +3,363 @@
  "items": [
   {
    "box": [
+    6,
+    0,
+    109,
+    37
+   ],
+   "ko": "A타입",
+   "weight": "heavy",
+   "mode": "exact",
+   "text_box": [
     12,
     2,
     103,
     30
    ],
-   "ko": "A타입",
-   "weight": "heavy"
+   "background_index": 0,
+   "fill": [
+    230,
+    40,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
+    8,
+    37,
+    94,
+    73
+   ],
+   "ko": "B타입",
+   "weight": "heavy",
+   "mode": "exact",
+   "text_box": [
     14,
     40,
     88,
     66
    ],
-   "ko": "B타입",
-   "weight": "heavy"
+   "background_index": 0,
+   "fill": [
+    40,
+    150,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
+    12,
+    72,
+    112,
+    109
+   ],
+   "ko": "진동 있음",
+   "weight": "heavy",
+   "mode": "exact",
+   "text_box": [
     18,
     75,
     106,
     102
    ],
-   "ko": "진동 있음",
-   "weight": "heavy"
+   "background_index": 0,
+   "fill": [
+    245,
+    130,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
+    12,
+    109,
+    116,
+    147
+   ],
+   "ko": "진동 없음",
+   "weight": "heavy",
+   "mode": "exact",
+   "text_box": [
     18,
     112,
     110,
     140
    ],
-   "ko": "진동 없음",
-   "weight": "heavy"
+   "background_index": 0,
+   "fill": [
+    80,
+    170,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
+    34,
+    145,
+    190,
+    183
+   ],
+   "ko": "아날로그 이동",
+   "weight": "heavy",
+   "mode": "exact",
+   "text_box": [
     40,
     148,
     184,
     176
    ],
-   "ko": "아날로그 이동",
-   "weight": "heavy"
+   "background_index": 0,
+   "fill": [
+    80,
+    170,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
+    34,
+    181,
+    190,
+    219
+   ],
+   "ko": "디지털 이동",
+   "weight": "heavy",
+   "mode": "exact",
+   "text_box": [
     40,
     184,
     184,
     212
    ],
-   "ko": "디지털 이동",
-   "weight": "heavy"
+   "background_index": 0,
+   "fill": [
+    245,
+    130,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
+    66,
+    217,
+    158,
+    257
+   ],
+   "ko": "설정 중",
+   "weight": "heavy",
+   "mode": "exact",
+   "text_box": [
     72,
     220,
     152,
     250
    ],
-   "ko": "설정 중",
-   "weight": "heavy"
+   "background_index": 0,
+   "fill": [
+    230,
+    40,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
+    32,
+    253,
+    190,
+    291
+   ],
+   "ko": "설정 안 됨",
+   "weight": "heavy",
+   "mode": "exact",
+   "text_box": [
     38,
     256,
     184,
     284
    ],
-   "ko": "설정 안 됨",
-   "weight": "heavy"
+   "background_index": 0,
+   "fill": [
+    80,
+    170,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    48,
-    290,
-    172,
-    320
+    6,
+    287,
+    222,
+    327
    ],
    "ko": "시간 지나면 사라짐",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "text_box": [
+    10,
+    290,
+    218,
+    322
+   ],
+   "background_index": 0,
+   "fill": [
+    80,
+    170,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
+    32,
+    327,
+    188,
+    365
+   ],
+   "ko": "시간 지나도 유지",
+   "weight": "heavy",
+   "mode": "exact",
+   "text_box": [
     38,
     330,
     182,
     358
    ],
-   "ko": "시간 지나도 유지",
-   "weight": "heavy"
+   "background_index": 0,
+   "fill": [
+    230,
+    40,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
+    40,
+    363,
+    166,
+    403
+   ],
+   "ko": "진동 있음",
+   "weight": "heavy",
+   "mode": "exact",
+   "text_box": [
     58,
     366,
     160,
     396
    ],
-   "ko": "진동 있음",
-   "weight": "heavy"
+   "background_index": 0,
+   "fill": [
+    245,
+    130,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
+    40,
+    401,
+    180,
+    439
+   ],
+   "ko": "진동 없음",
+   "weight": "heavy",
+   "mode": "exact",
+   "text_box": [
     46,
     404,
     174,
     432
    ],
-   "ko": "진동 없음",
-   "weight": "heavy"
+   "background_index": 0,
+   "fill": [
+    80,
+    170,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   }
  ]
 }

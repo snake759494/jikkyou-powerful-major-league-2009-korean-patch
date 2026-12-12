@@ -3,33 +3,81 @@
  "items": [
   {
    "box": [
-    2,
-    2,
+    0,
+    1,
     128,
-    38
+    39
    ],
    "ko": "팀명을",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    45,
+    45,
+    45
+   ],
+   "t": 2.5,
+   "gh": 24,
+   "align": "left",
+   "pad": 4
   },
   {
    "box": [
     0,
-    42,
+    39,
     128,
-    70
+    77
    ],
    "ko": "입력해",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    45,
+    45,
+    45
+   ],
+   "t": 2.5,
+   "gh": 24,
+   "align": "left",
+   "pad": 4
   },
   {
    "box": [
     0,
     78,
-    70,
-    105
+    80,
+    114
    ],
    "ko": "주세요",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    45,
+    45,
+    45
+   ],
+   "t": 2.5,
+   "gh": 24,
+   "align": "left",
+   "pad": 4
   }
  ]
 }

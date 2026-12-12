@@ -14,92 +14,227 @@
   {
    "box": [
     1,
-    64,
+    62,
     50,
-    83
+    82
    ],
-   "ko": "제시 연수",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    54,
-    64,
-    102,
-    83
+   "ko": "제시연수",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    30,
+    40,
+    190
    ],
-   "ko": "제시 연봉",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    106,
-    64,
-    154,
-    83
+   "outline": [
+    255,
+    255,
+    255
    ],
-   "ko": "교섭 예정",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    157,
-    64,
-    206,
-    83
-   ],
-   "ko": "희망 연봉",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    1,
-    89,
-    50,
-    108
-   ],
-   "ko": "희망 연수",
-   "weight": "heavy"
+   "t": 1.5,
+   "pad": 2,
+   "gh": 13
   },
   {
    "box": [
     52,
-    89,
-    85,
+    62,
+    102,
+    82
+   ],
+   "ko": "제시연봉",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    30,
+    40,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 13
+  },
+  {
+   "box": [
+    104,
+    62,
+    155,
+    82
+   ],
+   "ko": "교섭예정",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    30,
+    40,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 13
+  },
+  {
+   "box": [
+    156,
+    62,
+    207,
+    82
+   ],
+   "ko": "희망연봉",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    30,
+    40,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 13
+  },
+  {
+   "box": [
+    1,
+    88,
+    50,
+    108
+   ],
+   "ko": "희망연수",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    30,
+    40,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 13
+  },
+  {
+   "box": [
+    52,
+    88,
+    86,
     108
    ],
    "ko": "팀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    30,
+    40,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 13
   },
   {
    "box": [
+    87,
     88,
-    89,
-    105,
+    106,
     108
    ],
    "ko": "년",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    30,
+    40,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 13
   },
   {
    "box": [
-    106,
-    89,
-    137,
+    107,
+    88,
+    140,
     108
    ],
    "ko": "연령",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    30,
+    40,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 13
   },
   {
    "box": [
-    143,
-    89,
+    142,
+    88,
     162,
     108
    ],
    "ko": "세",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    30,
+    40,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 13
   },
   {
    "box": [

@@ -5,641 +5,1601 @@
    "box": [
     4,
     0,
-    121,
-    20
+    125,
+    21
    ],
    "ko": "드래프트 1라운드",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     21,
-    121,
-    41
+    125,
+    42
    ],
    "ko": "드래프트 2라운드",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     42,
-    121,
-    62
+    125,
+    63
    ],
    "ko": "드래프트 3라운드",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     63,
-    121,
-    83
+    125,
+    84
    ],
    "ko": "드래프트 4라운드",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     84,
-    121,
-    104
+    125,
+    105
    ],
    "ko": "드래프트 5라운드",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     105,
-    121,
-    125
+    125,
+    126
    ],
    "ko": "드래프트 6라운드",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     126,
-    121,
-    146
+    125,
+    147
    ],
    "ko": "우투우타",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     147,
-    121,
-    167
+    125,
+    168
    ],
    "ko": "우투좌타",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     168,
-    121,
-    188
+    125,
+    189
    ],
    "ko": "우투양타",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     189,
-    121,
-    209
+    125,
+    210
    ],
    "ko": "좌투우타",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     210,
-    121,
-    230
+    125,
+    231
    ],
    "ko": "좌투좌타",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     231,
-    121,
-    251
+    125,
+    252
    ],
    "ko": "좌투양타",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     252,
-    121,
-    272
+    125,
+    273
    ],
    "ko": "투수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     273,
-    121,
-    293
+    125,
+    294
    ],
    "ko": "포수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     294,
-    121,
-    314
+    125,
+    315
    ],
    "ko": "1루수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     315,
-    121,
-    335
+    125,
+    336
    ],
    "ko": "2루수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     336,
-    121,
-    356
+    125,
+    357
    ],
    "ko": "3루수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     357,
-    121,
-    377
+    125,
+    378
    ],
    "ko": "유격수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     378,
-    121,
-    398
+    125,
+    399
    ],
    "ko": "좌익수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     399,
-    121,
-    419
+    125,
+    420
    ],
    "ko": "중견수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     4,
     420,
-    121,
-    440
+    125,
+    441
    ],
    "ko": "우익수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     126,
-    307,
-    146
+    311,
+    147
    ],
    "ko": "속구형",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     147,
-    307,
-    167
+    311,
+    168
    ],
    "ko": "변화구형",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     168,
-    307,
-    188
+    311,
+    189
    ],
    "ko": "컨트롤형",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     189,
-    307,
-    209
+    311,
+    210
    ],
    "ko": "스태미나형",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     210,
-    307,
-    230
+    311,
+    231
    ],
    "ko": "파워형",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     231,
-    307,
-    251
+    311,
+    252
    ],
    "ko": "스피드형",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     252,
-    307,
-    272
+    311,
+    273
    ],
    "ko": "수비형",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     273,
-    307,
-    293
+    311,
+    294
    ],
    "ko": "밸런스형",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     294,
-    307,
-    314
+    311,
+    315
    ],
    "ko": "음악 감상",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     315,
-    307,
-    335
+    311,
+    336
    ],
    "ko": "골프",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     336,
-    307,
-    356
+    311,
+    357
    ],
    "ko": "낚시",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     357,
-    307,
-    377
+    311,
+    378
    ],
    "ko": "다트",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     378,
-    307,
-    398
+    311,
+    399
    ],
    "ko": "체스",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     399,
-    307,
-    419
+    311,
+    420
    ],
    "ko": "독서",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     420,
-    307,
-    440
+    311,
+    441
    ],
    "ko": "영화 감상",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     441,
-    307,
-    461
+    311,
+    462
    ],
    "ko": "TV 게임",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     462,
-    307,
-    482
+    311,
+    483
    ],
    "ko": "드라이브",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     189,
     483,
-    307,
-    503
+    311,
+    504
    ],
    "ko": "고교",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     0,
-    477,
-    20
+    481,
+    21
    ],
    "ko": "대학",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     21,
-    477,
-    41
+    481,
+    42
    ],
    "ko": "독립 리그",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     42,
-    477,
-    62
+    481,
+    63
    ],
    "ko": "년",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     63,
-    477,
-    83
+    481,
+    84
    ],
    "ko": "독신",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     84,
-    477,
-    104
+    481,
+    105
    ],
    "ko": "아내",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     105,
-    477,
-    125
+    481,
+    126
    ],
    "ko": "아내와 1남",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     126,
-    477,
-    146
+    481,
+    147
    ],
    "ko": "아내와 1남 1녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     147,
-    477,
-    167
+    481,
+    168
    ],
    "ko": "아내와 1남 2녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     168,
-    477,
-    188
+    481,
+    189
    ],
    "ko": "아내와 1남 3녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     189,
-    477,
-    209
+    481,
+    210
    ],
    "ko": "아내와 1남 4녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     210,
-    477,
-    230
+    481,
+    231
    ],
    "ko": "아내와 2남",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     231,
-    477,
-    251
+    481,
+    252
    ],
    "ko": "아내와 2남 1녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     252,
-    477,
-    272
+    481,
+    273
    ],
    "ko": "아내와 2남 2녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     273,
-    477,
-    293
+    481,
+    294
    ],
    "ko": "아내와 2남 3녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     294,
-    477,
-    314
+    481,
+    315
    ],
    "ko": "아내와 3남",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     315,
-    477,
-    335
+    481,
+    336
    ],
    "ko": "아내와 3남 1녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     336,
-    477,
-    356
+    481,
+    357
    ],
    "ko": "아내와 3남 2녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     357,
-    477,
-    377
+    481,
+    378
    ],
    "ko": "아내와 4남",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     378,
-    477,
-    398
+    481,
+    399
    ],
    "ko": "아내와 4남 1녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     399,
-    477,
-    419
+    481,
+    420
    ],
    "ko": "아내와 5남",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     420,
-    477,
-    440
+    481,
+    441
    ],
    "ko": "아내와 1녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     441,
-    477,
-    461
+    481,
+    462
    ],
    "ko": "아내와 2녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     462,
-    477,
-    482
+    481,
+    483
    ],
    "ko": "아내와 3녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     376,
     483,
-    477,
-    503
+    481,
+    504
    ],
    "ko": "아내와 4녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   },
   {
    "box": [
     562,
     0,
-    631,
-    21
+    635,
+    22
    ],
    "ko": "아내와 5녀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    16,
+    32,
+    120
+   ],
+   "t": 1,
+   "gh": 14
   }
  ]
 }

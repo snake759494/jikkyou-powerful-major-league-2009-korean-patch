@@ -3,103 +3,355 @@
  "items": [
   {
    "box": [
-    12,
-    12,
-    170,
-    30
+    25,
+    7,
+    150,
+    34
    ],
    "ko": "현재 타자 기록",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    153,
+    7,
+    155,
+    34
+   ],
+   "text_box": [
+    26,
+    8,
+    149,
+    33
+   ],
+   "fill": [
+    170,
+    235,
+    140
+   ],
+   "outline": [
+    20,
+    90,
+    20
+   ],
+   "t": 2,
+   "align": "center",
+   "pad": 1
   },
   {
    "box": [
+    12,
+    40,
+    108,
+    62
+   ],
+   "ko": "홈런 수",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "mode": "exact",
+   "text_box": [
     15,
     42,
     105,
     60
    ],
-   "ko": "홈런 수",
-   "weight": "xbold"
+   "base_tile": [
+    110,
+    40,
+    140,
+    62
+   ],
+   "align": "left"
   },
   {
    "box": [
+    147,
+    40,
+    173,
+    62
+   ],
+   "ko": "개",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "mode": "exact",
+   "text_box": [
     150,
     42,
     170,
     60
    ],
-   "ko": "개",
-   "weight": "xbold"
+   "base_tile": [
+    110,
+    40,
+    140,
+    62
+   ],
+   "align": "center"
   },
   {
    "box": [
+    12,
+    68,
+    98,
+    90
+   ],
+   "ko": "최고 비거리",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "mode": "exact",
+   "text_box": [
     15,
     70,
     95,
     88
    ],
-   "ko": "최고 비거리",
-   "weight": "xbold"
+   "base_tile": [
+    110,
+    68,
+    140,
+    90
+   ],
+   "align": "left"
   },
   {
    "box": [
-    20,
-    115,
-    158,
-    135
+    17,
+    108,
+    163,
+    138
    ],
    "ko": "지금까지 타자 기록",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    165,
+    108,
+    167,
+    138
+   ],
+   "text_box": [
+    18,
+    110,
+    162,
+    136
+   ],
+   "fill": [
+    255,
+    170,
+    215
+   ],
+   "outline": [
+    120,
+    0,
+    70
+   ],
+   "t": 2,
+   "align": "center",
+   "pad": 1
   },
   {
    "box": [
+    12,
+    143,
+    140,
+    165
+   ],
+   "ko": "홈런 수",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "mode": "exact",
+   "text_box": [
     15,
     145,
     105,
     163
    ],
-   "ko": "홈런 수",
-   "weight": "xbold"
+   "base_tile": [
+    110,
+    143,
+    140,
+    165
+   ],
+   "align": "left"
   },
   {
    "box": [
+    147,
+    143,
+    173,
+    165
+   ],
+   "ko": "개",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "mode": "exact",
+   "text_box": [
     150,
     145,
     170,
     163
    ],
-   "ko": "개",
-   "weight": "xbold"
+   "base_tile": [
+    110,
+    143,
+    140,
+    165
+   ],
+   "align": "center"
   },
   {
    "box": [
+    12,
+    170,
+    98,
+    192
+   ],
+   "ko": "최고 비거리",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "mode": "exact",
+   "text_box": [
     15,
     172,
     95,
     190
    ],
-   "ko": "최고 비거리",
-   "weight": "xbold"
+   "base_tile": [
+    110,
+    170,
+    140,
+    192
+   ],
+   "align": "left"
   },
   {
    "box": [
+    12,
+    220,
+    52,
+    244
+   ],
+   "ko": "남은",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "mode": "exact",
+   "text_box": [
     15,
     222,
     43,
     242
    ],
-   "ko": "남은",
-   "weight": "xbold"
+   "base_tile": [
+    50,
+    220,
+    85,
+    244
+   ],
+   "align": "left"
   },
   {
    "box": [
+    89,
+    220,
+    113,
+    244
+   ],
+   "ko": "구",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "mode": "exact",
+   "text_box": [
     92,
     222,
     110,
     242
    ],
-   "ko": "구",
-   "weight": "xbold"
+   "base_tile": [
+    50,
+    220,
+    85,
+    244
+   ],
+   "align": "center"
   }
  ]
 }

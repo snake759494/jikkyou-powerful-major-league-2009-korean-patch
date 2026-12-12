@@ -2,14 +2,61 @@
  "hash": "e97e65b84382",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    8,
-    97,
-    122,
-    116
+    0,
+    94,
+    128,
+    118
+   ],
+   "base_tile": [
+    0,
+    82,
+    128,
+    94
    ],
    "ko": "교외 스타디움",
-   "weight": "heavy"
+   "text_box": [
+    6,
+    96,
+    122,
+    117
+   ],
+   "weight": "heavy",
+   "fill": [
+    30,
+    90,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
+  },
+  {
+   "mode": "exact",
+   "box": [
+    2,
+    118,
+    126,
+    120
+   ],
+   "background_index": 255,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    120,
+    128,
+    124
+   ],
+   "background_index": 0,
+   "ko": " "
   }
  ]
 }

@@ -2,114 +2,268 @@
  "hash": "3c01ab966d70",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    2,
-    2,
-    62,
-    18
+    1,
+    1,
+    90,
+    23
    ],
+   "background_index": 0,
    "ko": "팀에 주목",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    20,
+    90,
+    220
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    27,
-    60,
-    43
+    1,
+    25,
+    80,
+    46
    ],
+   "background_index": 0,
    "ko": "투수에 주목",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    220,
+    30,
+    120
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    47,
-    60,
-    63
+    1,
+    46,
+    80,
+    67
    ],
+   "background_index": 0,
    "ko": "야수에 주목",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    2,
-    72,
-    18,
-    93
+   "weight": "heavy",
+   "fill": [
+    20,
+    140,
+    40
    ],
-   "ko": "가",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    22,
-    72,
-    118,
-    93
+   "outline": [
+    255,
+    255,
+    255
    ],
-   "ko": "이 되면",
-   "weight": "heavy"
+   "t": 2,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    100,
-    18,
-    121
-   ],
-   "ko": "가",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    22,
-    100,
-    118,
-    121
-   ],
-   "ko": "이 되면",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    2,
-    127,
-    18,
-    148
-   ],
-   "ko": "가",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    22,
-    127,
-    118,
-    148
-   ],
-   "ko": "이 되면",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    2,
-    157,
-    108,
-    183
-   ],
-   "ko": "설정 없음",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    2,
-    192,
+    1,
     70,
-    211
+    20,
+    97
    ],
+   "background_index": 0,
+   "ko": "가",
+   "weight": "heavy",
+   "fill": [
+    20,
+    90,
+    220
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    20,
+    70,
+    118,
+    97
+   ],
+   "background_index": 0,
+   "ko": "이 되면",
+   "weight": "heavy",
+   "fill": [
+    20,
+    90,
+    220
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    97,
+    20,
+    125
+   ],
+   "background_index": 0,
+   "ko": "가",
+   "weight": "heavy",
+   "fill": [
+    220,
+    30,
+    120
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    20,
+    97,
+    118,
+    125
+   ],
+   "background_index": 0,
+   "ko": "이 되면",
+   "weight": "heavy",
+   "fill": [
+    220,
+    30,
+    120
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    124,
+    20,
+    154
+   ],
+   "background_index": 0,
+   "ko": "가",
+   "weight": "heavy",
+   "fill": [
+    20,
+    140,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    20,
+    124,
+    118,
+    154
+   ],
+   "background_index": 0,
+   "ko": "이 되면",
+   "weight": "heavy",
+   "fill": [
+    20,
+    140,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    154,
+    110,
+    185
+   ],
+   "background_index": 0,
+   "ko": "설정 없음",
+   "weight": "heavy",
+   "fill": [
+    60,
+    60,
+    60
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    186,
+    72,
+    212
+   ],
+   "background_index": 0,
    "ko": "팀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    20,
+    90,
+    220
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   }
  ]
 }

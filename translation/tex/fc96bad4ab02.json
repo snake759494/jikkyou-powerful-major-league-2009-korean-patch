@@ -3,53 +3,138 @@
  "items": [
   {
    "box": [
-    4,
-    3,
-    125,
-    22
+    2,
+    2,
+    127,
+    25
    ],
    "ko": "아메리칸 리그",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    175,
+    15,
+    35
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 14,
+   "align": "left",
+   "nores": true
   },
   {
    "box": [
-    3,
-    28,
-    125,
-    47
+    2,
+    27,
+    127,
+    50
    ],
    "ko": "내셔널 리그",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    175,
+    15,
+    35
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 14,
+   "align": "left",
+   "nores": true
   },
   {
    "box": [
-    3,
-    53,
+    2,
     52,
-    73
+    62,
+    76
    ],
    "ko": "동부지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    175,
+    15,
+    35
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 16,
+   "align": "left",
+   "nores": true
   },
   {
    "box": [
-    3,
-    78,
-    52,
-    98
+    2,
+    77,
+    62,
+    101
    ],
    "ko": "서부지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    175,
+    15,
+    35
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 16,
+   "align": "left",
+   "nores": true
   },
   {
    "box": [
-    3,
-    103,
-    52,
-    123
+    2,
+    102,
+    62,
+    126
    ],
    "ko": "중부지구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    175,
+    15,
+    35
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 16,
+   "align": "left",
+   "nores": true
   }
  ]
 }

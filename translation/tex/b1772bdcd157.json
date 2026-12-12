@@ -3,43 +3,140 @@
  "items": [
   {
    "box": [
+    3,
+    1,
+    135,
+    23
+   ],
+   "ko": "셉템버 콜업",
+   "weight": "heavy",
+   "obox": [
     0,
     1,
     138,
     23
    ],
-   "ko": "셉템버 콜업",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    133,
+    1,
+    135,
+    23
+   ],
+   "fill": [
+    255,
+    245,
+    175
+   ],
+   "outline": [
+    70,
+    40,
+    10
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
+    3,
+    25,
+    135,
+    48
+   ],
+   "ko": "포스트시즌 멤버 마감일",
+   "weight": "heavy",
+   "obox": [
     0,
     25,
     138,
     48
    ],
-   "ko": "포스트시즌 멤버 마감일",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    133,
+    25,
+    135,
+    48
+   ],
+   "fill": [
+    255,
+    245,
+    175
+   ],
+   "outline": [
+    70,
+    40,
+    10
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
+    3,
+    50,
+    135,
+    73
+   ],
+   "ko": "40인 로스터 최종일",
+   "weight": "heavy",
+   "obox": [
     0,
     50,
     138,
     73
    ],
-   "ko": "40인 로스터 최종일",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    133,
+    50,
+    135,
+    73
+   ],
+   "fill": [
+    255,
+    245,
+    175
+   ],
+   "outline": [
+    70,
+    40,
+    10
+   ],
+   "align": "center",
+   "t": 2
   },
   {
    "box": [
+    3,
+    77,
+    66,
+    97
+   ],
+   "ko": "헬프 추가",
+   "weight": "heavy",
+   "obox": [
     0,
     75,
     68,
     98
    ],
-   "ko": "헬프 추가",
-   "weight": "heavy"
+   "mode": "exact",
+   "fill": [
+    255,
+    245,
+    175
+   ],
+   "outline": [
+    105,
+    9,
+    53
+   ],
+   "align": "center",
+   "t": 1.5,
+   "pad": 1,
+   "gh": 15,
+   "background_index": 124
   }
  ]
 }

@@ -23,23 +23,65 @@
   },
   {
    "box": [
-    115,
-    66,
-    145,
-    84
+    90,
+    68,
+    176,
+    82
    ],
    "ko": "지금",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    92,
+    68,
+    110,
+    82
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    90,
+    0
+   ],
+   "t": 1,
+   "align": "center",
+   "gh": 13,
+   "pad": 0
   },
   {
    "box": [
-    235,
-    66,
-    262,
-    84
+    204,
+    68,
+    291,
+    82
    ],
    "ko": "후",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    206,
+    68,
+    224,
+    82
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    90,
+    0
+   ],
+   "t": 1,
+   "align": "center",
+   "gh": 13,
+   "pad": 0
   },
   {
    "box": [
@@ -63,23 +105,53 @@
   },
   {
    "box": [
-    2,
-    135,
-    64,
-    176
+    6,
+    140,
+    61,
+    172
    ],
    "ko": "등록",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "fill": [
+    240,
+    60,
+    170
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 20,
+   "align": "center",
+   "background_index": 223
   },
   {
    "box": [
-    66,
-    135,
-    128,
-    176
+    70,
+    140,
+    124,
+    172
    ],
    "ko": "해제",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    90,
+    190
+   ],
+   "t": 2,
+   "gh": 20,
+   "align": "center",
+   "background_index": 223
   },
   {
    "box": [

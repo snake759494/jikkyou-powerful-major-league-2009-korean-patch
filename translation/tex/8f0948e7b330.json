@@ -3,13 +3,15 @@
  "items": [
   {
    "box": [
-    40,
+    22,
     3,
-    96,
+    116,
     28
    ],
    "ko": "DH제",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "gh": 21
   },
   {
    "box": [
@@ -19,17 +21,21 @@
     28
    ],
    "ko": "시작 시간",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 21,
+   "align": "center"
   },
   {
    "box": [
-    45,
+    22,
     35,
-    91,
+    116,
     60
    ],
    "ko": "연장",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "gh": 21
   },
   {
    "box": [
@@ -39,17 +45,21 @@
     59
    ],
    "ko": "이닝",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 21,
+   "align": "center"
   },
   {
    "box": [
-    28,
+    22,
     68,
-    107,
+    116,
     91
    ],
    "ko": "콜드",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "gh": 21
   },
   {
    "box": [
@@ -59,17 +69,21 @@
     91
    ],
    "ko": "불펜",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 21,
+   "align": "center"
   },
   {
    "box": [
-    35,
+    22,
     100,
-    101,
+    116,
     123
    ],
    "ko": "벤치",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "gh": 21
   },
   {
    "box": [
@@ -79,17 +93,21 @@
     124
    ],
    "ko": "리플레이 빈도",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 21,
+   "align": "center"
   },
   {
    "box": [
-    37,
+    22,
     133,
-    100,
+    116,
     155
    ],
    "ko": "에러",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "gh": 21
   },
   {
    "box": [
@@ -99,17 +117,21 @@
     156
    ],
    "ko": "구속 레벨",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 21,
+   "align": "center"
   },
   {
    "box": [
-    46,
+    22,
     162,
-    92,
+    116,
     187
    ],
    "ko": "부상",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "gh": 21
   },
   {
    "box": [
@@ -119,17 +141,21 @@
     188
    ],
    "ko": "컨디션 마크",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 21,
+   "align": "center"
   },
   {
    "box": [
-    54,
+    22,
     195,
-    81,
+    116,
     220
    ],
    "ko": "바람",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "gh": 21
   },
   {
    "box": [
@@ -139,17 +165,21 @@
     220
    ],
    "ko": "선수 데이터 표시",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 21,
+   "align": "center"
   },
   {
    "box": [
-    45,
+    22,
     227,
-    92,
+    116,
     252
    ],
    "ko": "날씨",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "gh": 21
   },
   {
    "box": [
@@ -159,7 +189,9 @@
     252
    ],
    "ko": "클로즈업 시스템",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 21,
+   "align": "center"
   }
  ]
 }

@@ -2,14 +2,34 @@
  "hash": "7123dcd09140",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    99,
-    37,
-    118,
+    97,
+    35,
+    121,
     62
    ],
+   "text_box": [
+    97,
+    36,
+    121,
+    61
+   ],
+   "background_index": 0,
    "ko": "호",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    130,
+    210,
+    245
+   ],
+   "outline": [
+    10,
+    90,
+    220
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
    "box": [

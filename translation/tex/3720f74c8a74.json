@@ -3,66 +3,219 @@
  "items": [
   {
    "box": [
+    0,
+    0,
+    51,
+    26
+   ],
+   "ko": "전체",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    235,
+    215,
+    255
+   ],
+   "outline": [
+    130,
+    40,
+    190
+   ],
+   "t": 2,
+   "align": "center",
+   "weight": "heavy",
+   "text_box": [
     2,
     2,
     49,
     23
-   ],
-   "ko": "전체"
+   ]
   },
   {
    "box": [
+    52,
+    0,
+    101,
+    26
+   ],
+   "ko": "배트",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    215,
+    235,
+    255
+   ],
+   "outline": [
+    20,
+    70,
+    200
+   ],
+   "t": 2,
+   "align": "center",
+   "weight": "heavy",
+   "text_box": [
     54,
     2,
     99,
     23
-   ],
-   "ko": "배트"
+   ]
   },
   {
    "box": [
-    106,
-    2,
-    155,
-    23
+    103,
+    0,
+    158,
+    26
    ],
-   "ko": "스파이크"
+   "ko": "스파이크",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    60
+   ],
+   "t": 2,
+   "align": "center",
+   "weight": "heavy",
+   "text_box": [
+    103,
+    1,
+    158,
+    25
+   ],
+   "pad": 1,
+   "gh": 23
   },
   {
    "box": [
+    159,
+    0,
+    211,
+    26
+   ],
+   "ko": "글러브",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    225,
+    255,
+    200
+   ],
+   "outline": [
+    60,
+    150,
+    20
+   ],
+   "t": 2,
+   "align": "center",
+   "weight": "heavy",
+   "text_box": [
     161,
     2,
     209,
     23
-   ],
-   "ko": "글러브"
+   ]
   },
   {
    "box": [
+    0,
+    29,
+    60,
+    58
+   ],
+   "ko": "아이템1",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    240,
+    170
+   ],
+   "outline": [
+    150,
+    100,
+    10
+   ],
+   "t": 2,
+   "align": "center",
+   "weight": "heavy",
+   "text_box": [
     2,
     32,
     58,
-    53
-   ],
-   "ko": "아이템1"
+    54
+   ]
   },
   {
    "box": [
+    60,
+    29,
+    122,
+    58
+   ],
+   "ko": "아이템2",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    215,
+    200
+   ],
+   "outline": [
+    180,
+    50,
+    20
+   ],
+   "t": 2,
+   "align": "center",
+   "weight": "heavy",
+   "text_box": [
     62,
     32,
     119,
-    53
-   ],
-   "ko": "아이템2"
+    54
+   ]
   },
   {
    "box": [
-    25,
+    24,
     60,
     68,
     78
    ],
-   "ko": "소지금"
+   "ko": "소지금",
+   "mode": "exact",
+   "base_tile": [
+    70,
+    60,
+    73,
+    78
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    30,
+    30
+   ],
+   "t": 1,
+   "weight": "heavy",
+   "text_box": [
+    25,
+    61,
+    67,
+    77
+   ]
   },
   {
    "box": [

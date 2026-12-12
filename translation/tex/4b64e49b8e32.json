@@ -72,14 +72,33 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
    "box": [
-    25,
-    78,
-    145,
-    97
+    24,
+    76,
+    148,
+    100
+   ],
+   "base_tile": [
+    172,
+    76,
+    176,
+    100
    ],
    "ko": "와일드카드",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    240,
+    150,
+    30
+   ],
+   "outline": [
+    70,
+    30,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -122,114 +141,283 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
    "box": [
-    255,
-    78,
-    295,
-    98
+    253,
+    76,
+    352,
+    99
    ],
+   "background_index": 0,
    "ko": "통산",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    45,
-    122,
-    125,
-    140
+   "weight": "heavy",
+   "fill": [
+    240,
+    150,
+    30
    ],
-   "ko": "지구 우승",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    255,
-    125,
-    330,
-    147
+   "outline": [
+    70,
+    30,
+    0
    ],
-   "ko": "통산 승률",
-   "weight": "heavy"
+   "t": 2,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
     40,
-    165,
+    119,
     130,
-    183
+    143
+   ],
+   "base_tile": [
+    172,
+    119,
+    176,
+    143
+   ],
+   "ko": "지구 우승",
+   "weight": "heavy",
+   "fill": [
+    240,
+    150,
+    30
+   ],
+   "outline": [
+    70,
+    30,
+    0
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    253,
+    124,
+    352,
+    147
+   ],
+   "background_index": 0,
+   "ko": "통산 승률",
+   "weight": "heavy",
+   "fill": [
+    240,
+    150,
+    30
+   ],
+   "outline": [
+    70,
+    30,
+    0
+   ],
+   "t": 2,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    36,
+    161,
+    134,
+    186
+   ],
+   "base_tile": [
+    172,
+    161,
+    176,
+    186
    ],
    "ko": "리그 우승",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    255,
-    177,
-    295,
-    197
+   "weight": "heavy",
+   "fill": [
+    240,
+    150,
+    30
    ],
-   "ko": "통산",
-   "weight": "heavy"
+   "outline": [
+    70,
+    30,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    5,
-    207,
-    165,
-    225
+    253,
+    175,
+    352,
+    198
+   ],
+   "background_index": 0,
+   "ko": "통산",
+   "weight": "heavy",
+   "fill": [
+    240,
+    150,
+    30
+   ],
+   "outline": [
+    70,
+    30,
+    0
+   ],
+   "t": 2,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    3,
+    203,
+    166,
+    228
+   ],
+   "base_tile": [
+    172,
+    203,
+    176,
+    228
    ],
    "ko": "월드 시리즈 우승",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    240,
+    150,
+    30
+   ],
+   "outline": [
+    70,
+    30,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    255,
-    202,
-    348,
+    253,
+    199,
+    352,
     222
    ],
+   "background_index": 0,
    "ko": "통산 홈런",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    240,
+    150,
+    30
+   ],
+   "outline": [
+    70,
+    30,
+    0
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
-    50,
-    233,
-    95,
-    253
+    47,
+    231,
+    98,
+    255
    ],
+   "background_index": 0,
    "ko": "현재",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    127,
-    233,
-    170,
-    253
+   "weight": "heavy",
+   "fill": [
+    60,
+    130,
+    255
    ],
-   "ko": "년째",
-   "weight": "heavy"
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
+    124,
+    231,
+    173,
+    255
+   ],
+   "background_index": 0,
+   "ko": "년째",
+   "weight": "heavy",
+   "fill": [
+    60,
+    130,
+    255
+   ],
+   "outline": [
     255,
-    227,
-    330,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    253,
+    224,
+    352,
     247
    ],
+   "background_index": 0,
    "ko": "최다 연승",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    60,
+    130,
+    255
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
-    255,
-    252,
-    330,
+    253,
+    249,
+    352,
     272
    ],
+   "background_index": 0,
    "ko": "최다 연패",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    230,
+    50,
+    60
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [

@@ -13,43 +13,363 @@
   },
   {
    "box": [
-    266,
-    117,
-    455,
-    146
+    264,
+    113,
+    472,
+    183
    ],
-   "ko": "타임을 걸고",
-   "weight": "xbold"
+   "ko": "타임을 걸고\n불펜을 선택하자!",
+   "weight": "xbold",
+   "align": "left",
+   "gh": 58
   },
   {
    "box": [
-    266,
-    147,
-    455,
-    172
+    264,
+    187,
+    472,
+    263
    ],
-   "ko": "불펜을 선택하자!",
-   "weight": "bold"
+   "ko": "공격 시엔 「불펜」\n수비 시엔 「투수」 버튼!",
+   "weight": "xbold",
+   "align": "left",
+   "gh": 60
   },
   {
-   "box": [
-    270,
-    190,
-    466,
-    228
+   "mode": "exact",
+   "background_index": 32,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "공격 시엔 「불펜」",
-   "weight": "xbold"
+   "outline": [
+    90,
+    20,
+    20
+   ],
+   "t": 1,
+   "pad": 1,
+   "weight": "heavy",
+   "box": [
+    119,
+    57,
+    163,
+    71
+   ],
+   "ko": "플레이"
   },
   {
-   "box": [
-    270,
-    229,
-    466,
-    253
+   "mode": "exact",
+   "background_index": 32,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "수비 시엔 「투수」 버튼!",
-   "weight": "xbold"
+   "outline": [
+    90,
+    20,
+    20
+   ],
+   "t": 1,
+   "pad": 1,
+   "weight": "heavy",
+   "box": [
+    168,
+    57,
+    214,
+    71
+   ],
+   "ko": "스코어"
+  },
+  {
+   "mode": "exact",
+   "background_index": 32,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    20,
+    20
+   ],
+   "t": 1,
+   "pad": 1,
+   "weight": "heavy",
+   "box": [
+    119,
+    74,
+    163,
+    88
+   ],
+   "ko": "대타"
+  },
+  {
+   "mode": "exact",
+   "background_index": 32,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    20,
+    20
+   ],
+   "t": 1,
+   "pad": 1,
+   "weight": "heavy",
+   "box": [
+    168,
+    74,
+    214,
+    88
+   ],
+   "ko": "투수데이터"
+  },
+  {
+   "mode": "exact",
+   "background_index": 32,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    20,
+    20
+   ],
+   "t": 1,
+   "pad": 1,
+   "weight": "heavy",
+   "box": [
+    119,
+    92,
+    163,
+    106
+   ],
+   "ko": "대주자"
+  },
+  {
+   "mode": "exact",
+   "background_index": 32,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    20,
+    20
+   ],
+   "t": 1,
+   "pad": 1,
+   "weight": "heavy",
+   "box": [
+    170,
+    92,
+    213,
+    106
+   ],
+   "ko": "불펜"
+  },
+  {
+   "mode": "exact",
+   "background_index": 32,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    20,
+    20
+   ],
+   "t": 1,
+   "pad": 1,
+   "weight": "heavy",
+   "box": [
+    119,
+    110,
+    163,
+    123
+   ],
+   "ko": "조작설정"
+  },
+  {
+   "mode": "exact",
+   "background_index": 32,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    20,
+    20
+   ],
+   "t": 1,
+   "pad": 1,
+   "weight": "heavy",
+   "box": [
+    168,
+    110,
+    214,
+    123
+   ],
+   "ko": "사운드"
+  },
+  {
+   "mode": "exact",
+   "background_index": 32,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    20,
+    20
+   ],
+   "t": 1,
+   "pad": 1,
+   "weight": "heavy",
+   "box": [
+    168,
+    128,
+    214,
+    141
+   ],
+   "ko": "표시설정"
+  },
+  {
+   "mode": "exact",
+   "background_index": 32,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    20,
+    20
+   ],
+   "t": 1,
+   "pad": 1,
+   "weight": "heavy",
+   "box": [
+    168,
+    145,
+    214,
+    159
+   ],
+   "ko": "컨트롤러"
+  },
+  {
+   "mode": "exact",
+   "background_index": 32,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    20,
+    20
+   ],
+   "t": 1,
+   "pad": 1,
+   "weight": "heavy",
+   "box": [
+    129,
+    128,
+    163,
+    141
+   ],
+   "ko": "플레이"
+  },
+  {
+   "mode": "exact",
+   "background_index": 32,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    20,
+    20
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "weight": "heavy",
+   "box": [
+    82,
+    143,
+    156,
+    163
+   ],
+   "ko": "투수 데이터"
+  },
+  {
+   "mode": "exact",
+   "background_index": 32,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    20,
+    20
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "weight": "heavy",
+   "box": [
+    81,
+    172,
+    152,
+    192
+   ],
+   "ko": "불펜"
+  },
+  {
+   "mode": "exact",
+   "background_index": 32,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    90,
+    20,
+    20
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "weight": "heavy",
+   "box": [
+    80,
+    202,
+    154,
+    222
+   ],
+   "ko": "사운드"
   }
  ]
 }

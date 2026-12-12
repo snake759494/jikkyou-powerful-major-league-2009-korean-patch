@@ -32,14 +32,33 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
    "box": [
-    125,
-    31,
-    188,
-    59
+    128,
+    33,
+    186,
+    57
+   ],
+   "base_tile": [
+    128,
+    33,
+    130,
+    57
    ],
    "ko": "사용한다",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    110,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   }
  ]
 }

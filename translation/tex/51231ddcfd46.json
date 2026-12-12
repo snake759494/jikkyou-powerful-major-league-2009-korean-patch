@@ -3,83 +3,203 @@
  "items": [
   {
    "box": [
-    1,
-    2,
-    49,
-    19
+    0,
+    0,
+    70,
+    21
    ],
    "ko": "앤드런",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    160
+   ],
+   "t": 2,
+   "gh": 16,
+   "align": "left"
   },
   {
    "box": [
-    51,
-    2,
-    120,
-    19
+    70,
+    0,
+    128,
+    21
    ],
    "ko": "번트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    160
+   ],
+   "t": 2,
+   "gh": 16,
+   "align": "center"
   },
   {
    "box": [
-    1,
-    22,
-    64,
-    40
+    0,
+    21,
+    70,
+    41
    ],
    "ko": "스퀴즈",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    160
+   ],
+   "t": 2,
+   "gh": 16,
+   "align": "left"
   },
   {
    "box": [
-    67,
-    22,
-    118,
-    40
+    70,
+    21,
+    128,
+    41
    ],
    "ko": "도루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    160
+   ],
+   "t": 2,
+   "gh": 16,
+   "align": "center"
   },
   {
    "box": [
-    1,
-    43,
-    68,
-    60
+    0,
+    41,
+    128,
+    62
    ],
    "ko": "외야 전진",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    160
+   ],
+   "t": 2,
+   "gh": 16,
+   "align": "left"
   },
   {
    "box": [
-    1,
-    63,
-    68,
-    80
+    0,
+    62,
+    128,
+    82
    ],
    "ko": "외야 후퇴",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    160
+   ],
+   "t": 2,
+   "gh": 16,
+   "align": "left"
   },
   {
    "box": [
-    1,
-    84,
-    68,
-    101
+    0,
+    82,
+    128,
+    103
    ],
    "ko": "내야 전진",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    160
+   ],
+   "t": 2,
+   "gh": 16,
+   "align": "left"
   },
   {
    "box": [
-    1,
-    104,
-    68,
-    122
+    0,
+    103,
+    128,
+    128
    ],
    "ko": "내야 후퇴",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    160
+   ],
+   "t": 2,
+   "gh": 16,
+   "align": "left"
   }
  ]
 }

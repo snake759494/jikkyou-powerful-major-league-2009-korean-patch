@@ -3,53 +3,128 @@
  "items": [
   {
    "box": [
-    20,
+    18,
     1,
-    76,
+    77,
     22
    ],
    "ko": "탄도",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    25,
+    20,
+    25
+   ],
+   "outline": [
+    245,
+    130,
+    180
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 17
   },
   {
    "box": [
-    20,
+    18,
     27,
-    73,
+    77,
     46
    ],
    "ko": "미트",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    25,
+    20,
+    25
+   ],
+   "outline": [
+    245,
+    130,
+    180
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 17
   },
   {
    "box": [
-    20,
+    18,
     50,
-    75,
+    77,
     70
    ],
    "ko": "파워",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    25,
+    20,
+    25
+   ],
+   "outline": [
+    245,
+    130,
+    180
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 17
   },
   {
    "box": [
-    19,
+    18,
     74,
-    75,
+    77,
     95
    ],
    "ko": "주력",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    25,
+    20,
+    25
+   ],
+   "outline": [
+    245,
+    130,
+    180
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 17
   },
   {
    "box": [
-    19,
+    18,
     98,
-    75,
+    77,
     119
    ],
    "ko": "어깨",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    25,
+    20,
+    25
+   ],
+   "outline": [
+    245,
+    130,
+    180
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 17
   }
  ]
 }

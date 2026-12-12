@@ -1,25 +1,4 @@
-{
- "hash": "d13d8734babe",
- "items": [
-  {
-   "box": [
-    5,
-    87,
-    124,
-    104
-   ],
-   "ko": "갤럭시 샤크스",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    32,
-    104,
-    97,
-    120
-   ],
-   "ko": "스타디움",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"d13d8734babe","items":[
+{"mode":"exact","box":[5,86,124,104],"base_tile":[8,79,40,86],"text_box":[6,87,123,104],"ko":"갤럭시 샤크스","weight":"heavy","align":"center","fill":[38,94,171],"outline":[255,255,255],"t":2,"gh":16},
+{"mode":"exact","box":[5,104,124,122],"base_tile":[100,104,101,122],"text_box":[20,104,108,121],"ko":"스타디움","weight":"heavy","align":"center","fill":[38,94,171],"outline":[255,255,255],"t":2,"gh":16}
+]}

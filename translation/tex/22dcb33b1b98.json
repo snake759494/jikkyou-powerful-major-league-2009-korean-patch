@@ -2,15 +2,34 @@
  "hash": "22dcb33b1b98",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    83,
+    80,
     1,
-    255,
+    256,
     31
+   ],
+   "background_index": 0,
+   "text_box": [
+    84,
+    2,
+    252,
+    30
    ],
    "ko": "시티 필드",
    "weight": "heavy",
-   "mode": "mask"
+   "fill": [
+    50,
+    110,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "right"
   }
  ]
 }

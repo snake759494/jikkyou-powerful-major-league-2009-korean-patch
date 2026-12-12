@@ -2,44 +2,120 @@
  "hash": "bd56d01214c1",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    0,
-    5,
-    50,
-    20
+    1,
+    4,
+    51,
+    21
+   ],
+   "base_tile": [
+    10,
+    2,
+    40,
+    4
    ],
    "ko": "오리지널",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    20,
+    140,
+    80
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
     57,
-    5,
-    103,
-    20
+    4,
+    107,
+    21
+   ],
+   "base_tile": [
+    66,
+    2,
+    96,
+    4
    ],
    "ko": "석세스",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    133,
-    5,
-    160,
-    20
+   "weight": "heavy",
+   "fill": [
+    230,
+    40,
+    90
    ],
-   "ko": "선수",
-   "weight": "heavy"
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
+   "box": [
+    113,
+    4,
+    163,
+    21
+   ],
+   "base_tile": [
+    122,
+    2,
+    152,
+    4
+   ],
+   "ko": "FA 선수",
+   "weight": "heavy",
+   "fill": [
+    150,
+    30,
+    170
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
+  },
+  {
+   "mode": "exact",
    "box": [
     167,
-    5,
-    215,
-    20
+    4,
+    217,
+    21
+   ],
+   "base_tile": [
+    176,
+    2,
+    206,
+    4
    ],
    "ko": "검색 결과",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    180,
+    40,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
   }
  ]
 }

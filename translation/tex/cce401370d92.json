@@ -5,51 +5,156 @@
    "box": [
     0,
     0,
-    131,
-    49
+    182,
+    50
    ],
    "ko": "근력 연습",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "fill": [
+    250,
+    150,
+    40
+   ],
+   "outline": [
+    30,
+    30,
+    80
+   ],
+   "t": 2.5,
+   "gh": 40,
+   "mode": "exact",
+   "base_tile": [
+    220,
+    0,
+    250,
+    40
+   ],
+   "pad": 1
   },
   {
    "box": [
     0,
     50,
-    108,
-    99
+    182,
+    100
    ],
    "ko": "구속",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "fill": [
+    250,
+    150,
+    40
+   ],
+   "outline": [
+    30,
+    30,
+    80
+   ],
+   "t": 2.5,
+   "gh": 40,
+   "mode": "exact",
+   "base_tile": [
+    220,
+    0,
+    250,
+    40
+   ],
+   "pad": 1
   },
   {
    "box": [
     0,
     100,
-    133,
-    150
+    182,
+    151
    ],
    "ko": "변화구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "fill": [
+    250,
+    150,
+    40
+   ],
+   "outline": [
+    30,
+    30,
+    80
+   ],
+   "t": 2.5,
+   "gh": 40,
+   "mode": "exact",
+   "base_tile": [
+    220,
+    0,
+    250,
+    40
+   ],
+   "pad": 1
   },
   {
    "box": [
     0,
-    152,
-    177,
-    198
+    151,
+    182,
+    201
    ],
    "ko": "컨트롤",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "fill": [
+    250,
+    150,
+    40
+   ],
+   "outline": [
+    30,
+    30,
+    80
+   ],
+   "t": 2.5,
+   "gh": 40,
+   "mode": "exact",
+   "base_tile": [
+    220,
+    0,
+    250,
+    40
+   ],
+   "pad": 1
   },
   {
    "box": [
     0,
     201,
-    105,
-    249
+    182,
+    252
    ],
    "ko": "수비",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "fill": [
+    250,
+    150,
+    40
+   ],
+   "outline": [
+    30,
+    30,
+    80
+   ],
+   "t": 2.5,
+   "gh": 40,
+   "mode": "exact",
+   "base_tile": [
+    220,
+    0,
+    250,
+    40
+   ],
+   "pad": 1
   }
  ]
 }

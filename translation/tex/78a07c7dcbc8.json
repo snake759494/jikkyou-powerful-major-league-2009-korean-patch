@@ -3,33 +3,72 @@
  "items": [
   {
    "box": [
-    30,
-    2,
-    108,
-    25
+    27,
+    0,
+    113,
+    29
    ],
    "ko": "아이템",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    100,
+    220
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left",
+   "plate": true
   },
   {
    "box": [
-    30,
-    35,
-    125,
-    58
+    27,
+    31,
+    138,
+    63
    ],
    "ko": "소중한 것",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    100,
+    220
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left",
+   "plate": true
   },
   {
    "box": [
-    30,
-    65,
-    80,
-    89
+    27,
+    62,
+    89,
+    93
    ],
    "ko": "교우",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    100,
+    220
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left",
+   "plate": true
   },
   {
    "box": [

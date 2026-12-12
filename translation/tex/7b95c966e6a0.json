@@ -3,75 +3,195 @@
  "items": [
   {
    "box": [
-    18,
-    97,
-    77,
-    118
+    16,
+    96,
+    80,
+    122
    ],
-   "ko": "전체"
+   "ko": "전체",
+   "mode": "exact",
+   "fill": [
+    30,
+    70,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "weight": "heavy",
+   "background_index": 245
   },
   {
    "box": [
-    120,
-    97,
-    179,
-    118
+    116,
+    96,
+    180,
+    120
    ],
-   "ko": "전체"
+   "ko": "전체",
+   "mode": "exact",
+   "fill": [
+    40,
+    60,
+    140
+   ],
+   "outline": [
+    205,
+    205,
+    210
+   ],
+   "t": 2,
+   "align": "center",
+   "weight": "heavy",
+   "background_index": 134
   },
   {
    "box": [
-    15,
-    132,
-    87,
-    155
+    12,
+    131,
+    90,
+    158
    ],
-   "ko": "투수 능력"
+   "ko": "투수 능력",
+   "mode": "exact",
+   "fill": [
+    190,
+    30,
+    150
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "weight": "heavy",
+   "background_index": 241
   },
   {
    "box": [
-    113,
-    127,
-    187,
+    111,
+    125,
+    190,
     148
    ],
-   "ko": "투수 능력"
-  },
-  {
-   "box": [
-    13,
-    168,
-    87,
-    192
+   "ko": "투수 능력",
+   "mode": "exact",
+   "fill": [
+    130,
+    40,
+    110
    ],
-   "ko": "야수 능력"
-  },
-  {
-   "box": [
-    113,
-    155,
-    187,
-    177
+   "outline": [
+    205,
+    205,
+    210
    ],
-   "ko": "야수 능력"
+   "t": 2,
+   "align": "center",
+   "weight": "heavy",
+   "background_index": 130
   },
   {
    "box": [
-    18,
-    203,
-    77,
-    228
+    11,
+    167,
+    90,
+    194
    ],
-   "ko": "기타"
+   "ko": "야수 능력",
+   "mode": "exact",
+   "fill": [
+    70,
+    150,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "weight": "heavy",
+   "background_index": 246
   },
   {
    "box": [
-    118,
-    183,
-    178,
+    111,
+    153,
+    189,
+    176
+   ],
+   "ko": "야수 능력",
+   "mode": "exact",
+   "fill": [
+    70,
+    110,
+    40
+   ],
+   "outline": [
+    205,
+    205,
+    210
+   ],
+   "t": 2,
+   "align": "center",
+   "weight": "heavy",
+   "background_index": 133
+  },
+  {
+   "box": [
+    16,
+    204,
+    80,
+    231
+   ],
+   "ko": "기타",
+   "mode": "exact",
+   "fill": [
+    160,
+    100,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "weight": "heavy",
+   "background_index": 248
+  },
+  {
+   "box": [
+    115,
+    181,
+    180,
     204
    ],
-   "ko": "기타"
+   "ko": "기타",
+   "mode": "exact",
+   "fill": [
+    120,
+    90,
+    40
+   ],
+   "outline": [
+    205,
+    205,
+    210
+   ],
+   "t": 2,
+   "align": "center",
+   "weight": "heavy",
+   "background_index": 138
   }
  ]
 }

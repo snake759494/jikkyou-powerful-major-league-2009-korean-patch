@@ -3,43 +3,99 @@
  "items": [
   {
    "box": [
-    85,
-    2,
-    133,
-    20
+    84,
+    1,
+    134,
+    21
    ],
    "ko": "공격력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    60,
+    70,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    11,
-    66,
-    59,
-    84
+    10,
+    64,
+    61,
+    85
    ],
    "ko": "투수력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    60,
+    70,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    157,
-    66,
-    206,
-    84
+    156,
+    64,
+    208,
+    85
    ],
    "ko": "기동력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    60,
+    70,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    85,
-    132,
-    133,
+    84,
+    130,
+    134,
     150
    ],
    "ko": "수비력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    60,
+    70,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "align": "center",
+   "gh": 17
   }
  ]
 }

@@ -10,7 +10,13 @@
    ],
    "ko": "로저스 센터",
    "weight": "heavy",
-   "mode": "mask"
+   "mode": "mask",
+   "erase_box": [
+    60,
+    1,
+    256,
+    31
+   ]
   }
  ]
 }

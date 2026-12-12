@@ -143,13 +143,27 @@
   },
   {
    "box": [
-    490,
-    125,
-    598,
+    440,
+    124,
+    649,
     155
    ],
    "ko": "트리플 크라운",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 20,
+   "mode": "exact",
+   "background_index": 0,
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "fill": [
+    220,
+    60,
+    200
+   ]
   },
   {
    "box": [
@@ -403,13 +417,27 @@
   },
   {
    "box": [
-    74,
+    36,
     404,
-    142,
+    180,
     435
    ],
    "ko": "희생 번트",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 20,
+   "mode": "exact",
+   "background_index": 0,
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "fill": [
+    70,
+    180,
+    40
+   ]
   },
   {
    "box": [
@@ -443,13 +471,27 @@
   },
   {
    "box": [
-    73,
+    36,
     444,
-    141,
+    180,
     475
    ],
    "ko": "희생 플라이",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 20,
+   "mode": "exact",
+   "background_index": 0,
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "fill": [
+    70,
+    180,
+    40
+   ]
   },
   {
    "box": [
@@ -473,13 +515,27 @@
   },
   {
    "box": [
-    693,
-    445,
-    832,
+    655,
+    444,
+    870,
     475
    ],
    "ko": "투수 트리플 크라운",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 20,
+   "mode": "exact",
+   "background_index": 0,
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "fill": [
+    220,
+    60,
+    200
+   ]
   }
  ]
 }

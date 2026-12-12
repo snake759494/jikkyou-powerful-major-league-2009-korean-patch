@@ -1,15 +1,6 @@
 {
  "hash": "126250e522ad",
  "items": [
-  {
-   "box": [
-    1,
-    0,
-    178,
-    32
-   ],
-   "ko": "저장할까요?",
-   "weight": "heavy"
-  }
+  {"mode":"exact","box":[0,0,182,32],"background_index":0,"ko":"저장할까요?","weight":"heavy","fill":[48,105,179],"outline":[15,45,95],"t":1.5,"pad":1}
  ]
 }

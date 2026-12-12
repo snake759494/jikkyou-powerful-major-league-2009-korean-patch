@@ -55,41 +55,109 @@
    "box": [
     3,
     236,
-    23,
+    22,
     255
    ],
    "ko": "세",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 15,
+   "t": 2,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    45,
+    110
+   ],
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
-    24,
+    23,
     236,
-    41,
+    40,
     255
    ],
    "ko": "월",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 15,
+   "t": 2,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    45,
+    110
+   ],
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
-    42,
+    40,
     236,
     57,
     255
    ],
    "ko": "일",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 15,
+   "t": 2,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    45,
+    110
+   ],
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
-    58,
+    57,
     236,
-    87,
+    89,
     255
    ],
    "ko": "년차",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 15,
+   "t": 2,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    45,
+    110
+   ],
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1,
+   "nores": true
   }
  ]
 }

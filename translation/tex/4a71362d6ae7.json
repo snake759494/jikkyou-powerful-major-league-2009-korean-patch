@@ -2,74 +2,152 @@
  "hash": "4a71362d6ae7",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    37,
-    7,
-    140,
-    28
+    36,
+    5,
+    141,
+    32
    ],
    "ko": "수비 시프트",
-   "weight": "heavy"
+   "fill": [
+    110,
+    170,
+    255
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "base_tile": [
+    146,
+    5,
+    160,
+    32
+   ],
+   "gh": 19
   },
   {
+   "mode": "exact",
    "box": [
-    17,
-    42,
-    48,
-    58
+    14,
+    40,
+    64,
+    61
    ],
    "ko": "외야",
-   "weight": "heavy"
+   "fill": [
+    20,
+    140,
+    90
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "background_index": 243,
+   "gh": 14
   },
   {
+   "mode": "exact",
    "box": [
-    72,
-    42,
-    155,
-    58
+    70,
+    41,
+    158,
+    59
    ],
    "ko": "후퇴·전진",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    20,
-    167,
-    100,
-    183
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "후퇴·전진",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    20,
-    184,
-    100,
-    200
+   "outline": [
+    0,
+    0,
+    0
    ],
-   "ko": "번트 시프트",
-   "weight": "xbold"
+   "t": 2,
+   "weight": "heavy",
+   "background_index": 252,
+   "gh": 14
   },
   {
+   "mode": "exact",
    "box": [
-    117,
-    175,
-    155,
-    193
+    17,
+    164,
+    105,
+    202
+   ],
+   "ko": "후퇴·전진\n번트 시프트",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 2,
+   "weight": "xbold",
+   "background_index": 252
+  },
+  {
+   "mode": "exact",
+   "box": [
+    112,
+    168,
+    161,
+    196
    ],
    "ko": "내야",
-   "weight": "heavy"
+   "fill": [
+    215,
+    145,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "background_index": 230,
+   "gh": 16
   },
   {
+   "mode": "exact",
    "box": [
-    52,
-    220,
-    165,
-    238
+    53,
+    217,
+    163,
+    240
    ],
    "ko": "수비 시프트 설정",
-   "weight": "xbold"
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 2,
+   "weight": "xbold",
+   "background_index": 252,
+   "gh": 15
   }
  ]
 }

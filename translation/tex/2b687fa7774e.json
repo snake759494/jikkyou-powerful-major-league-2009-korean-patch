@@ -3,62 +3,147 @@
  "items": [
   {
    "box": [
-    311,
-    24,
-    473,
-    53
+    305,
+    21,
+    479,
+    57
    ],
    "ko": "리그 모드에서",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 255,
+   "fill": [
+    23,
+    159,
+    138
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 3
   },
   {
    "box": [
-    296,
-    60,
-    485,
-    89
+    291,
+    57,
+    490,
+    92
    ],
    "ko": "1일째 경기 전에",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 255,
+   "fill": [
+    23,
+    159,
+    138
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 3
   },
   {
    "box": [
-    343,
-    130,
-    437,
-    159
+    337,
+    128,
+    443,
+    161
    ],
    "ko": "을 누르면",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 255,
+   "fill": [
+    23,
+    159,
+    138
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 3
   },
   {
    "box": [
-    298,
-    161,
-    482,
-    195
+    292,
+    159,
+    489,
+    198
    ],
    "ko": "플레이오프 모드",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 255,
+   "fill": [
+    255,
+    140,
+    30
+   ],
+   "outline": [
+    170,
+    20,
+    20
+   ],
+   "t": 1.5,
+   "pad": 3
   },
   {
    "box": [
-    332,
-    200,
-    450,
-    228
+    326,
+    198,
+    456,
+    231
    ],
    "ko": "가 됩니다",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 255,
+   "fill": [
+    23,
+    159,
+    138
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 3
   },
   {
    "box": [
-    330,
-    94,
-    448,
-    127
+    326,
+    92,
+    454,
+    129
    ],
-   "ko": "－버튼"
+   "ko": "－버튼",
+   "mode": "exact",
+   "background_index": 255,
+   "fill": [
+    50,
+    80,
+    210
+   ],
+   "outline": [
+    20,
+    20,
+    100
+   ],
+   "t": 1.5,
+   "pad": 3,
+   "weight": "heavy"
   }
  ]
 }

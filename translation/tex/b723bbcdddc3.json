@@ -3,13 +3,26 @@
  "items": [
   {
    "box": [
-    2,
+    1,
     1,
     70,
     24
    ],
    "ko": "나이",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "fill": [
+    50,
+    140,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
@@ -19,17 +32,43 @@
     24
    ],
    "ko": "생일",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "fill": [
+    50,
+    140,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    2,
+    1,
     28,
     70,
     51
    ],
    "ko": "등번호",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "fill": [
+    50,
+    140,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
@@ -39,17 +78,43 @@
     51
    ],
    "ko": "투타",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "fill": [
+    50,
+    140,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    2,
+    1,
     55,
     80,
     78
    ],
    "ko": "수비 위치",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "fill": [
+    50,
+    140,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
@@ -59,17 +124,43 @@
     78
    ],
    "ko": "폼",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "fill": [
+    50,
+    140,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    2,
+    1,
     82,
     80,
     105
    ],
    "ko": "메이저 연수",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "fill": [
+    50,
+    140,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
@@ -79,7 +170,20 @@
     105
    ],
    "ko": "FA까지",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "fill": [
+    50,
+    140,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 17
   }
  ]
 }

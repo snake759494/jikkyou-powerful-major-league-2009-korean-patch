@@ -42,34 +42,87 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
    "box": [
-    10,
-    107,
-    117,
+    8,
+    105,
+    120,
     137
    ],
+   "background_index": 0,
    "ko": "기부 금액 입력",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    10,
-    143,
-    117,
-    173
+   "weight": "heavy",
+   "fill": [
+    90,
+    215,
+    230
    ],
-   "ko": "기부 금액 합계",
-   "weight": "heavy"
+   "outline": [
+    20,
+    70,
+    60
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
-    1,
+    8,
+    141,
+    120,
+    174
+   ],
+   "background_index": 0,
+   "ko": "기부 금액 합계",
+   "weight": "heavy",
+   "fill": [
+    250,
+    185,
+    50
+   ],
+   "outline": [
+    80,
+    40,
+    10
+   ],
+   "t": 2,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    8,
     178,
-    485,
-    213
+    478,
+    211
+   ],
+   "base_tile": [
+    10,
+    178,
+    12,
+    211
+   ],
+   "text_box": [
+    12,
+    181,
+    474,
+    208
    ],
    "ko": "차 색상을 정하세요",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    80,
+    30
+   ],
+   "t": 2,
+   "align": "center"
   }
  ]
 }

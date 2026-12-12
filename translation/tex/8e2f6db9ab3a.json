@@ -3,223 +3,811 @@
  "items": [
   {
    "box": [
-    2,
-    2,
-    64,
-    29
+    5,
+    5,
+    61,
+    26
    ],
    "ko": "디지털",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    2,
+    2,
+    64,
+    29
+   ],
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    80,
+    10
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    71,
+    95,
+    72,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
-    67,
-    2,
-    129,
-    29
+    70,
+    5,
+    126,
+    26
    ],
    "ko": "아날로그",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    133,
+   "weight": "heavy",
+   "obox": [
+    67,
     2,
-    195,
+    129,
     29
    ],
-   "ko": "타입A",
-   "weight": "heavy"
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    110,
+    30
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    6,
+    95,
+    7,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
-    2,
-    32,
-    64,
-    59
+    5,
+    35,
+    61,
+    56
    ],
    "ko": "머리 위",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    2,
+    32,
+    64,
+    59
+   ],
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    110,
+    30
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    6,
+    95,
+    7,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
-    67,
-    32,
-    129,
-    59
+    70,
+    35,
+    126,
+    56
    ],
    "ko": "발밑",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    133,
+   "weight": "heavy",
+   "obox": [
+    67,
     32,
-    195,
+    129,
     59
    ],
-   "ko": "타입A",
-   "weight": "heavy"
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    80,
+    10
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    71,
+    95,
+    72,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
-    2,
-    62,
-    64,
-    89
+    5,
+    65,
+    61,
+    86
    ],
    "ko": "세미오토",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    133,
+   "weight": "heavy",
+   "obox": [
+    2,
     62,
-    195,
+    64,
     89
    ],
-   "ko": "타입B",
-   "weight": "heavy"
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    80,
+    10
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    71,
+    95,
+    72,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
-    2,
-    92,
-    64,
-    119
+    5,
+    95,
+    61,
+    116
    ],
    "ko": "오프",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    2,
+    92,
+    64,
+    119
+   ],
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    110,
+    30
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    6,
+    95,
+    7,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
-    67,
-    92,
-    129,
-    119
+    70,
+    95,
+    126,
+    116
    ],
    "ko": "온",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    133,
+   "weight": "heavy",
+   "obox": [
+    67,
     92,
-    195,
+    129,
     119
    ],
-   "ko": "타입B",
-   "weight": "heavy"
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    80,
+    10
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    71,
+    95,
+    72,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
-    2,
-    122,
-    64,
-    149
+    5,
+    125,
+    61,
+    146
    ],
    "ko": "B타입",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    2,
+    122,
+    64,
+    149
+   ],
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    110,
+    30
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    6,
+    95,
+    7,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
-    67,
-    122,
-    129,
-    149
+    70,
+    125,
+    126,
+    146
    ],
    "ko": "A타입",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    67,
+    122,
+    129,
+    149
+   ],
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    110,
+    30
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    6,
+    95,
+    7,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
+    136,
+    125,
+    192,
+    146
+   ],
+   "ko": "포인트",
+   "weight": "heavy",
+   "obox": [
     133,
     122,
     195,
     149
    ],
-   "ko": "포인트",
-   "weight": "heavy"
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    80,
+    10
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    71,
+    95,
+    72,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
-    2,
-    152,
-    64,
-    179
+    5,
+    155,
+    61,
+    176
    ],
    "ko": "메이저풍",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    2,
+    152,
+    64,
+    179
+   ],
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    110,
+    30
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    6,
+    95,
+    7,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
-    67,
-    152,
-    129,
-    179
+    70,
+    155,
+    126,
+    176
    ],
    "ko": "일본풍",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    67,
+    152,
+    129,
+    179
+   ],
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    80,
+    10
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    71,
+    95,
+    72,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
+    136,
+    155,
+    192,
+    176
+   ],
+   "ko": "볼",
+   "weight": "heavy",
+   "obox": [
     133,
     152,
     195,
     179
    ],
-   "ko": "볼",
-   "weight": "heavy"
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    110,
+    30
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    6,
+    95,
+    7,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
+    5,
+    185,
+    61,
+    206
+   ],
+   "ko": "스킵",
+   "weight": "heavy",
+   "obox": [
     2,
     182,
     64,
     209
    ],
-   "ko": "스킵",
-   "weight": "heavy"
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    80,
+    10
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    71,
+    95,
+    72,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
+    70,
+    185,
+    126,
+    206
+   ],
+   "ko": "방향",
+   "weight": "heavy",
+   "obox": [
     67,
     182,
     129,
     209
    ],
-   "ko": "방향",
-   "weight": "heavy"
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    110,
+    30
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    6,
+    95,
+    7,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
+    136,
+    185,
+    192,
+    206
+   ],
+   "ko": "구종·방향",
+   "weight": "heavy",
+   "obox": [
     133,
     182,
     195,
     209
    ],
-   "ko": "구종·방향",
-   "weight": "heavy"
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    110,
+    20,
+    30
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    145,
+    185,
+    146,
+    206
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
+    5,
+    215,
+    61,
+    236
+   ],
+   "ko": "엑스퍼트",
+   "weight": "heavy",
+   "obox": [
     2,
     212,
     64,
     239
    ],
-   "ko": "엑스퍼트",
-   "weight": "heavy"
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    80,
+    10
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    71,
+    95,
+    72,
+    116
+   ],
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
+    70,
+    215,
+    126,
+    236
+   ],
+   "ko": "클래식",
+   "weight": "heavy",
+   "obox": [
     67,
     212,
     129,
     239
    ],
-   "ko": "클래식",
-   "weight": "heavy"
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    110,
+    30
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 15,
+   "base_tile": [
+    6,
+    95,
+    7,
+    116
+   ],
+   "pad": 1,
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    136,
+    14,
+    174,
+    28
+   ],
+   "base_tile": [
+    134,
+    14,
+    136,
+    28
+   ],
+   "ko": "타입",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    20
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 12,
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    136,
+    44,
+    174,
+    58
+   ],
+   "base_tile": [
+    134,
+    44,
+    136,
+    58
+   ],
+   "ko": "타입",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    20
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 12,
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    136,
+    74,
+    174,
+    88
+   ],
+   "base_tile": [
+    134,
+    74,
+    136,
+    88
+   ],
+   "ko": "타입",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    20
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 12,
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    136,
+    104,
+    174,
+    118
+   ],
+   "base_tile": [
+    134,
+    104,
+    136,
+    118
+   ],
+   "ko": "타입",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    90,
+    20
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 12,
+   "nores": true
   }
  ]
 }

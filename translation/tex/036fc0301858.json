@@ -52,14 +52,33 @@
    "weight": "xbold"
   },
   {
+   "mode": "exact",
    "box": [
-    240,
-    78,
-    478,
-    120
+    248,
+    84,
+    472,
+    114
+   ],
+   "base_tile": [
+    470,
+    84,
+    473,
+    114
    ],
    "ko": "어레인지 팀 참가",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    60,
+    160
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [

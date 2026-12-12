@@ -2,14 +2,144 @@
  "hash": "4f5f00dbcb1b",
  "items": [
   {
+   "mode": "exact",
+   "box": [
+    0,
+    92,
+    4,
+    110
+   ],
+   "base_tile": [
+    0,
+    76,
+    4,
+    92
+   ],
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    124,
+    92,
+    128,
+    110
+   ],
+   "base_tile": [
+    124,
+    76,
+    128,
+    92
+   ],
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    110,
+    127,
+    112
+   ],
+   "background_index": 255,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    112,
+    127,
+    113
+   ],
+   "background_index": 244,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    113,
+    127,
+    114
+   ],
+   "background_index": 221,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    114,
+    127,
+    115
+   ],
+   "background_index": 33,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    115,
+    128,
+    128
+   ],
+   "background_index": 0,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    110,
+    1,
+    115
+   ],
+   "background_index": 0,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    127,
+    110,
+    128,
+    115
+   ],
+   "background_index": 0,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
    "box": [
     4,
-    96,
+    92,
     124,
-    117
+    110
+   ],
+   "base_tile": [
+    4,
+    74,
+    124,
+    92
    ],
    "ko": "기간테스 스타디움",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    90,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "pad": 0,
+   "align": "center",
+   "gh": 14
   }
  ]
 }

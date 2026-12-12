@@ -3,163 +3,499 @@
  "items": [
   {
    "box": [
-    24,
     0,
-    234,
+    0,
+    256,
     24
    ],
    "ko": "세인트루이스 카디널스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    1,
+    255,
+    23
+   ]
   },
   {
    "box": [
-    34,
+    0,
     24,
-    230,
+    256,
     48
    ],
    "ko": "휴스턴 애스트로스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    25,
+    255,
+    47
+   ]
   },
   {
    "box": [
-    72,
+    0,
     48,
-    194,
+    256,
     72
    ],
    "ko": "시카고 컵스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    49,
+    255,
+    71
+   ]
   },
   {
    "box": [
-    49,
+    0,
     72,
-    215,
+    256,
     96
    ],
    "ko": "신시내티 레즈",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    73,
+    255,
+    95
+   ]
   },
   {
    "box": [
-    41,
+    0,
     96,
-    237,
+    256,
     120
    ],
    "ko": "피츠버그 파이리츠",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    97,
+    255,
+    119
+   ]
   },
   {
    "box": [
-    24,
+    0,
     120,
-    237,
+    256,
     144
    ],
    "ko": "밀워키 브루어스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    121,
+    255,
+    143
+   ]
   },
   {
    "box": [
     0,
     144,
-    242,
+    256,
     168
    ],
    "ko": "샌프란시스코 자이언츠",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    145,
+    255,
+    167
+   ]
   },
   {
    "box": [
-    44,
+    0,
     168,
-    237,
+    256,
     192
    ],
    "ko": "LA 다저스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    169,
+    255,
+    191
+   ]
   },
   {
    "box": [
-    17,
+    0,
     192,
     256,
     216
    ],
    "ko": "애리조나 다이아몬드백스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    193,
+    255,
+    215
+   ]
   },
   {
    "box": [
-    52,
+    0,
     216,
-    217,
+    256,
     240
    ],
    "ko": "콜로라도 로키스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    217,
+    255,
+    239
+   ]
   },
   {
    "box": [
-    37,
+    0,
     240,
-    217,
+    256,
     264
    ],
    "ko": "샌디에이고 파드리스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    241,
+    255,
+    263
+   ]
   },
   {
    "box": [
-    44,
+    0,
     264,
-    225,
+    256,
     288
    ],
    "ko": "애틀랜타 브레이브스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    265,
+    255,
+    287
+   ]
   },
   {
    "box": [
-    17,
+    0,
     288,
-    242,
+    256,
     312
    ],
    "ko": "필라델피아 필리스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    289,
+    255,
+    311
+   ]
   },
   {
    "box": [
-    47,
+    0,
     312,
-    215,
+    256,
     336
    ],
    "ko": "플로리다 말린스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    313,
+    255,
+    335
+   ]
   },
   {
    "box": [
-    47,
+    0,
     336,
-    215,
+    256,
     360
    ],
    "ko": "뉴욕 메츠",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    337,
+    255,
+    359
+   ]
   },
   {
    "box": [
-    34,
+    0,
     360,
-    230,
+    256,
     384
    ],
    "ko": "워싱턴 내셔널스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    140
+   ],
+   "outline": [
+    235,
+    235,
+    235
+   ],
+   "t": 2,
+   "nosnap": true,
+   "gh": 22,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    361,
+    255,
+    383
+   ]
   }
  ]
 }

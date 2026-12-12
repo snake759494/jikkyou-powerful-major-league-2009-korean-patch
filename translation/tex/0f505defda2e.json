@@ -23,13 +23,14 @@
   },
   {
    "box": [
-    172,
+    150,
     2,
-    213,
+    232,
     30
    ],
    "ko": "여자친구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center"
   },
   {
    "box": [
@@ -53,53 +54,138 @@
   },
   {
    "box": [
-    0,
-    63,
-    76,
+    6,
+    68,
+    71,
     92
    ],
    "ko": "본인",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 190,
+   "fill": [
+    30,
+    50,
+    110
+   ],
+   "outline": [
+    160,
+    165,
+    170
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 18,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [
-    78,
-    63,
-    152,
+    82,
+    68,
+    148,
     92
    ],
    "ko": "대리인",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 186,
+   "fill": [
+    80,
+    40,
+    120
+   ],
+   "outline": [
+    160,
+    165,
+    170
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 18,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [
-    155,
-    63,
-    231,
+    159,
+    68,
+    226,
     92
    ],
    "ko": "여자친구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 187,
+   "fill": [
+    120,
+    30,
+    90
+   ],
+   "outline": [
+    160,
+    165,
+    170
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 18,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [
-    0,
-    95,
-    77,
+    6,
+    100,
+    71,
     124
    ],
    "ko": "아이템",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 176,
+   "fill": [
+    40,
+    80,
+    30
+   ],
+   "outline": [
+    160,
+    165,
+    170
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 18,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [
-    78,
-    95,
-    154,
+    82,
+    100,
+    148,
     124
    ],
    "ko": "기타",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 175,
+   "fill": [
+    100,
+    80,
+    20
+   ],
+   "outline": [
+    160,
+    165,
+    170
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 18,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [

@@ -2,44 +2,28 @@
  "hash": "3eebd809726a",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    5,
-    8,
-    160,
-    27
+    6,
+    6,
+    158,
+    92
    ],
-   "ko": "Wii 리모컨 연결이",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    5,
-    30,
-    160,
-    49
+   "background_index": 209,
+   "ko": "Wii 리모컨 연결이\n끊어졌습니다\n1P의 Wii 리모컨을\n연결해 주세요",
+   "fill": [
+    40,
+    60,
+    190
    ],
-   "ko": "끊어졌습니다",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    5,
-    50,
-    160,
-    69
+   "outline": [
+    255,
+    255,
+    255
    ],
-   "ko": "1P의 Wii 리모컨을",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    5,
-    70,
-    160,
-    89
-   ],
-   "ko": "연결해 주세요",
-   "weight": "xbold"
+   "t": 1,
+   "weight": "xbold",
+   "align": "center"
   }
  ]
 }

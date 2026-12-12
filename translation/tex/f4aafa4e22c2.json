@@ -9,7 +9,10 @@
     20
    ],
    "ko": "천사",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -19,7 +22,10 @@
     20
    ],
    "ko": "풍뎅이",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -29,7 +35,10 @@
     20
    ],
    "ko": "개",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -39,7 +48,10 @@
     43
    ],
    "ko": "다람쥐",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -49,7 +61,10 @@
     43
    ],
    "ko": "코브라",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -59,7 +74,10 @@
     43
    ],
    "ko": "고양이",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -69,7 +87,10 @@
     66
    ],
    "ko": "코뿔소",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -79,7 +100,10 @@
     66
    ],
    "ko": "볼",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -89,7 +113,10 @@
     89
    ],
    "ko": "공룡",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -99,7 +126,10 @@
     89
    ],
    "ko": "라이온",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -109,17 +139,23 @@
     112
    ],
    "ko": "벌",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
-    108,
+    104,
     93,
-    171,
+    175,
     112
    ],
    "ko": "늑대",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -129,7 +165,10 @@
     135
    ],
    "ko": "새우",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -139,7 +178,10 @@
     135
    ],
    "ko": "이글",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -149,27 +191,36 @@
     158
    ],
    "ko": "사신",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
-    108,
+    104,
     138,
-    171,
+    175,
     158
    ],
    "ko": "페가수스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
-    23,
+    20,
     161,
-    70,
+    73,
     181
    ],
    "ko": "고릴라",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -179,7 +230,10 @@
     181
    ],
    "ko": "치타",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -189,17 +243,23 @@
     204
    ],
    "ko": "용",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
-    100,
+    96,
     185,
-    177,
+    182,
     205
    ],
-   "ko": "파워프로 군",
-   "weight": "heavy"
+   "ko": "파워프로군",
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -209,7 +269,10 @@
     228
    ],
    "ko": "범고래",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -219,7 +282,10 @@
     229
    ],
    "ko": "피닉스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
@@ -229,17 +295,23 @@
     250
    ],
    "ko": "나이트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   },
   {
    "box": [
-    102,
+    98,
     231,
-    175,
+    179,
     250
    ],
    "ko": "웨스턴",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 19,
+   "align": "center",
+   "nosnap": true
   }
  ]
 }

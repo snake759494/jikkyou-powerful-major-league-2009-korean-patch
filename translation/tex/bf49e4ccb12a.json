@@ -3,53 +3,133 @@
  "items": [
   {
    "box": [
-    12,
-    2,
-    85,
-    21
+    4,
+    1,
+    92,
+    23
    ],
    "ko": "싱커",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    20,
+    35
+   ],
+   "outline": [
+    255,
+    160,
+    195
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center",
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1
   },
   {
    "box": [
-    9,
-    26,
-    89,
-    45
+    4,
+    24,
+    92,
+    47
    ],
    "ko": "H싱커",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    20,
+    35
+   ],
+   "outline": [
+    255,
+    160,
+    195
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center",
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1
   },
   {
    "box": [
-    7,
-    50,
-    89,
-    69
+    4,
+    48,
+    92,
+    71
    ],
    "ko": "스크루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    20,
+    35
+   ],
+   "outline": [
+    255,
+    160,
+    195
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center",
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1
   },
   {
    "box": [
-    12,
-    74,
-    82,
-    93
+    4,
+    72,
+    92,
+    95
    ],
    "ko": "슈트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    20,
+    35
+   ],
+   "outline": [
+    255,
+    160,
+    195
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center",
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1
   },
   {
    "box": [
-    9,
-    98,
-    87,
-    117
+    4,
+    96,
+    92,
+    119
    ],
    "ko": "H슈트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    20,
+    35
+   ],
+   "outline": [
+    255,
+    160,
+    195
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "center",
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1
   }
  ]
 }

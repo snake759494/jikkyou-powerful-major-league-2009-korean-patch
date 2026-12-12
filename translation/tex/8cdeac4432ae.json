@@ -1,15 +1,1 @@
-{
- "hash": "8cdeac4432ae",
- "items": [
-  {
-   "box": [
-    195,
-    284,
-    270,
-    307
-   ],
-   "ko": "도쿄",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"8cdeac4432ae","items":[{"box":[195,284,270,307],"ko":"도쿄","weight":"heavy","plate":true,"fill":[255,255,255],"outline":[120,120,120],"t":2,"align":"center"}]}

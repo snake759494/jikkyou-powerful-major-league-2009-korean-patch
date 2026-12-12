@@ -23,13 +23,30 @@
   },
   {
    "box": [
-    110,
-    37,
-    129,
-    58
+    108,
+    36,
+    131,
+    59
    ],
    "ko": "년",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 17,
+   "fill": [
+    50,
+    90,
+    160
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "nosnap": true,
+   "align": "center",
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 0
   },
   {
    "box": [
@@ -63,13 +80,38 @@
   },
   {
    "box": [
-    0,
-    96,
-    256,
-    147
+    38,
+    101,
+    222,
+    141
    ],
    "ko": "이번 주는 보류",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    20,
+    101,
+    36,
+    141
+   ],
+   "text_box": [
+    40,
+    103,
+    220,
+    139
+   ],
+   "fill": [
+    130,
+    60,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   }
  ]
 }

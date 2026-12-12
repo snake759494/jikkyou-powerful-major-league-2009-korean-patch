@@ -3,143 +3,437 @@
  "items": [
   {
    "box": [
-    2,
     0,
-    255,
+    0,
+    256,
     24
    ],
    "ko": "뉴욕 양키스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    1,
+    254,
+    23
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    100
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    2,
+    0,
     24,
-    255,
+    256,
     48
    ],
    "ko": "보스턴 레드삭스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    25,
+    254,
+    47
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    100
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    2,
+    0,
     48,
-    255,
+    256,
     72
    ],
    "ko": "볼티모어 오리올스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    49,
+    254,
+    71
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    100
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    2,
+    0,
     72,
-    255,
+    256,
     96
    ],
    "ko": "탬파베이 레이스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    73,
+    254,
+    95
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    100
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    2,
+    0,
     96,
-    255,
+    256,
     120
    ],
    "ko": "토론토 블루제이스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    97,
+    254,
+    119
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    100
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    2,
+    0,
     120,
-    255,
+    256,
     144
    ],
    "ko": "미네소타 트윈스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    121,
+    254,
+    143
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    100
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    2,
+    0,
     144,
-    255,
+    256,
     168
    ],
    "ko": "시카고 화이트삭스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    145,
+    254,
+    167
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    100
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    2,
+    0,
     168,
-    255,
+    256,
     192
    ],
    "ko": "클리블랜드 인디언스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    169,
+    254,
+    191
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    100
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    2,
+    0,
     192,
-    255,
+    256,
     216
    ],
    "ko": "디트로이트 타이거스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    193,
+    254,
+    215
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    100
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    2,
+    0,
     216,
-    255,
+    256,
     240
    ],
    "ko": "캔자스시티 로열스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    217,
+    254,
+    239
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    100
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    2,
+    0,
     240,
-    255,
+    256,
     264
    ],
    "ko": "LA 에인절스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    241,
+    254,
+    263
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    100
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    2,
+    0,
     264,
-    255,
+    256,
     288
    ],
    "ko": "오클랜드 애슬레틱스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    265,
+    254,
+    287
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    100
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    2,
+    0,
     288,
-    255,
+    256,
     312
    ],
    "ko": "텍사스 레인저스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    289,
+    254,
+    311
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    100
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 17
   },
   {
    "box": [
-    2,
+    0,
     312,
-    255,
+    256,
     336
    ],
    "ko": "시애틀 매리너스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    313,
+    254,
+    335
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    100
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 17
   }
  ]
 }

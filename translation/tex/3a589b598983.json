@@ -9,7 +9,19 @@
     115
    ],
    "ko": "셰이 스타디움",
-   "weight": "heavy"
+   "weight": "heavy",
+   "plate": true,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    70,
+    160
+   ],
+   "t": 2
   }
  ]
 }

@@ -9,7 +9,8 @@
     93
    ],
    "ko": "레프트 필드",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "right"
   },
   {
    "box": [
@@ -19,7 +20,8 @@
     112
    ],
    "ko": "레프트 센터",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "right"
   },
   {
    "box": [
@@ -29,7 +31,8 @@
     131
    ],
    "ko": "센터 필드",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "right"
   },
   {
    "box": [
@@ -39,7 +42,8 @@
     151
    ],
    "ko": "라이트 센터",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "right"
   },
   {
    "box": [
@@ -49,7 +53,8 @@
     171
    ],
    "ko": "라이트 필드",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "right"
   },
   {
    "box": [
@@ -59,27 +64,58 @@
     190
    ],
    "ko": "필드",
-   "weight": "xbold"
+   "weight": "xbold",
+   "align": "right"
   },
   {
    "box": [
-    2,
-    197,
-    42,
-    213
+    0,
+    194,
+    50,
+    216
    ],
-   "ko": "인조 잔디",
-   "weight": "xbold"
+   "ko": "인조잔디",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    20,
+    70,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "gh": 13,
+   "pad": 1
   },
   {
    "box": [
-    58,
-    197,
-    98,
-    213
+    53,
+    194,
+    106,
+    216
    ],
-   "ko": "천연 잔디",
-   "weight": "xbold"
+   "ko": "천연잔디",
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    20,
+    70,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "gh": 13,
+   "pad": 1
   }
  ]
 }

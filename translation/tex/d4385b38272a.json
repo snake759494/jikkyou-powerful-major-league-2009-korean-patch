@@ -39,7 +39,19 @@
     82
    ],
    "ko": "타격왕",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    245,
+    140,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
@@ -49,7 +61,19 @@
     83
    ],
    "ko": "최다승",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    245,
+    140,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
@@ -59,7 +83,19 @@
     119
    ],
    "ko": "홈런왕",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    245,
+    140,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
@@ -69,7 +105,19 @@
     119
    ],
    "ko": "최다 탈삼진",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    245,
+    140,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
@@ -79,7 +127,19 @@
     155
    ],
    "ko": "타점왕",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    245,
+    140,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
@@ -89,7 +149,19 @@
     154
    ],
    "ko": "세이브왕",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    245,
+    140,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
@@ -99,7 +171,19 @@
     190
    ],
    "ko": "도루왕",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    245,
+    140,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
@@ -109,7 +193,19 @@
     227
    ],
    "ko": "최우수 방어율",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    245,
+    140,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
@@ -119,7 +215,18 @@
     190
    ],
    "ko": "AL",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    210,
+    40,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   },
   {
    "box": [
@@ -129,7 +236,18 @@
     226
    ],
    "ko": "NL",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    20,
+    140,
+    120
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   },
   {
    "box": [

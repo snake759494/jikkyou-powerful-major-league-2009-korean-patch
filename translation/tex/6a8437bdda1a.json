@@ -2,14 +2,35 @@
  "hash": "6a8437bdda1a",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    53,
-    2,
-    165,
-    31
+    45,
+    0,
+    178,
+    32
+   ],
+   "background_index": 0,
+   "text_box": [
+    52,
+    3,
+    166,
+    29
    ],
    "ko": "버펄로",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    140,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 20,
+   "pad": 1
   }
  ]
 }

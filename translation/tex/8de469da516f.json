@@ -3,37 +3,57 @@
  "items": [
   {
    "box": [
-    5,
-    5,
-    155,
-    60
+    3,
+    0,
+    158,
+    62
    ],
    "ko": "투구 연습",
    "weight": "heavy"
   },
   {
    "box": [
-    165,
-    5,
+    160,
+    0,
     265,
-    60
+    62
    ],
    "ko": "타임",
    "weight": "heavy"
   },
   {
    "box": [
-    272,
+    266,
     5,
-    370,
+    378,
     60
    ],
    "ko": "볼",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    110,
+    170,
+    240
+   ],
+   "outline": [
+    30,
+    50,
+    140
+   ],
+   "t": 2,
+   "pad": 1,
+   "text_box": [
+    272,
+    5,
+    378,
+    60
+   ]
   },
   {
    "box": [
-    380,
+    378,
     5,
     490,
     60
@@ -72,14 +92,34 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
    "box": [
     3,
     130,
-    160,
+    166,
     190
    ],
+   "background_index": 0,
+   "text_box": [
+    3,
+    140,
+    166,
+    182
+   ],
    "ko": "스트라이크",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    170,
+    70
+   ],
+   "outline": [
+    130,
+    50,
+    10
+   ],
+   "t": 2,
+   "pad": 1
   },
   {
    "box": [
@@ -132,14 +172,34 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
    "box": [
     3,
     258,
-    190,
+    192,
     318
    ],
+   "background_index": 0,
+   "text_box": [
+    3,
+    268,
+    192,
+    310
+   ],
    "ko": "몸에 맞는 볼",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    150,
+    235,
+    150
+   ],
+   "outline": [
+    30,
+    100,
+    40
+   ],
+   "t": 2,
+   "pad": 1
   },
   {
    "box": [

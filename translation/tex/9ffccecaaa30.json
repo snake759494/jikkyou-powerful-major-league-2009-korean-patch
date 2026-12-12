@@ -12,154 +12,514 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
    "box": [
     0,
-    42,
-    14,
-    58
+    39,
+    20,
+    60
    ],
+   "background_index": 0,
    "ko": "제",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    22,
-    42,
-    54,
-    58
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    150
    ],
-   "ko": "회전",
-   "weight": "xbold"
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 14,
+   "palette_indices": [
+    0,
+    100,
+    252,
+    110,
+    183,
+    148,
+    159,
+    241,
+    116
+   ]
   },
   {
+   "mode": "exact",
+   "box": [
+    20,
+    39,
+    60,
+    60
+   ],
+   "background_index": 0,
+   "ko": "회전",
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    150
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 14,
+   "palette_indices": [
+    0,
+    100,
+    252,
+    110,
+    183,
+    148,
+    159,
+    241,
+    116
+   ]
+  },
+  {
+   "mode": "exact",
    "box": [
     60,
-    42,
-    78,
-    58
+    39,
+    81,
+    60
    ],
+   "background_index": 0,
    "ko": "승",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    82,
-    42,
-    100,
-    58
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    150
    ],
-   "ko": "패",
-   "weight": "xbold"
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 14,
+   "palette_indices": [
+    0,
+    100,
+    252,
+    110,
+    183,
+    148,
+    159,
+    241,
+    116
+   ]
   },
   {
+   "mode": "exact",
+   "box": [
+    81,
+    39,
+    102,
+    60
+   ],
+   "background_index": 0,
+   "ko": "패",
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    150
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 14,
+   "palette_indices": [
+    0,
+    100,
+    252,
+    110,
+    183,
+    148,
+    159,
+    241,
+    116
+   ]
+  },
+  {
+   "mode": "exact",
    "box": [
     0,
-    62,
-    18,
-    80
+    61,
+    21,
+    84
    ],
+   "background_index": 0,
    "ko": "승",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    24,
-    62,
-    44,
-    80
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    150
    ],
-   "ko": "패",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    50,
-    62,
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 14,
+   "palette_indices": [
+    0,
     100,
-    80
+    252,
+    110,
+    183,
+    148,
+    159,
+    241,
+    116
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    21,
+    61,
+    44,
+    84
    ],
+   "background_index": 0,
+   "ko": "패",
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    150
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 14,
+   "palette_indices": [
+    0,
+    100,
+    252,
+    110,
+    183,
+    148,
+    159,
+    241,
+    116
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    44,
+    61,
+    101,
+    84
+   ],
+   "background_index": 0,
    "ko": "세이브",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    150
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 14,
+   "palette_indices": [
+    0,
+    100,
+    252,
+    110,
+    183,
+    148,
+    159,
+    241,
+    116
+   ]
   },
   {
+   "mode": "exact",
    "box": [
-    102,
-    62,
-    122,
+    101,
+    61,
+    126,
+    84
+   ],
+   "background_index": 0,
+   "ko": "호",
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    150
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 14,
+   "palette_indices": [
+    0,
+    100,
+    252,
+    110,
+    183,
+    148,
+    159,
+    241,
+    116
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    86,
+    69,
+    108
+   ],
+   "background_index": 0,
+   "ko": "경기 시간",
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    150
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 14,
+   "palette_indices": [
+    0,
+    100,
+    252,
+    110,
+    183,
+    148,
+    159,
+    241,
+    116
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    69,
+    86,
+    106,
+    108
+   ],
+   "background_index": 0,
+   "ko": "시간",
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    150
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 14,
+   "palette_indices": [
+    0,
+    100,
+    252,
+    110,
+    183,
+    148,
+    159,
+    241,
+    116
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    106,
+    86,
+    128,
+    108
+   ],
+   "background_index": 0,
+   "ko": "분",
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    150
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 2,
+   "gh": 14,
+   "palette_indices": [
+    0,
+    100,
+    252,
+    110,
+    183,
+    148,
+    159,
+    241,
+    116
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    201,
+    4,
+    248,
+    28
+   ],
+   "background_index": 0,
+   "ko": "승",
+   "weight": "heavy",
+   "fill": [
+    200,
+    20,
     80
    ],
-   "ko": "호",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    2,
-    88,
-    66,
-    106
+   "outline": [
+    255,
+    255,
+    255
    ],
-   "ko": "경기 시간",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    72,
-    88,
-    104,
-    106
-   ],
-   "ko": "시간",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    108,
-    88,
-    126,
-    106
-   ],
-   "ko": "분",
-   "weight": "xbold"
-  },
-  {
-   "box": [
+   "t": 1.5,
+   "pad": 1,
+   "base_tile": [
     200,
     4,
-    252,
+    203,
+    28
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    199,
+    36,
+    250,
+    60
+   ],
+   "background_index": 238,
+   "ko": "세이브",
+   "weight": "heavy",
+   "fill": [
+    20,
+    130,
+    100
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
+  },
+  {
+   "mode": "exact",
+   "box": [
+    201,
+    68,
+    248,
+    92
+   ],
+   "background_index": 0,
+   "ko": "패",
+   "weight": "heavy",
+   "fill": [
+    30,
+    60,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "base_tile": [
+    200,
+    68,
+    203,
+    92
+   ]
+  },
+  {
+   "mode": "exact",
+   "box": [
+    201,
+    100,
+    248,
+    124
+   ],
+   "background_index": 0,
+   "ko": "홈",
+   "weight": "heavy",
+   "fill": [
+    220,
+    50,
     30
    ],
-   "ko": "승",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    200,
-    34,
-    252,
-    62
+   "outline": [
+    255,
+    255,
+    255
    ],
-   "ko": "세이브",
-   "weight": "heavy"
-  },
-  {
-   "box": [
+   "t": 1.5,
+   "pad": 1,
+   "base_tile": [
     200,
-    66,
-    252,
-    94
-   ],
-   "ko": "패",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    200,
-    98,
-    252,
-    126
-   ],
-   "ko": "홈",
-   "weight": "heavy"
+    100,
+    203,
+    124
+   ]
   }
  ]
 }

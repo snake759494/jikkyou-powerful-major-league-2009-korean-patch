@@ -13,23 +13,53 @@
   },
   {
    "box": [
-    5,
-    63,
-    140,
-    80
+    2,
+    61,
+    150,
+    82
    ],
    "ko": "Wii 리모컨 메모리",
-   "weight": "xbold"
+   "weight": "xbold",
+   "fill": [
+    40,
+    160,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1,
+   "gh": 15
   },
   {
    "box": [
-    165,
-    63,
-    315,
-    80
+    158,
+    61,
+    320,
+    82
    ],
    "ko": "Wii 본체 저장 메모리",
-   "weight": "xbold"
+   "weight": "xbold",
+   "fill": [
+    40,
+    90,
+    220
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1,
+   "gh": 15
   },
   {
    "box": [
@@ -39,7 +69,18 @@
     122
    ],
    "ko": "수신",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    220,
+    30,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   },
   {
    "box": [
@@ -49,7 +90,18 @@
     122
    ],
    "ko": "송신",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    160,
+    60
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   },
   {
    "box": [
@@ -59,7 +111,18 @@
     122
    ],
    "ko": "복사",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    90,
+    220
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   },
   {
    "box": [
@@ -69,7 +132,18 @@
     122
    ],
    "ko": "교체",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    170,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   },
   {
    "box": [
@@ -79,7 +153,18 @@
     122
    ],
    "ko": "지우기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    220,
+    30,
+    150
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   }
  ]
 }

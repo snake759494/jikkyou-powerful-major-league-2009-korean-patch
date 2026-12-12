@@ -3,113 +3,333 @@
  "items": [
   {
    "box": [
-    20,
+    22,
     0,
-    158,
+    150,
     18
    ],
    "ko": "얼굴·피부색",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    150,
+    0,
+    152,
+    18
+   ],
+   "align": "left",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    60,
+    150
+   ],
+   "t": 2,
+   "gh": 13
   },
   {
    "box": [
+    22,
     20,
-    20,
-    158,
+    150,
     38
    ],
    "ko": "헤어스타일",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    150,
+    20,
+    152,
+    38
+   ],
+   "align": "left",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    60,
+    150
+   ],
+   "t": 2,
+   "gh": 13
   },
   {
    "box": [
-    20,
+    22,
     38,
-    158,
+    150,
     57
    ],
    "ko": "수염",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    150,
+    38,
+    152,
+    57
+   ],
+   "align": "left",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    60,
+    150
+   ],
+   "t": 2,
+   "gh": 13
   },
   {
    "box": [
-    20,
+    22,
     58,
-    158,
+    150,
     76
    ],
    "ko": "눈",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    150,
+    58,
+    152,
+    76
+   ],
+   "align": "left",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    60,
+    150
+   ],
+   "t": 2,
+   "gh": 13
   },
   {
    "box": [
-    20,
+    22,
     77,
-    158,
+    150,
     95
    ],
    "ko": "액세서리 1",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    150,
+    77,
+    152,
+    95
+   ],
+   "align": "left",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    60,
+    150
+   ],
+   "t": 2,
+   "gh": 13
   },
   {
    "box": [
-    20,
+    22,
     96,
-    158,
+    150,
     114
    ],
    "ko": "액세서리 2",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    20,
-    116,
-    158,
-    131
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    150,
+    96,
+    152,
+    114
    ],
-   "ko": "액세서리 3",
-   "weight": "heavy"
-  },
-  {
-   "box": [
+   "align": "left",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
     20,
-    135,
-    158,
+    60,
     150
    ],
-   "ko": "배트",
-   "weight": "heavy"
+   "t": 2,
+   "gh": 13
   },
   {
    "box": [
+    22,
+    114,
+    150,
+    133
+   ],
+   "ko": "액세서리 3",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    150,
+    114,
+    152,
+    133
+   ],
+   "align": "left",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
     20,
-    154,
-    158,
-    169
+    60,
+    150
+   ],
+   "t": 2,
+   "gh": 13
+  },
+  {
+   "box": [
+    22,
+    133,
+    150,
+    152
+   ],
+   "ko": "배트",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    150,
+    133,
+    152,
+    152
+   ],
+   "align": "left",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    60,
+    150
+   ],
+   "t": 2,
+   "gh": 13
+  },
+  {
+   "box": [
+    22,
+    152,
+    150,
+    171
    ],
    "ko": "글러브",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    150,
+    152,
+    152,
+    171
+   ],
+   "align": "left",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    60,
+    150
+   ],
+   "t": 2,
+   "gh": 13
   },
   {
    "box": [
-    20,
+    22,
     172,
-    158,
+    150,
     190
    ],
    "ko": "손목밴드 우",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    150,
+    172,
+    152,
+    190
+   ],
+   "align": "left",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    60,
+    150
+   ],
+   "t": 2,
+   "gh": 13
   },
   {
    "box": [
-    20,
+    22,
     191,
-    158,
+    150,
     209
    ],
    "ko": "손목밴드 좌",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    150,
+    191,
+    152,
+    209
+   ],
+   "align": "left",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    60,
+    150
+   ],
+   "t": 2,
+   "gh": 13
   }
  ]
 }

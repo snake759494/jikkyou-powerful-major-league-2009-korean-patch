@@ -4,102 +4,300 @@
   {
    "box": [
     6,
-    6,
-    69,
-    27
+    5,
+    70,
+    31
    ],
    "ko": "함",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    6,
+    5,
+    7,
+    31
+   ],
+   "fill": [
+    245,
+    145,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 19
   },
   {
    "box": [
     6,
-    38,
-    69,
-    62
+    37,
+    70,
+    63
    ],
    "ko": "안 함",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    6,
+    5,
+    7,
+    31
+   ],
+   "fill": [
+    245,
+    145,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 19
   },
   {
    "box": [
     6,
-    74,
-    69,
-    118
+    72,
+    70,
+    121
    ],
    "ko": "핀치",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    143,
+    116,
+    144,
+    163
+   ],
+   "fill": [
+    245,
+    145,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 24
   },
   {
    "box": [
     6,
-    129,
-    69,
-    173
+    127,
+    70,
+    175
    ],
    "ko": "찬스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    143,
+    116,
+    144,
+    163
+   ],
+   "fill": [
+    245,
+    145,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 24
   },
   {
    "box": [
     6,
-    187,
-    69,
-    228
+    185,
+    70,
+    230
    ],
    "ko": "일반 시합",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    143,
+    116,
+    144,
+    163
+   ],
+   "fill": [
+    245,
+    145,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 15
   },
   {
    "box": [
     81,
-    7,
-    147,
-    48
+    5,
+    145,
+    50
    ],
    "ko": "등판 시",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    143,
+    116,
+    144,
+    163
+   ],
+   "fill": [
+    245,
+    145,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 20
   },
   {
    "box": [
     81,
-    62,
-    147,
-    103
+    60,
+    145,
+    105
    ],
    "ko": "타석 시",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    143,
+    116,
+    144,
+    163
+   ],
+   "fill": [
+    245,
+    145,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 20
   },
   {
    "box": [
     81,
-    118,
-    147,
-    161
+    116,
+    145,
+    163
    ],
    "ko": "정지",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    143,
+    116,
+    144,
+    163
+   ],
+   "fill": [
+    245,
+    145,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 24
   },
   {
    "box": [
     81,
-    174,
-    147,
-    216
+    172,
+    145,
+    218
    ],
-   "ko": "등판 시 핀치",
-   "weight": "heavy"
+   "ko": "등판 시\n핀치",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    143,
+    116,
+    144,
+    163
+   ],
+   "fill": [
+    245,
+    145,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
     157,
-    7,
-    222,
-    48
+    5,
+    221,
+    50
    ],
-   "ko": "타석 시 찬스",
-   "weight": "heavy"
+   "ko": "타석 시\n찬스",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    143,
+    116,
+    144,
+    163
+   ],
+   "fill": [
+    245,
+    145,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   }
  ]
 }

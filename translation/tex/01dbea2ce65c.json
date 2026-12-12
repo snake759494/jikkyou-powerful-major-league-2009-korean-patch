@@ -2,34 +2,97 @@
  "hash": "01dbea2ce65c",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    3,
-    12,
-    121,
-    34
+    0,
+    8,
+    150,
+    38
    ],
+   "text_box": [
+    3,
+    11,
+    150,
+    35
+   ],
+   "background_index": 7,
    "ko": "낡은 탄도 배트",
-   "weight": "xbold"
+   "weight": "xbold",
+   "fill": [
+    30,
+    70,
+    170
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
+    0,
+    52,
+    150,
+    82
+   ],
+   "text_box": [
     3,
-    56,
-    135,
-    78
+    55,
+    150,
+    79
    ],
+   "background_index": 7,
    "ko": "보통 탄도 배트",
-   "weight": "xbold"
+   "weight": "xbold",
+   "fill": [
+    30,
+    70,
+    170
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left",
+   "gh": 18
   },
   {
+   "mode": "exact",
    "box": [
-    4,
-    100,
-    135,
-    122
+    0,
+    96,
+    150,
+    126
    ],
+   "text_box": [
+    3,
+    99,
+    150,
+    123
+   ],
+   "background_index": 7,
    "ko": "파워풀 탄도 배트",
-   "weight": "xbold"
+   "weight": "xbold",
+   "fill": [
+    30,
+    70,
+    170
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "left",
+   "gh": 18
   }
  ]
 }

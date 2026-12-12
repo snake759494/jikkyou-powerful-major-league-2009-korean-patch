@@ -10,7 +10,9 @@
    ],
    "ko": "파워풀 대학",
    "weight": "heavy",
-   "align": "left"
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
@@ -21,7 +23,9 @@
    ],
    "ko": "마하 대학",
    "weight": "heavy",
-   "align": "left"
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
@@ -32,7 +36,9 @@
    ],
    "ko": "머슬 대학",
    "weight": "heavy",
-   "align": "left"
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
@@ -43,7 +49,9 @@
    ],
    "ko": "싱크탱크 대학",
    "weight": "heavy",
-   "align": "left"
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
@@ -54,7 +62,9 @@
    ],
    "ko": "굿루킹 대학",
    "weight": "heavy",
-   "align": "left"
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
@@ -65,7 +75,9 @@
    ],
    "ko": "에버빅토리 대학",
    "weight": "heavy",
-   "align": "left"
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
@@ -76,7 +88,9 @@
    ],
    "ko": "솔저 대학",
    "weight": "heavy",
-   "align": "left"
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
@@ -87,7 +101,9 @@
    ],
    "ko": "톤톤 대학",
    "weight": "heavy",
-   "align": "left"
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
@@ -98,7 +114,9 @@
    ],
    "ko": "유니버스 유니버시티",
    "weight": "heavy",
-   "align": "left"
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   }
  ]
 }

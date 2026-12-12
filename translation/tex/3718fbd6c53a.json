@@ -6,30 +6,81 @@
     0,
     0,
     17,
-    17
+    20
    ],
    "ko": "중",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    250,
+    250,
+    255
+   ],
+   "outline": [
+    10,
+    20,
+    140
+   ],
+   "t": 2,
+   "gh": 16,
+   "align": "center",
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 0
   },
   {
    "box": [
     17,
     0,
-    33,
-    17
+    34,
+    20
    ],
    "ko": "우",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    250,
+    250,
+    255
+   ],
+   "outline": [
+    10,
+    20,
+    140
+   ],
+   "t": 2,
+   "gh": 16,
+   "align": "center",
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 0
   },
   {
    "box": [
-    33,
+    34,
     0,
-    50,
-    17
+    51,
+    20
    ],
    "ko": "좌",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    250,
+    250,
+    255
+   ],
+   "outline": [
+    10,
+    20,
+    140
+   ],
+   "t": 2,
+   "gh": 16,
+   "align": "center",
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 0
   }
  ]
 }

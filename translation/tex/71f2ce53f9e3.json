@@ -2,119 +2,347 @@
  "hash": "71f2ce53f9e3",
  "items": [
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    110,
+    20,
+    20
+   ],
+   "gh": 18,
    "box": [
-    7,
-    16,
-    54,
-    32
+    6,
+    11,
+    55,
+    35
+   ],
+   "base_tile": [
+    55,
+    11,
+    57,
+    35
    ],
    "ko": "제시 연봉"
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    110,
+    20,
+    20
+   ],
+   "gh": 18,
    "box": [
-    7,
-    59,
+    6,
     54,
-    76
+    56,
+    78
+   ],
+   "base_tile": [
+    60,
+    54,
+    90,
+    78
    ],
    "ko": "제시 연수"
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    110,
+    20,
+    20
+   ],
+   "gh": 18,
    "box": [
-    129,
-    59,
-    146,
-    76
+    128,
+    56,
+    147,
+    77
+   ],
+   "base_tile": [
+    150,
+    56,
+    156,
+    77
    ],
    "ko": "년"
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "center",
    "box": [
-    33,
-    146,
-    133,
-    169
+    30,
+    143,
+    136,
+    172
    ],
-   "ko": "계약 안 함"
+   "base_tile": [
+    8,
+    143,
+    28,
+    172
+   ],
+   "ko": "계약 안 함",
+   "fill": [
+    150,
+    70,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "gh": 20
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "left",
+   "background_index": 1,
+   "fill": [
+    30,
+    60,
+    210
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "gh": 13,
    "box": [
-    169,
-    3,
-    247,
-    19
+    168,
+    2,
+    248,
+    22
    ],
    "ko": "올해 성적"
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "left",
+   "background_index": 1,
+   "fill": [
+    30,
+    60,
+    210
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "gh": 13,
    "box": [
-    169,
-    26,
-    247,
-    42
+    168,
+    25,
+    248,
+    45
    ],
    "ko": "작년 성적"
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "left",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "gh": 13,
    "box": [
-    169,
-    48,
-    194,
-    63
+    168,
+    46,
+    195,
+    64
    ],
    "ko": "도루"
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "left",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "gh": 13,
    "box": [
-    197,
-    48,
-    223,
-    63
+    196,
+    46,
+    224,
+    64
    ],
    "ko": "타율"
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "left",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "gh": 13,
    "box": [
     226,
-    48,
-    253,
-    63
+    46,
+    254,
+    64
    ],
    "ko": "타점"
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "left",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "gh": 13,
    "box": [
-    169,
-    87,
-    207,
-    102
+    168,
+    86,
+    208,
+    104
    ],
    "ko": "승패 수"
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "left",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "gh": 13,
    "box": [
-    209,
-    87,
-    248,
-    102
+    208,
+    86,
+    249,
+    104
    ],
    "ko": "방어율"
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "left",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "gh": 13,
    "box": [
-    169,
-    106,
-    218,
+    168,
+    105,
+    220,
     123
    ],
    "ko": "세이브 수"
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "left",
+   "background_index": 1,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "gh": 13,
    "box": [
-    169,
-    126,
-    206,
-    142
+    168,
+    125,
+    207,
+    143
    ],
    "ko": "삼진 수"
   },

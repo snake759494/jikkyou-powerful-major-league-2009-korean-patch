@@ -22,14 +22,28 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
    "box": [
-    403,
-    5,
-    435,
-    40
+    404,
+    8,
+    461,
+    37
    ],
-   "ko": "종료",
-   "weight": "heavy"
+   "background_index": 192,
+   "ko": "종료하기",
+   "weight": "heavy",
+   "fill": [
+    150,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   }
  ]
 }

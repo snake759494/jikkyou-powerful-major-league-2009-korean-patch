@@ -1,15 +1,5 @@
-{
- "hash": "8d28d29e9982",
- "items": [
-  {
-   "box": [
-    8,
-    96,
-    122,
-    116
-   ],
-   "ko": "로저스 센터",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"8d28d29e9982","items":[
+{"mode":"exact","box":[10,86,119,107],"base_tile":[10,84,119,93],"text_box":[10,90,119,107],"ko":"로저스 센터","weight":"heavy","fill":[30,90,190],"outline":[255,255,255],"t":1.5,"pad":0},
+{"mode":"exact","box":[10,107,119,112],"base_tile":[119,106,120,111],"ko":" "},
+{"mode":"exact","box":[10,112,119,118],"background_index":0,"ko":" "}
+]}

@@ -2,194 +2,593 @@
  "hash": "25d893152834",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    2,
-    2,
-    114,
-    28
+    3,
+    3,
+    112,
+    29
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "난이도",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    32,
-    114,
-    58
+    3,
+    33,
+    112,
+    59
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "진동 기능",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    62,
-    114,
-    88
+    3,
+    63,
+    112,
+    89
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "타격",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    92,
-    114,
-    118
+    3,
+    93,
+    112,
+    119
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "COM 타격",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    122,
-    114,
-    148
+    3,
+    123,
+    112,
+    149
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "커서 조작",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
+    3,
+    153,
+    112,
+    179
+   ],
+   "base_tile": [
+    3,
     152,
-    114,
-    178
+    12,
+    179
    ],
    "ko": "착탄점",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    182,
-    114,
-    208
+    3,
+    183,
+    112,
+    209
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "구종 가이드",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    212,
-    114,
-    238
+    3,
+    213,
+    112,
+    239
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "투구 타입",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    242,
-    114,
-    268
+    3,
+    243,
+    112,
+    269
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "조작",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    272,
-    114,
-    298
+    3,
+    273,
+    112,
+    299
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "구속 레벨",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    302,
-    114,
-    328
+    3,
+    303,
+    112,
+    329
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "도루",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    332,
-    114,
-    358
+    3,
+    333,
+    112,
+    359
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "COM 주루",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    362,
-    114,
-    388
+    3,
+    363,
+    112,
+    389
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "미트 커서",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    392,
-    114,
-    418
+    3,
+    393,
+    112,
+    419
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "투구 커서",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    422,
-    114,
-    448
+    3,
+    423,
+    112,
+    449
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "스트라이크 존",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    452,
-    114,
-    478
+    3,
+    453,
+    112,
+    479
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "COM 투구",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    2,
-    482,
-    114,
-    508
+    3,
+    483,
+    112,
+    509
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "COM 수비",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    118,
-    2,
-    230,
-    28
+    119,
+    3,
+    228,
+    29
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "YOMI 시스템",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   },
   {
+   "mode": "exact",
    "box": [
-    118,
-    32,
-    230,
-    58
+    119,
+    33,
+    228,
+    59
+   ],
+   "base_tile": [
+    3,
+    152,
+    12,
+    179
    ],
    "ko": "리드 출전",
-   "weight": "heavy"
+   "fill": [
+    55,
+    65,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 16,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 3
   }
  ]
 }

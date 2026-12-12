@@ -3,23 +3,49 @@
  "items": [
   {
    "box": [
-    3,
+    4,
     0,
-    227,
+    250,
     24
    ],
    "ko": "월드 시리즈 MVP",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
-    3,
+    4,
     25,
-    227,
+    250,
     48
    ],
    "ko": "신인왕",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
@@ -29,7 +55,20 @@
     93
    ],
    "ko": "올해의 야수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
@@ -39,7 +78,20 @@
     117
    ],
    "ko": "행크 에런상",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
@@ -49,7 +101,20 @@
     141
    ],
    "ko": "올해의 투수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
@@ -59,7 +124,20 @@
     165
    ],
    "ko": "올해의 타자",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
@@ -69,7 +147,20 @@
     189
    ],
    "ko": "올해의 구원투수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
@@ -79,97 +170,227 @@
     213
    ],
    "ko": "올스타 MVP",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
-    260,
+    262,
     0,
-    370,
+    510,
     24
    ],
    "ko": "최다승",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
-    260,
+    262,
     25,
-    420,
+    510,
     48
    ],
    "ko": "최우수 방어율",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
-    260,
+    262,
     49,
-    395,
+    510,
     72
    ],
    "ko": "최다 탈삼진",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
-    260,
+    262,
     73,
-    370,
+    510,
     96
    ],
    "ko": "세이브왕",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
-    260,
+    262,
     97,
-    370,
+    510,
     120
    ],
    "ko": "타격왕",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
-    260,
+    262,
     121,
-    370,
+    510,
     144
    ],
    "ko": "홈런왕",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
-    260,
+    262,
     145,
-    345,
+    510,
     168
    ],
    "ko": "타점왕",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
-    260,
+    262,
     169,
-    345,
+    510,
     192
    ],
    "ko": "도루왕",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [
-    260,
+    262,
     193,
-    500,
+    510,
     216
    ],
    "ko": "올해의 자선상",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "gh": 21,
+   "fill": [
+    255,
+    210,
+    60
+   ],
+   "outline": [
+    110,
+    50,
+    10
+   ],
+   "t": 2
   },
   {
    "box": [

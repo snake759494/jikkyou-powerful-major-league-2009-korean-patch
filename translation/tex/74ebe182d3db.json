@@ -1,15 +1,1 @@
-{
- "hash": "74ebe182d3db",
- "items": [
-  {
-   "box": [
-    214,
-    450,
-    311,
-    488
-   ],
-   "ko": "리그",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"74ebe182d3db","items":[{"mode":"exact","box":[212,446,322,493],"background_index":1,"text_box":[214,448,318,491],"ko":"리그","weight":"heavy","fill":[255,255,255],"outline":[10,10,10],"t":2.5,"pad":1,"gh":38,"nores":true}]}

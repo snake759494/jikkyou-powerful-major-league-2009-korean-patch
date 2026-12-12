@@ -3,33 +3,90 @@
  "items": [
   {
    "box": [
-    8,
-    4,
-    350,
-    112
+    0,
+    0,
+    362,
+    126
    ],
    "ko": "오답",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    20,
+    110,
+    255
+   ],
+   "outline": [
+    10,
+    20,
+    140
+   ],
+   "t": 4,
+   "text_box": [
+    8,
+    8,
+    354,
+    118
+   ]
   },
   {
    "box": [
-    8,
-    138,
-    228,
-    248
+    0,
+    127,
+    246,
+    256
    ],
    "ko": "정답",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    220,
+    30,
+    20
+   ],
+   "outline": [
+    255,
+    240,
+    150
+   ],
+   "t": 4,
+   "text_box": [
+    8,
+    135,
+    238,
+    248
+   ]
   },
   {
    "box": [
-    8,
-    262,
-    228,
-    372
+    0,
+    256,
+    246,
+    384
    ],
    "ko": "문제",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    250,
+    140,
+    20
+   ],
+   "outline": [
+    120,
+    40,
+    10
+   ],
+   "t": 4,
+   "text_box": [
+    8,
+    264,
+    238,
+    376
+   ]
   }
  ]
 }

@@ -13,43 +13,107 @@
   },
   {
    "box": [
-    2,
-    57,
-    38,
-    73
+    1,
+    54,
+    44,
+    75
    ],
    "ko": "타율",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    80,
+    170
+   ],
+   "t": 2,
+   "gh": 15,
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 0
   },
   {
    "box": [
-    47,
-    57,
-    95,
-    73
+    45,
+    54,
+    97,
+    75
    ],
    "ko": "홈런",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    80,
+    170
+   ],
+   "t": 2,
+   "gh": 15,
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 0
   },
   {
    "box": [
-    2,
-    76,
-    38,
-    92
+    1,
+    75,
+    44,
+    95
    ],
    "ko": "타점",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    80,
+    170
+   ],
+   "t": 2,
+   "gh": 15,
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 0
   },
   {
    "box": [
-    47,
-    76,
-    105,
-    92
+    45,
+    75,
+    108,
+    95
    ],
    "ko": "방어율",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    80,
+    170
+   ],
+   "t": 2,
+   "gh": 15,
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 0
   },
   {
    "box": [

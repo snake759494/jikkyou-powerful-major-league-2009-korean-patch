@@ -9,17 +9,33 @@
     22
    ],
    "ko": "표준",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 18,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    98,
-    3,
-    116,
-    22
+    97,
+    2,
+    117,
+    24
    ],
-   "ko": "속",
-   "weight": "heavy"
+   "background_index": 0,
+   "ko": "배",
+   "weight": "heavy",
+   "fill": [
+    110,
+    210,
+    240
+   ],
+   "outline": [
+    0,
+    90,
+    200
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -29,7 +45,9 @@
     47
    ],
    "ko": "초고속",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 18,
+   "align": "center"
   }
  ]
 }

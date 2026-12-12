@@ -2,44 +2,108 @@
  "hash": "7e66e4178b49",
  "items": [
   {
+   "mode": "exact",
    "box": [
     5,
-    8,
-    160,
+    6,
+    156,
     27
    ],
+   "background_index": 210,
    "ko": "Wii 리모컨 연결이",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "center",
+   "gh": 16,
+   "fill": [
+    60,
+    70,
+    170
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
     5,
-    30,
-    160,
+    27,
+    156,
     49
    ],
+   "background_index": 210,
    "ko": "끊어졌습니다",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "center",
+   "gh": 16,
+   "fill": [
+    60,
+    70,
+    170
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
     5,
-    50,
-    160,
-    69
+    49,
+    156,
+    70
    ],
+   "background_index": 210,
    "ko": "2P의 Wii 리모컨을",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "center",
+   "gh": 16,
+   "fill": [
+    60,
+    70,
+    170
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
     5,
     70,
-    160,
-    89
+    156,
+    92
    ],
+   "background_index": 210,
    "ko": "연결해 주세요",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "center",
+   "gh": 16,
+   "fill": [
+    60,
+    70,
+    170
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   }
  ]
 }

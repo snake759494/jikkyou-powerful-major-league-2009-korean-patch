@@ -2,14 +2,34 @@
  "hash": "7a204f4816c2",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    30,
-    7,
+    29,
+    8,
     110,
-    40
+    44
+   ],
+   "base_tile": [
+    17,
+    8,
+    21,
+    44
    ],
    "ko": "순위표",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    105,
+    105,
+    105
+   ],
+   "t": 2.5,
+   "pad": 2,
+   "align": "center"
   }
  ]
 }

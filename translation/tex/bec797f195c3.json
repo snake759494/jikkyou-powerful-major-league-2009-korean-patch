@@ -43,83 +43,211 @@
   },
   {
    "box": [
-    172,
+    175,
     5,
-    245,
-    40
+    243,
+    38
    ],
    "ko": "발굴",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    176,
+    5,
+    179,
+    38
+   ],
+   "fill": [
+    240,
+    185,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "pad": 2
   },
   {
    "box": [
-    172,
-    48,
-    245,
-    82
+    175,
+    50,
+    243,
+    83
    ],
    "ko": "조사",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    176,
+    50,
+    179,
+    83
+   ],
+   "fill": [
+    60,
+    170,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "pad": 2
   },
   {
    "box": [
-    180,
-    92,
-    245,
-    110
+    178,
+    90,
+    250,
+    113
    ],
    "ko": "우투우타",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    30,
+    70,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1,
+   "gh": 18
   },
   {
    "box": [
-    181,
-    117,
-    246,
-    139
+    178,
+    115,
+    250,
+    140
    ],
    "ko": "우투좌타",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    30,
+    70,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1,
+   "gh": 18
   },
   {
    "box": [
-    180,
-    144,
-    245,
-    164
+    178,
+    142,
+    250,
+    166
    ],
    "ko": "우투양타",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    30,
+    70,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1,
+   "gh": 18
   },
   {
    "box": [
-    180,
-    170,
-    245,
-    190
+    178,
+    168,
+    250,
+    192
    ],
    "ko": "좌투우타",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    30,
+    70,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1,
+   "gh": 18
   },
   {
    "box": [
-    180,
-    196,
-    245,
-    216
+    178,
+    194,
+    250,
+    218
    ],
    "ko": "좌투좌타",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    30,
+    70,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1,
+   "gh": 18
   },
   {
    "box": [
-    180,
-    222,
-    245,
-    242
+    178,
+    220,
+    250,
+    244
    ],
    "ko": "좌투양타",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    30,
+    70,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1,
+   "gh": 18
   },
   {
    "box": [

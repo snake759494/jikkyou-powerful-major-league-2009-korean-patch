@@ -3,63 +3,154 @@
  "items": [
   {
    "box": [
-    8,
-    8,
-    95,
-    27
+    7,
+    5,
+    96,
+    28
    ],
    "ko": "구종·코스",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    8,
-    30,
-    95,
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 234,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
     50
    ],
-   "ko": "야수 이동",
-   "weight": "heavy"
+   "t": 2,
+   "pad": 1,
+   "gh": 17
   },
   {
    "box": [
-    130,
-    8,
-    180,
-    25
+    7,
+    30,
+    96,
+    52
    ],
-   "ko": "투구",
-   "weight": "heavy"
+   "ko": "야수 이동",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 234,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 17
+  },
+  {
+   "mode": "exact",
+   "weight": "heavy",
+   "fill": [
+    180,
+    40,
+    140
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 15,
+   "box": [
+    130,
+    7,
+    172,
+    24
+   ],
+   "background_index": 215,
+   "ko": "투구"
   },
   {
    "box": [
     130,
-    32,
+    33,
     170,
     50
    ],
    "ko": "투구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 15,
+   "background_index": 234
   },
   {
    "box": [
     195,
-    32,
+    33,
     250,
     50
    ],
    "ko": "피치아웃",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 15,
+   "background_index": 234
   },
   {
+   "mode": "exact",
    "box": [
-    150,
-    53,
-    252,
-    72
+    146,
+    54,
+    251,
+    71
    ],
-   "ko": "제2변화구로 변경",
-   "weight": "heavy"
+   "background_index": 234,
+   "ko": "제2변화구 변경",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 15,
+   "align": "right"
   },
   {
    "box": [
@@ -75,101 +166,331 @@
    "box": [
     80,
     88,
-    115,
+    116,
     108
    ],
    "ko": "외야",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 16,
+   "background_index": 221
   },
   {
    "box": [
     190,
     88,
-    222,
+    223,
     108
    ],
    "ko": "내야",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 16,
+   "background_index": 221
   },
   {
-   "box": [
-    135,
-    120,
-    225,
+   "mode": "exact",
+   "weight": "heavy",
+   "fill": [
+    180,
+    40,
     140
    ],
-   "ko": "투구·송구",
-   "weight": "heavy"
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 15,
+   "box": [
+    133,
+    122,
+    178,
+    139
+   ],
+   "background_index": 215,
+   "ko": "투구"
+  },
+  {
+   "mode": "exact",
+   "weight": "heavy",
+   "fill": [
+    110,
+    40,
+    150
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 15,
+   "box": [
+    180,
+    122,
+    222,
+    139
+   ],
+   "background_index": 208,
+   "ko": "송구"
   },
   {
    "box": [
     130,
-    145,
+    146,
     170,
     165
    ],
    "ko": "투구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 15,
+   "background_index": 234
   },
   {
    "box": [
     195,
-    145,
+    146,
     250,
     165
    ],
    "ko": "피치아웃",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 15,
+   "background_index": 234
   },
   {
+   "mode": "exact",
    "box": [
-    160,
-    168,
-    252,
+    146,
+    169,
+    251,
     186
    ],
-   "ko": "제2변화구로 변경",
-   "weight": "heavy"
+   "background_index": 234,
+   "ko": "제2변화구 변경",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 15,
+   "align": "right"
   },
   {
    "box": [
-    155,
-    193,
-    250,
-    212
+    150,
+    192,
+    247,
+    213
    ],
    "ko": "지정 루 송구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 233,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 17,
+   "align": "right"
   },
   {
    "box": [
-    155,
+    150,
     215,
-    250,
-    235
+    247,
+    237
    ],
    "ko": "지정 루 견제",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 233,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 17,
+   "align": "right"
   },
   {
    "box": [
     8,
-    193,
-    95,
-    212
+    192,
+    96,
+    213
    ],
    "ko": "미트 커서",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 224,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 17
   },
   {
    "box": [
-    25,
-    218,
-    75,
-    238
+    8,
+    215,
+    96,
+    237
    ],
    "ko": "이동",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 224,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 17
+  },
+  {
+   "box": [
+    35,
+    123,
+    64,
+    145
+   ],
+   "ko": "강타",
+   "weight": "heavy",
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 17,
+   "background_index": 224,
+   "align": "left"
+  },
+  {
+   "box": [
+    0,
+    158,
+    55,
+    181
+   ],
+   "ko": "로 변경",
+   "weight": "heavy",
+   "mode": "exact",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "t": 2,
+   "pad": 1,
+   "gh": 17,
+   "background_index": 224,
+   "align": "right"
   }
  ]
 }

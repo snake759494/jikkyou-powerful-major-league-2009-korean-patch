@@ -3,743 +3,817 @@
  "items": [
   {
    "box": [
-    9,
+    2,
     4,
-    76,
+    82,
     30
    ],
    "ko": "피출루율",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    95,
+    88,
     4,
-    160,
+    168,
     30
    ],
    "ko": "땅볼 비율",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    192,
+    173,
     5,
-    234,
+    253,
     30
    ],
    "ko": "장타",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    269,
+    258,
     5,
-    327,
+    338,
     30
    ],
    "ko": "패전 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    362,
+    343,
     4,
-    404,
+    423,
     30
    ],
    "ko": "고의사구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    9,
+    2,
     34,
-    76,
+    82,
     60
    ],
    "ko": "피안타율",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    99,
+    88,
     34,
-    157,
+    168,
     60
    ],
    "ko": "선발 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    184,
+    173,
     35,
-    241,
+    253,
     60
    ],
    "ko": "도루율",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    269,
+    258,
     35,
-    327,
+    338,
     60
    ],
    "ko": "승리 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    349,
+    343,
     35,
-    416,
+    423,
     60
    ],
    "ko": "수비 기회",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    3,
+    2,
     64,
-    83,
+    82,
     90
    ],
    "ko": "상대 타자 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    100,
+    88,
     65,
-    157,
+    168,
     90
    ],
    "ko": "완투 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
     173,
     65,
-    250,
+    253,
     90
    ],
    "ko": "땅볼 아웃",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    277,
+    258,
     65,
-    318,
+    338,
     90
    ],
    "ko": "승률",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    362,
+    343,
     65,
-    404,
+    423,
     90
    ],
    "ko": "자살",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    100,
+    88,
     95,
-    157,
+    168,
     120
    ],
    "ko": "완봉 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    192,
+    173,
     95,
-    234,
+    253,
     120
    ],
    "ko": "득점",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    277,
+    258,
     95,
-    319,
+    338,
     120
    ],
    "ko": "실책",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    362,
+    343,
     94,
-    404,
+    423,
     120
    ],
    "ko": "보살",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    9,
+    2,
     96,
-    75,
+    82,
     120
    ],
    "ko": "홀드",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    185,
+    173,
     125,
-    242,
+    253,
     150
    ],
    "ko": "2루타",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    264,
+    258,
     124,
-    331,
+    338,
     150
    ],
    "ko": "수비 능력",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    348,
+    343,
     124,
-    418,
+    423,
     150
    ],
    "ko": "희생타+희비",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    184,
+    173,
     155,
-    242,
+    253,
     180
    ],
    "ko": "3루타",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    262,
+    258,
     155,
-    334,
+    338,
     180
    ],
    "ko": "패스트볼",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    355,
+    343,
     156,
-    411,
+    423,
     180
    ],
    "ko": "팀",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    15,
+    2,
     185,
-    71,
+    82,
     210
    ],
    "ko": "출장 이닝",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    99,
+    88,
     184,
-    157,
+    168,
     210
    ],
    "ko": "피안타",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    192,
+    173,
     185,
-    234,
+    253,
     210
    ],
    "ko": "타점",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
     258,
     185,
-    337,
+    338,
     210
    ],
    "ko": "선발 출장 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    358,
+    343,
     185,
-    410,
+    423,
     210
    ],
    "ko": "방어율",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    14,
+    2,
     215,
-    72,
+    82,
     240
    ],
    "ko": "사구 허용",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    107,
+    88,
     215,
-    149,
+    168,
     240
    ],
    "ko": "실점",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    184,
+    173,
     215,
-    242,
+    253,
     240
    ],
    "ko": "루타 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    269,
+    258,
     215,
-    326,
+    338,
     240
    ],
    "ko": "수비율",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    357,
+    343,
     215,
-    411,
+    423,
     240
    ],
    "ko": "승리 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    14,
+    2,
     245,
-    72,
+    82,
     270
    ],
    "ko": "볼넷 허용",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    99,
+    88,
     244,
-    156,
+    168,
     270
    ],
    "ko": "자책점",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    192,
+    173,
     245,
-    233,
+    253,
     270
    ],
    "ko": "볼넷",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    279,
+    258,
     245,
-    317,
+    338,
     270
    ],
    "ko": "순위",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    357,
+    343,
     245,
-    411,
+    423,
     270
    ],
    "ko": "패전 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    14,
+    2,
     274,
-    72,
+    82,
     300
    ],
    "ko": "탈삼진",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    94,
+    88,
     274,
-    162,
+    168,
     300
    ],
    "ko": "피홈런",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    192,
+    173,
     275,
-    234,
+    253,
     300
    ],
    "ko": "삼진",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    269,
+    258,
     274,
-    326,
+    338,
     300
    ],
    "ko": "선수명",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    355,
+    343,
     274,
-    412,
+    423,
     300
    ],
    "ko": "세이브 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    9,
+    2,
     304,
-    77,
+    82,
     330
    ],
    "ko": "피루타 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    99,
+    88,
     305,
-    156,
+    168,
     330
    ],
    "ko": "장타율",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    192,
+    173,
     305,
-    234,
+    253,
     330
    ],
    "ko": "도루",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    277,
+    258,
     305,
-    318,
+    338,
     330
    ],
    "ko": "타율",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    358,
+    343,
     305,
-    410,
+    423,
     330
    ],
    "ko": "투구 이닝",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    22,
+    2,
     335,
-    64,
+    82,
     360
    ],
    "ko": "폭투",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    107,
+    88,
     334,
-    149,
+    168,
     360
    ],
    "ko": "희생 플라이",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    184,
+    173,
     335,
-    242,
+    253,
     360
    ],
    "ko": "도루 실패",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    269,
+    258,
     335,
-    327,
+    338,
     360
    ],
    "ko": "경기 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    342,
+    343,
     334,
-    425,
+    423,
     360
    ],
    "ko": "득점권 타율",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    9,
+    2,
     364,
-    77,
+    82,
     390
    ],
    "ko": "피도루 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    107,
+    88,
     364,
-    149,
+    168,
     390
    ],
    "ko": "희생 번트",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    184,
+    173,
     365,
-    240,
+    253,
     390
    ],
    "ko": "출루율",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
     258,
     364,
-    337,
+    338,
     390
    ],
    "ko": "출루율+장타율",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    3,
+    2,
     395,
-    83,
+    82,
     420
    ],
    "ko": "도루 저지 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    107,
+    88,
     395,
-    149,
+    168,
     420
    ],
    "ko": "사구",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    185,
+    173,
     395,
-    241,
+    253,
     420
    ],
    "ko": "방어율",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    259,
+    258,
     395,
-    336,
+    338,
     419
    ],
    "ko": "플라이 아웃",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    4,
+    2,
     424,
-    79,
+    82,
     450
    ],
    "ko": "땅볼 아웃 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    94,
+    88,
     424,
-    160,
+    168,
     450
    ],
    "ko": "병살타",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    184,
+    173,
     425,
-    241,
+    253,
     450
    ],
    "ko": "투구 이닝",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    277,
+    258,
     425,
-    319,
+    338,
     450
    ],
    "ko": "안타",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    179,
+    173,
     454,
-    246,
+    253,
     480
    ],
    "ko": "교체 완료",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    277,
+    258,
     455,
-    319,
+    338,
     480
    ],
    "ko": "타수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    9,
+    2,
     484,
-    76,
+    82,
     510
    ],
    "ko": "피장타율",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    98,
+    88,
     485,
-    156,
+    168,
     510
    ],
    "ko": "투구 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    3,
+    2,
     125,
     82,
     151
    ],
    "ko": "삼진/볼넷 비율",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    92,
+    88,
     125,
-    161,
+    168,
     151
    ],
    "ko": "세이브 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
@@ -749,57 +823,63 @@
     181
    ],
    "ko": "퀄리티 스타트",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
     88,
     154,
-    167,
+    168,
     181
    ],
    "ko": "세이브 기회",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    3,
+    2,
     454,
-    78,
+    82,
     480
    ],
    "ko": "플라이 아웃 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    95,
+    88,
     454,
-    162,
+    168,
     480
    ],
    "ko": "전체 타석 수",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    172,
+    173,
     484,
-    250,
+    253,
     511
    ],
    "ko": "퀄리티 스타트%",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   },
   {
    "box": [
-    270,
+    258,
     484,
-    327,
+    338,
     511
    ],
    "ko": "홈런",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 18
   }
  ]
 }

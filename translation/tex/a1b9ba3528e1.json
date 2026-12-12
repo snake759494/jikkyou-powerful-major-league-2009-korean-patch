@@ -3,13 +3,26 @@
  "items": [
   {
    "box": [
-    61,
+    64,
     2,
     127,
     23
    ],
    "ko": "아이템 능력",
-   "weight": "xbold"
+   "weight": "xbold",
+   "nosnap": true,
+   "gh": 16,
+   "fill": [
+    245,
+    245,
+    245
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -19,7 +32,20 @@
     44
    ],
    "ko": "탄도",
-   "weight": "xbold"
+   "weight": "xbold",
+   "nosnap": true,
+   "gh": 14,
+   "fill": [
+    245,
+    245,
+    245
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -29,7 +55,20 @@
     44
    ],
    "ko": "미트",
-   "weight": "xbold"
+   "weight": "xbold",
+   "nosnap": true,
+   "gh": 14,
+   "fill": [
+    245,
+    245,
+    245
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -39,7 +78,20 @@
     44
    ],
    "ko": "파워",
-   "weight": "xbold"
+   "weight": "xbold",
+   "nosnap": true,
+   "gh": 14,
+   "fill": [
+    245,
+    245,
+    245
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -49,7 +101,20 @@
     64
    ],
    "ko": "주력",
-   "weight": "xbold"
+   "weight": "xbold",
+   "nosnap": true,
+   "gh": 14,
+   "fill": [
+    245,
+    245,
+    245
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -59,7 +124,20 @@
     64
    ],
    "ko": "어깨",
-   "weight": "xbold"
+   "weight": "xbold",
+   "nosnap": true,
+   "gh": 14,
+   "fill": [
+    245,
+    245,
+    245
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -69,7 +147,20 @@
     64
    ],
    "ko": "수비력",
-   "weight": "xbold"
+   "weight": "xbold",
+   "nosnap": true,
+   "gh": 14,
+   "fill": [
+    245,
+    245,
+    245
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -79,7 +170,20 @@
     83
    ],
    "ko": "에러 회피",
-   "weight": "xbold"
+   "weight": "xbold",
+   "nosnap": true,
+   "gh": 14,
+   "fill": [
+    245,
+    245,
+    245
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -89,7 +193,20 @@
     83
    ],
    "ko": "컨트롤",
-   "weight": "xbold"
+   "weight": "xbold",
+   "nosnap": true,
+   "gh": 14,
+   "fill": [
+    245,
+    245,
+    245
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -99,7 +216,20 @@
     103
    ],
    "ko": "구속",
-   "weight": "xbold"
+   "weight": "xbold",
+   "nosnap": true,
+   "gh": 14,
+   "fill": [
+    245,
+    245,
+    245
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -109,7 +239,20 @@
     103
    ],
    "ko": "스태미나",
-   "weight": "xbold"
+   "weight": "xbold",
+   "nosnap": true,
+   "gh": 14,
+   "fill": [
+    245,
+    245,
+    245
+   ],
+   "outline": [
+    40,
+    40,
+    40
+   ],
+   "t": 1
   }
  ]
 }

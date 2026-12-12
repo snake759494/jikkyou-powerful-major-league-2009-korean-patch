@@ -2,15 +2,36 @@
  "hash": "b29387889b4a",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    83,
-    1,
-    174,
+    80,
+    0,
+    178,
     32
+   ],
+   "background_index": 0,
+   "text_box": [
+    84,
+    3,
+    172,
+    30
    ],
    "ko": "멕시코",
    "weight": "heavy",
-   "mode": "mask"
+   "fill": [
+    109,
+    52,
+    57
+   ],
+   "outline": [
+    1,
+    107,
+    71
+   ],
+   "t": 2,
+   "gh": 20,
+   "pad": 0,
+   "align": "center"
   }
  ]
 }

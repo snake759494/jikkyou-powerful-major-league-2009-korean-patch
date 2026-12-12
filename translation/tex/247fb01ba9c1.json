@@ -14,12 +14,27 @@
   {
    "box": [
     221,
-    29,
-    246,
+    30,
+    245,
     54
    ],
    "ko": "계",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 185,
+   "fill": [
+    255,
+    150,
+    30
+   ],
+   "outline": [
+    100,
+    55,
+    15
+   ],
+   "t": 2,
+   "gh": 20,
+   "align": "center"
   }
  ]
 }

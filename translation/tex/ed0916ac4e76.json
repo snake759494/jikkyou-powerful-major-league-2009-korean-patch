@@ -3,53 +3,123 @@
  "items": [
   {
    "box": [
-    1,
-    1,
-    75,
-    31
+    0,
+    0,
+    84,
+    33
    ],
    "ko": "헤일리",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    245,
+    248
+   ],
+   "outline": [
+    210,
+    20,
+    60
+   ],
+   "t": 2,
+   "align": "left",
+   "nosnap": true,
+   "gh": 22
   },
   {
    "box": [
-    1,
-    33,
-    75,
-    63
+    0,
+    30,
+    84,
+    65
    ],
    "ko": "줄리아",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    245,
+    248
+   ],
+   "outline": [
+    210,
+    20,
+    60
+   ],
+   "t": 2,
+   "align": "left",
+   "nosnap": true,
+   "gh": 22
   },
   {
    "box": [
-    2,
-    67,
-    45,
-    95
+    0,
+    62,
+    84,
+    97
    ],
    "ko": "마코",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    245,
+    248
+   ],
+   "outline": [
+    210,
+    20,
+    60
+   ],
+   "t": 2,
+   "align": "left",
+   "nosnap": true,
+   "gh": 22
   },
   {
    "box": [
-    1,
-    96,
-    76,
-    128
+    0,
+    94,
+    84,
+    129
    ],
    "ko": "바렛",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    245,
+    248
+   ],
+   "outline": [
+    210,
+    20,
+    60
+   ],
+   "t": 2,
+   "align": "left",
+   "nosnap": true,
+   "gh": 22
   },
   {
    "box": [
-    1,
-    130,
-    65,
-    158
+    0,
+    126,
+    84,
+    161
    ],
    "ko": "플루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    245,
+    248
+   ],
+   "outline": [
+    210,
+    20,
+    60
+   ],
+   "t": 2,
+   "align": "left",
+   "nosnap": true,
+   "gh": 22
   }
  ]
 }

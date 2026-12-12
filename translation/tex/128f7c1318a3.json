@@ -1,55 +1,7 @@
-{
- "hash": "128f7c1318a3",
- "items": [
-  {
-   "box": [
-    67,
-    5,
-    125,
-    38
-   ],
-   "ko": "취소",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    3,
-    48,
-    62,
-    87
-   ],
-   "ko": "오더 복사",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    68,
-    48,
-    127,
-    87
-   ],
-   "ko": "오더 붙여넣기",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    133,
-    48,
-    192,
-    87
-   ],
-   "ko": "DH 있음으로",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    3,
-    93,
-    62,
-    132
-   ],
-   "ko": "DH 없음으로",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"128f7c1318a3","items":[
+{"mode":"exact","box":[69,7,124,37],"base_tile":[69,12,70,30],"ko":"취소","weight":"heavy","fill":[170,60,220],"outline":[255,255,255],"t":2},
+{"mode":"exact","box":[6,51,60,85],"base_tile":[6,51,8,85],"ko":"오더\n복사","weight":"heavy","fill":[230,140,0],"outline":[255,255,255],"t":2},
+{"mode":"exact","box":[71,51,125,85],"base_tile":[71,51,73,85],"ko":"오더\n붙여넣기","weight":"heavy","fill":[40,170,40],"outline":[255,255,255],"t":2},
+{"mode":"exact","box":[136,51,190,85],"base_tile":[136,51,138,85],"ko":"DH 있음\n으로","weight":"heavy","fill":[240,90,20],"outline":[255,255,255],"t":2},
+{"mode":"exact","box":[6,96,60,130],"base_tile":[6,96,8,130],"ko":"DH 없음\n으로","weight":"heavy","fill":[30,110,230],"outline":[255,255,255],"t":2}
+]}

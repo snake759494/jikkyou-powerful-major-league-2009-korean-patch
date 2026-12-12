@@ -3,23 +3,51 @@
  "items": [
   {
    "box": [
-    130,
-    186,
-    170,
-    200
+    128,
+    185,
+    175,
+    202
    ],
    "ko": "랭크",
-   "weight": "bold"
+   "weight": "bold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [
-    130,
-    204,
-    200,
-    220
+    128,
+    203,
+    205,
+    222
    ],
    "ko": "소비 칼로리",
-   "weight": "bold"
+   "weight": "bold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
    "box": [
@@ -69,7 +97,18 @@
     462
    ],
    "ko": "리모파워 측정",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 2
   },
   {
    "box": [

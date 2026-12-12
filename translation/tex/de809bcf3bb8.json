@@ -3,23 +3,46 @@
  "items": [
   {
    "box": [
-    240,
-    70,
+    242,
+    68,
     390,
-    108
+    109
    ],
    "ko": "숍",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 2,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 3,
+   "gh": 34,
+   "align": "left",
+   "text_box": [
+    244,
+    68,
+    330,
+    109
+   ]
   },
   {
    "box": [
-    292,
+    294,
     108,
     390,
-    124
+    122
    ],
-   "ko": "",
-   "weight": "heavy"
+   "ko": " ",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 2
   }
  ]
 }

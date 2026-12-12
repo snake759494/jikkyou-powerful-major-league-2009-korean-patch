@@ -2,24 +2,64 @@
  "hash": "6064bb6202a3",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    28,
+    30,
     8,
-    160,
-    40
+    162,
+    42
+   ],
+   "base_tile": [
+    20,
+    8,
+    26,
+    42
    ],
    "ko": "옵션",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    105,
+    105,
+    105
+   ],
+   "t": 2.5,
+   "pad": 2,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    28,
-    62,
-    180,
-    96
+    30,
+    63,
+    177,
+    98
+   ],
+   "base_tile": [
+    20,
+    63,
+    26,
+    98
    ],
    "ko": "시즌 설정",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    105,
+    105,
+    105
+   ],
+   "t": 2.5,
+   "pad": 2,
+   "align": "center"
   }
  ]
 }

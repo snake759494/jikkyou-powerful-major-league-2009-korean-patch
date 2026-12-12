@@ -1,15 +1,1 @@
-{
- "hash": "bf3ffbf16a6f",
- "items": [
-  {
-   "box": [
-    3,
-    140,
-    150,
-    182
-   ],
-   "ko": "부상 완치",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"bf3ffbf16a6f","items":[{"box":[3,141,150,182],"mode":"exact","base_tile":[3,121,150,141],"ko":"부상 완치","weight":"heavy","fill":[90,210,205],"outline":[45,75,75],"t":3,"gh":36,"align":"left","nores":true}]}

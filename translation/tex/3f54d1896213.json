@@ -24,42 +24,88 @@
   {
    "box": [
     158,
-    3,
+    2,
     177,
-    21
+    22
    ],
    "ko": "년",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    110,
+    75,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 18,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1
   },
   {
    "box": [
     179,
-    3,
+    2,
     202,
-    21
+    22
    ],
    "ko": "월",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    110,
+    75,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 18,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1
   },
   {
    "box": [
     205,
-    3,
+    2,
     223,
-    21
+    22
    ],
    "ko": "일",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    110,
+    75,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 18,
+   "mode": "exact",
+   "background_index": 0,
+   "pad": 1
   },
   {
    "box": [
-    1,
+    0,
     39,
-    34,
+    35,
     59
    ],
    "ko": "음성",
-   "weight": "heavy"
+   "weight": "heavy",
+   "nosnap": true
   },
   {
    "box": [
@@ -163,73 +209,87 @@
   },
   {
    "box": [
-    12,
-    114,
-    41,
+    0,
+    113,
+    56,
     145
    ],
    "ko": "검정",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 28,
+   "nosnap": true
   },
   {
    "box": [
-    75,
+    60,
     113,
-    102,
-    144
+    116,
+    145
    ],
    "ko": "흰색",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 28,
+   "nosnap": true
   },
   {
    "box": [
-    136,
+    122,
     113,
-    165,
+    178,
     145
    ],
    "ko": "빨강",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 28,
+   "nosnap": true
   },
   {
    "box": [
-    198,
+    184,
     113,
-    227,
+    240,
     145
    ],
    "ko": "파랑",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 28,
+   "nosnap": true
   },
   {
    "box": [
-    13,
+    0,
     147,
-    41,
+    56,
     179
    ],
    "ko": "노랑",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 28,
+   "nosnap": true
   },
   {
    "box": [
-    74,
+    60,
     147,
-    103,
+    116,
     179
    ],
    "ko": "갈색",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 28,
+   "nosnap": true
   },
   {
    "box": [
-    136,
-    149,
-    165,
+    122,
+    147,
+    178,
     179
    ],
    "ko": "회색",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 28,
+   "nosnap": true
   },
   {
    "box": [
@@ -313,13 +373,15 @@
   },
   {
    "box": [
-    149,
+    136,
     215,
-    179,
+    196,
     247
    ],
    "ko": "초록",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 28,
+   "nosnap": true
   }
  ]
 }

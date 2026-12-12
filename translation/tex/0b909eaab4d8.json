@@ -2,14 +2,144 @@
  "hash": "0b909eaab4d8",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    2,
-    97,
-    126,
+    0,
+    92,
+    4,
+    110
+   ],
+   "base_tile": [
+    0,
+    76,
+    4,
+    92
+   ],
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    124,
+    92,
+    128,
+    110
+   ],
+   "base_tile": [
+    124,
+    76,
+    128,
+    92
+   ],
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    110,
+    127,
+    112
+   ],
+   "background_index": 255,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    112,
+    127,
+    113
+   ],
+   "background_index": 242,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    113,
+    127,
     114
    ],
+   "background_index": 214,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    1,
+    114,
+    127,
+    115
+   ],
+   "background_index": 27,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    115,
+    128,
+    128
+   ],
+   "background_index": 0,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    110,
+    1,
+    115
+   ],
+   "background_index": 0,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    127,
+    110,
+    128,
+    115
+   ],
+   "background_index": 0,
+   "ko": " "
+  },
+  {
+   "mode": "exact",
+   "box": [
+    4,
+    92,
+    124,
+    110
+   ],
+   "base_tile": [
+    4,
+    74,
+    124,
+    92
+   ],
    "ko": "그레이트 아메리칸 볼파크",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    90,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "pad": 0,
+   "align": "center",
+   "gh": 14
   }
  ]
 }

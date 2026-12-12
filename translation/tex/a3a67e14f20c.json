@@ -9,7 +9,21 @@
     25
    ],
    "ko": "출신지",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -19,7 +33,21 @@
     25
    ],
    "ko": "수비 위치",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -29,7 +57,21 @@
     25
    ],
    "ko": "나이",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -39,7 +81,21 @@
     25
    ],
    "ko": "신인왕 자격",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -49,27 +105,69 @@
     53
    ],
    "ko": "연봉",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    92,
+    90,
     31,
-    200,
+    174,
     53
    ],
    "ko": "남은 계약 연수",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    188,
+    184,
     31,
-    250,
+    252,
     53
    ],
    "ko": "FA까지",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -79,7 +177,21 @@
     53
    ],
    "ko": "타석",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -89,7 +201,21 @@
     81
    ],
    "ko": "탄도",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -99,7 +225,21 @@
     81
    ],
    "ko": "미트",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -109,7 +249,21 @@
     81
    ],
    "ko": "파워",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -119,7 +273,21 @@
     81
    ],
    "ko": "주력",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -129,17 +297,45 @@
     109
    ],
    "ko": "어깨",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    115,
+    104,
     87,
-    150,
+    162,
     109
    ],
    "ko": "수비력",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -149,7 +345,21 @@
     109
    ],
    "ko": "실책 회피",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -159,7 +369,21 @@
     109
    ],
    "ko": "투타",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -169,7 +393,21 @@
     137
    ],
    "ko": "구속",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -179,7 +417,21 @@
     137
    ],
    "ko": "제구",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -189,7 +441,21 @@
     137
    ],
    "ko": "스태미나",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -199,17 +465,45 @@
     137
    ],
    "ko": "변화구1",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    15,
+    10,
     143,
-    72,
+    76,
     165
    ],
    "ko": "변화구2",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -219,7 +513,21 @@
     165
    ],
    "ko": "타입",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -229,7 +537,21 @@
     165
    ],
    "ko": "특수 능력",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -239,17 +561,45 @@
     165
    ],
    "ko": "리그",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    3,
+    0,
     171,
-    68,
+    72,
     193
    ],
    "ko": "이름/팀",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -259,7 +609,21 @@
     193
    ],
    "ko": "지구",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
@@ -269,7 +633,21 @@
     193
    ],
    "ko": "소속",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    170
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [

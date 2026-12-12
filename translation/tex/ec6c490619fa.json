@@ -5,254 +5,277 @@
    "box": [
     1,
     2,
-    65,
+    124,
     18
    ],
    "ko": "연간 일정표",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     1,
     24,
-    26,
+    124,
     40
    ],
    "ko": "지도",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     2,
     45,
-    70,
+    124,
     62
    ],
    "ko": "스케줄",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     2,
     68,
-    50,
+    124,
     84
    ],
    "ko": "어디로",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     2,
     90,
-    54,
+    124,
     106
    ],
    "ko": "설정 없음",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     2,
     112,
-    74,
+    124,
     128
    ],
    "ko": "선수 빼기",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     3,
     134,
-    113,
+    124,
     150
    ],
    "ko": "(길게) 취소",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     2,
     155,
-    59,
+    124,
     172
    ],
    "ko": "그룹화",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     3,
     178,
-    55,
+    124,
     194
    ],
    "ko": "일정 진행",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     2,
     200,
-    54,
+    124,
     216
    ],
    "ko": "대전 정보",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     1,
     222,
-    50,
+    124,
     238
    ],
    "ko": "정렬",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     2,
     244,
-    42,
+    124,
     260
    ],
    "ko": "전력 외",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     1,
     266,
-    53,
+    124,
     282
    ],
    "ko": "복수 선택",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     2,
     288,
-    62,
+    124,
     304
    ],
    "ko": "월 전환",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     2,
     310,
-    66,
+    124,
     326
    ],
    "ko": "자릿수 이동",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     1,
     332,
-    53,
+    124,
     348
    ],
    "ko": "성장 보고",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     2,
     354,
-    26,
+    124,
     370
    ],
    "ko": "진행",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     2,
     376,
-    54,
+    124,
     392
    ],
-   "ko": "고속 표시",
+   "ko": "고속표시",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     3,
     398,
-    37,
+    124,
     414
    ],
    "ko": "이력",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     3,
     420,
-    62,
+    124,
     436
    ],
    "ko": "레벨 변경",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     2,
     442,
-    54,
+    124,
     458
    ],
    "ko": "현재 위치",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     2,
     463,
-    51,
+    124,
     480
    ],
    "ko": "스킵",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   },
   {
    "box": [
     2,
     485,
-    118,
+    124,
     502
    ],
    "ko": "포스트시즌 멤버 전환",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 14
   }
  ]
 }

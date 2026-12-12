@@ -3,13 +3,27 @@
  "items": [
   {
    "box": [
-    52,
-    80,
-    165,
-    102
+    50,
+    79,
+    168,
+    103
    ],
    "ko": "팀 분위기",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 252,
+   "fill": [
+    255,
+    170,
+    220
+   ],
+   "outline": [
+    150,
+    20,
+    110
+   ],
+   "t": 2,
+   "gh": 18
   }
  ]
 }

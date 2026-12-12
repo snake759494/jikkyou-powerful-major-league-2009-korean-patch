@@ -2,14 +2,36 @@
  "hash": "791da880a82b",
  "items": [
   {
+   "mode": "exact",
    "box": [
     0,
-    12,
+    0,
     64,
+    64
+   ],
+   "background_index": 0,
+   "text_box": [
+    2,
+    12,
+    62,
     52
    ],
-   "ko": "심볼 없음",
-   "weight": "heavy"
+   "ko": "심볼\n없음",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    140,
+    140,
+    140
+   ],
+   "t": 2,
+   "pad": 2,
+   "align": "center",
+   "gh": 36
   }
  ]
 }

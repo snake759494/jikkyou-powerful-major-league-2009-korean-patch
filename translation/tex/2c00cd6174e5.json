@@ -9,27 +9,69 @@
     24
    ],
    "ko": "수비 연습 설정",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    160,
+    220,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    140
+   ],
+   "t": 1
   },
   {
    "box": [
     2,
-    27,
-    70,
-    45
+    26,
+    72,
+    48
    ],
    "ko": "타구 방향",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    160,
+    220,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    140
+   ],
+   "t": 1
   },
   {
    "box": [
     2,
-    52,
-    82,
-    68
+    49,
+    85,
+    70
    ],
    "ko": "타구 세기",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    50
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -39,7 +81,21 @@
     49
    ],
    "ko": "주자",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    160,
+    220,
+    255
+   ],
+   "outline": [
+    20,
+    40,
+    140
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -49,7 +105,21 @@
     92
    ],
    "ko": "강함",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    50
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -59,7 +129,21 @@
     90
    ],
    "ko": "다시 치기",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    50
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -69,17 +153,45 @@
     114
    ],
    "ko": "약함",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    50
+   ],
+   "t": 1
   },
   {
    "box": [
     50,
-    93,
-    78,
-    110
+    92,
+    86,
+    112
    ],
    "ko": "수평",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    50
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -89,7 +201,21 @@
     136
    ],
    "ko": "타구 높이",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    50
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -99,7 +225,21 @@
     158
    ],
    "ko": "높음",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    50
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -109,7 +249,21 @@
     180
    ],
    "ko": "낮음",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    50
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -119,7 +273,21 @@
     200
    ],
    "ko": "직접 치기",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    50
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -129,7 +297,21 @@
     219
    ],
    "ko": "수비 연습 설정 변경",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    50
+   ],
+   "t": 1
   },
   {
    "box": [
@@ -139,7 +321,21 @@
     219
    ],
    "ko": "자동",
-   "weight": "xbold"
+   "weight": "heavy",
+   "align": "left",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    50
+   ],
+   "t": 1
   }
  ]
 }

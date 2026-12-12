@@ -2,94 +2,280 @@
  "hash": "e9b508876ae2",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    4,
-    5,
-    19,
-    58
+    3,
+    21,
+    41,
+    42
    ],
+   "background_index": 239,
    "ko": "장비",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    70,
+    150,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    44,
-    2,
-    86,
-    16
+    45,
+    0,
+    85,
+    19
+   ],
+   "base_tile": [
+    45,
+    0,
+    46,
+    19
    ],
    "ko": "배트",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    130,
+    95,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
+    45,
+    3,
+    85,
+    18
+   ],
+   "gh": 12
   },
   {
+   "mode": "exact",
    "box": [
-    92,
-    2,
-    134,
-    16
+    93,
+    0,
+    133,
+    19
+   ],
+   "base_tile": [
+    45,
+    0,
+    46,
+    19
    ],
    "ko": "글러브",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    130,
+    95,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
+    93,
+    3,
+    133,
+    18
+   ],
+   "gh": 12
   },
   {
+   "mode": "exact",
    "box": [
-    139,
-    2,
-    186,
-    16
+    142,
+    0,
+    182,
+    19
+   ],
+   "base_tile": [
+    45,
+    0,
+    46,
+    19
    ],
    "ko": "스파이크",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    188,
-    2,
-    235,
-    16
+   "weight": "heavy",
+   "fill": [
+    130,
+    95,
+    40
    ],
-   "ko": "손목밴드 좌",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    236,
-    2,
-    284,
-    16
+   "outline": [
+    255,
+    255,
+    255
    ],
-   "ko": "손목밴드 우",
-   "weight": "xbold"
+   "t": 1,
+   "align": "center",
+   "text_box": [
+    142,
+    3,
+    182,
+    18
+   ],
+   "gh": 12
   },
   {
+   "mode": "exact",
    "box": [
-    4,
-    68,
-    40,
+    191,
+    0,
+    231,
+    19
+   ],
+   "base_tile": [
+    45,
+    0,
+    46,
+    19
+   ],
+   "ko": "밴드 좌",
+   "weight": "heavy",
+   "fill": [
+    130,
+    95,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
+    191,
+    3,
+    231,
+    18
+   ],
+   "gh": 12
+  },
+  {
+   "mode": "exact",
+   "box": [
+    239,
+    0,
+    281,
+    19
+   ],
+   "base_tile": [
+    45,
+    0,
+    46,
+    19
+   ],
+   "ko": "밴드 우",
+   "weight": "heavy",
+   "fill": [
+    130,
+    95,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center",
+   "text_box": [
+    239,
+    3,
+    281,
+    18
+   ],
+   "gh": 12
+  },
+  {
+   "mode": "exact",
+   "box": [
+    3,
+    71,
+    41,
     100
    ],
+   "background_index": 244,
    "ko": "가방",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    150,
+    110,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    4,
-    122,
-    40,
-    148
+    3,
+    124,
+    41,
+    146
    ],
+   "background_index": 238,
    "ko": "자택",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    30,
+    90,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    4,
+    3,
     152,
-    40,
-    167
+    41,
+    168
    ],
+   "background_index": 238,
    "ko": "아이템",
-   "weight": "bold"
+   "weight": "heavy",
+   "fill": [
+    30,
+    90,
+    180
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
   }
  ]
 }

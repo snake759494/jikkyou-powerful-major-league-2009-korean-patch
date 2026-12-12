@@ -3,43 +3,103 @@
  "items": [
   {
    "box": [
+    4,
     5,
-    8,
-    160,
+    158,
     27
    ],
+   "mode": "exact",
+   "background_index": 214,
    "ko": "Mii 채널의 세이브",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    5,
-    30,
-    160,
-    49
-   ],
-   "ko": "데이터를 읽지 못했습니다",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    5,
-    50,
-    160,
-    69
-   ],
-   "ko": "Mii 채널에서",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    5,
+   "weight": "heavy",
+   "fill": [
+    60,
     70,
-    160,
-    89
+    190
    ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 14,
+   "align": "center"
+  },
+  {
+   "box": [
+    4,
+    27,
+    158,
+    48
+   ],
+   "mode": "exact",
+   "background_index": 214,
+   "ko": "데이터를 읽지 못했습니다",
+   "weight": "heavy",
+   "fill": [
+    60,
+    70,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 14,
+   "align": "center"
+  },
+  {
+   "box": [
+    4,
+    48,
+    158,
+    70
+   ],
+   "mode": "exact",
+   "background_index": 214,
+   "ko": "Mii 채널에서",
+   "weight": "heavy",
+   "fill": [
+    60,
+    70,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 14,
+   "align": "center"
+  },
+  {
+   "box": [
+    4,
+    70,
+    158,
+    91
+   ],
+   "mode": "exact",
+   "background_index": 214,
    "ko": "확인해 주세요",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    60,
+    70,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 14,
+   "align": "center"
   }
  ]
 }

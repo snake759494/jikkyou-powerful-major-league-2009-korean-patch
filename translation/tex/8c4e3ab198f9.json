@@ -6,30 +6,70 @@
     2,
     170,
     95,
-    198
+    200
    ],
    "ko": "오더",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    110,
+    110,
+    110
+   ],
+   "t": 2,
+   "nosnap": true,
+   "align": "left",
+   "nores": true
   },
   {
    "box": [
-    115,
+    114,
     170,
-    165,
-    198
+    162,
+    200
    ],
    "ko": "야수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    110,
+    110,
+    110
+   ],
+   "t": 2,
+   "nosnap": true,
+   "nores": true
   },
   {
    "box": [
     2,
-    212,
-    55,
-    243
+    211,
+    50,
+    244
    ],
    "ko": "투수",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    110,
+    110,
+    110
+   ],
+   "t": 2,
+   "nosnap": true,
+   "nores": true
   }
  ]
 }

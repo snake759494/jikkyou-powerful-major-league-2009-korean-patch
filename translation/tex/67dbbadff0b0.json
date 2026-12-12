@@ -9,7 +9,17 @@
     16
    ],
    "ko": "탄도",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    55,
+    55,
+    55
+   ],
+   "t": 0,
+   "pad": 0,
+   "gh": 13
   },
   {
    "box": [
@@ -19,7 +29,17 @@
     16
    ],
    "ko": "구속",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    55,
+    55,
+    55
+   ],
+   "t": 0,
+   "pad": 0,
+   "gh": 13
   },
   {
    "box": [
@@ -29,7 +49,17 @@
     31
    ],
    "ko": "미트",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    55,
+    55,
+    55
+   ],
+   "t": 0,
+   "pad": 0,
+   "gh": 13
   },
   {
    "box": [
@@ -39,7 +69,17 @@
     31
    ],
    "ko": "컨트롤",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    55,
+    55,
+    55
+   ],
+   "t": 0,
+   "pad": 0,
+   "gh": 13
   },
   {
    "box": [
@@ -49,7 +89,17 @@
     47
    ],
    "ko": "파워",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    55,
+    55,
+    55
+   ],
+   "t": 0,
+   "pad": 0,
+   "gh": 13
   },
   {
    "box": [
@@ -59,7 +109,17 @@
     47
    ],
    "ko": "스태미나",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    55,
+    55,
+    55
+   ],
+   "t": 0,
+   "pad": 0,
+   "gh": 13
   },
   {
    "box": [
@@ -69,7 +129,17 @@
     64
    ],
    "ko": "주력",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    55,
+    55,
+    55
+   ],
+   "t": 0,
+   "pad": 0,
+   "gh": 13
   },
   {
    "box": [
@@ -79,7 +149,17 @@
     80
    ],
    "ko": "어깨",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    55,
+    55,
+    55
+   ],
+   "t": 0,
+   "pad": 0,
+   "gh": 13
   },
   {
    "box": [
@@ -89,7 +169,17 @@
     96
    ],
    "ko": "수비력",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    55,
+    55,
+    55
+   ],
+   "t": 0,
+   "pad": 0,
+   "gh": 13
   },
   {
    "box": [
@@ -99,7 +189,17 @@
     112
    ],
    "ko": "에러 회피",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    55,
+    55,
+    55
+   ],
+   "t": 0,
+   "pad": 0,
+   "gh": 13
   }
  ]
 }

@@ -139,7 +139,9 @@ def analyse(idx, pal, box, bgi):
     t = 0
     if np.abs(outline[:3] - fill[:3]).sum() > 90:
         t = int(np.clip(round(dmax * 0.35), 1, 3))
-    return dict(rowc=(rowc if kind == 'panel' and flatbg else None), kind=kind, gh=int(gh), gy=int(ys.min()), fill=fill, outline=outline, t=t, bg=bgcol,
+    xs = np.nonzero(m.any(0))[0]
+    return dict(rowc=(rowc if kind == 'panel' and flatbg else None), kind=kind, gh=int(gh), gy=int(ys.min()), gx0=int(xs.min()), gx1=int(xs.max() + 1),
+                fill=fill, outline=outline, t=t, bg=bgcol, m=m, dist=dist, sub=sub,
                 bgimg=(bgimg if kind == 'panel' else None))
 
 def bd_edge_mask(shape):
@@ -194,11 +196,11 @@ def shrink_to_text(orig, pal, box):
     """상자가 불투명 판 전체를 덮으면, 판 줄 색과 다른(글자) 영역으로 줄인다."""
     x0, y0, x1, y1 = box
     sub = pal[orig[y0:y1, x0:x1]].astype(np.float32)
-    if (sub[..., 3] > 64).mean() < 0.93 or (y1 - y0) < 12: return box
+    if (sub[..., 3] > 64).mean() < float(os.environ.get("SHR", "0.7")) or (y1 - y0) < 12: return box
     op = sub[..., 3] > 64
     med = np.array([np.median(sub[y][op[y]], 0) if op[y].any() else np.zeros(4) for y in range(sub.shape[0])])
     mx = sub[..., :3].max(-1); mn = sub[..., :3].min(-1)
-    d = ((mx - mn) / np.maximum(mx, 1) > 0.4) | (np.abs(sub[..., :3] - med[:, None, :3]).sum(-1) > 160)
+    d = ((mx - mn) / np.maximum(mx, 1) > 0.4) | (np.abs(sub[..., :3] - med[:, None, :3]).sum(-1) > float(os.environ.get("SHD", "110")))
     d = ndimage.binary_opening(d, np.ones((2, 2)))
     # 가장자리(판 테두리) 제외
     cm = d.copy(); cm[:, :4] = cm[:, -4:] = False
@@ -415,6 +417,144 @@ def paint_exact(idx, pal, orig, box, text, bgi, it):
     idx[y0:y1, x0:x1] = q
 
 
+def ink_colors(A):
+    """원래 글자 픽셀을 색 무리(k-means 2~3)로 나눠, 안쪽(테두리에서 먼) 무리=채움, 바깥 무리=테두리."""
+    m, dist, sub = A['m'], A['dist'], A['sub']
+    mm = m & (sub[..., 3] >= 96)
+    if mm.sum() < 12: return np.array(list(A['fill'][:3]) + [128], np.float32), np.array(list(A['outline'][:3]) + [128], np.float32), None
+    P = sub[mm][:, :3].astype(np.float32); D = dist[mm]
+    best = None
+    for k in (2, 3):
+        if len(P) < k * 4: break
+        crit = (cv2.TERM_CRITERIA_EPS + cv2.TERM_CRITERIA_MAX_ITER, 30, 1.0)
+        _, lab, cen = cv2.kmeans(P, k, None, crit, 3, cv2.KMEANS_PP_CENTERS)
+        lab = lab.ravel()
+        if best is None or (k == 3 and min(np.abs(cen[i] - cen[j]).sum() for i in range(3) for j in range(i + 1, 3)) > 90): best = (lab, cen)
+    lab, cen = best
+    if len(cen) == 3:
+        # 다른 두 색의 중간(섞인 가장자리) 무리는 빼고 2색으로
+        for i in range(3):
+            a, b = [cen[j] for j in range(3) if j != i]
+            ab = b - a; tt_ = np.clip(np.dot(cen[i] - a, ab) / max(np.dot(ab, ab), 1e-6), 0, 1)
+            if 0.15 < tt_ < 0.85 and np.linalg.norm(cen[i] - (a + tt_ * ab)) < 35:
+                keep = [j for j in range(3) if j != i]
+                d2 = np.stack([np.abs(P - cen[j]).sum(1) for j in keep], 1)
+                lab = np.array(keep)[d2.argmin(1)]; break
+    groups = [(D[lab == i].mean(), (lab == i).sum(), i) for i in range(len(cen)) if (lab == i).sum() >= 4]
+    groups.sort(reverse=True)
+    fi = groups[0][2]
+    # 채움: 가장 안쪽 무리(너무 작으면 다음)
+    if groups[0][1] < 0.12 * len(P) and len(groups) > 1: fi = groups[1][2]
+    rest = [g for g in groups if g[2] != fi]
+    fill = np.median(P[lab == fi], 0)
+    if not rest or np.abs(cen[rest[-1][2]] - cen[fi]).sum() < 90:
+        return np.array(list(fill) + [128], np.float32), np.array(list(fill) + [128], np.float32), 0
+    oi = rest[-1][2]                       # 가장 바깥 무리 = 테두리
+    outline = np.median(P[lab == oi], 0)
+    w = np.median(D[lab == oi]) if (lab == oi).sum() else 1
+    return np.array(list(fill) + [128], np.float32), np.array(list(outline) + [128], np.float32), int(np.clip(round(w * 1.2), 1, 3))
+
+def paint_fit(A, base, w, h, text, it, S=4):
+    """원래 글자의 실제 잉크 영역(가로·세로)을 재서 한글을 그 안에 꽉 맞춤.
+    단색 채움 + 단색 테두리만(그림자·번짐·그라데이션 없음). 원본 색이 읽기 좋으면 그대로, 아니면 흰 글자+짙은 테두리."""
+    ix0, ix1, iy0 = A['gx0'], A['gx1'], A['gy']; ih, iw = A['gh'], ix1 - ix0
+    f0, o0, tt = ink_colors(A)
+    if tt is not None: A = dict(A, t=tt)
+    bgc = A['bg'] if A['bg'] is not None else None
+    if 'fill' in it or 'outline' in it:
+        fill = np.array(list(it.get('fill', f0[:3]))[:3] + [128], np.float32)
+        outline = np.array(list(it.get('outline', o0[:3]))[:3] + [128], np.float32)
+        t = int(it.get('t', max(1, A['t'])))
+    else:
+        fill, outline, t = f0, o0, A['t']
+        if t and abs(lum(fill) - lum(outline)) < 60:
+            # 대비 부족: 채움색은 살리고 테두리를 반대 명도로
+            outline = np.array([25, 30, 60, 128] if lum(fill) >= 110 else [255, 255, 255, 128], np.float32)
+        if A['kind'] == 'panel' and bgc is not None:
+            ok = abs(lum(fill) - lum(bgc)) >= 90 and (not t or abs(lum(fill) - lum(outline)) >= 60)
+            if not ok:
+                bh, bs, bv = colorsys.rgb_to_hsv(*(np.clip(bgc[:3], 0, 255) / 255))
+                if lum(bgc) < 150:
+                    fill = np.array([255, 255, 255, 128], np.float32); outline = np.array([15, 15, 25, 128], np.float32)
+                else:
+                    fill = np.array([255, 255, 255, 128], np.float32)
+                    outline = np.array(list(np.array(colorsys.hsv_to_rgb(bh, max(bs, 0.55) if bs > 0.08 else 0, 0.3)) * 255) + [128], np.float32)
+                t = 1 if ih < 16 else 2
+        if not t and bgc is not None and bgc[3] >= 64 and abs(lum(fill) - lum(bgc)) < 90:
+            fill = np.array([255, 255, 255, 128] if lum(bgc) < 128 else [20, 20, 30, 128], np.float32)
+            if abs(lum(fill) - lum(bgc)) < 110: t = 1; outline = np.array([20, 20, 30, 128] if lum(fill) > 128 else [255, 255, 255, 128], np.float32)
+        if t: t = int(np.clip(t, 1, 1 if ih < 14 else (2 if ih < 30 else 3)))
+        t = int(it.get('t', t))
+    if 'gh' in it and it['gh'] > 0: ih = min(h, int(it['gh'])); iy0 = max(0, min(h - ih, iy0 + (A['gh'] - ih) // 2))
+    gh = max(5, ih - 2 * t)
+    avail = max(1, w - 2 * t)
+    g = glyph_mask(text, avail, max(1, h - 2 * t), gh, it.get('weight', 'heavy'), it.get('align', 'center'), minsq=0.8)
+    gh_, gw_ = g.shape
+    cy = (iy0 + ih / 2) * S; cx = (ix0 + iw / 2) * S
+    oy = int(round(cy - gh_ / 2)); oy = max(t * S, min(h * S - gh_ - t * S, oy))
+    al = it.get('align', 'center')
+    if al == 'left': ox = (ix0 + t) * S
+    elif al == 'right': ox = (ix1 - t) * S - gw_
+    else: ox = int(round(cx - gw_ / 2))
+    ox = max(t * S, min(w * S - gw_ - t * S, ox)) if gw_ + 2 * t * S <= w * S else (w * S - gw_) // 2
+    M = np.zeros((h * S, w * S), np.float32)
+    M[max(0, oy):oy + gh_, max(0, ox):ox + gw_] = g[max(0, -oy):h * S - oy, max(0, -ox):w * S - ox]
+    core = M > 0.5
+    comp = ndimage.distance_transform_edt(~core) <= t * S if t else core
+    fcov = core.reshape(h, S, w, S).mean((1, 3))[..., None]
+    ccov = comp.reshape(h, S, w, S).mean((1, 3))[..., None]
+    colr = np.where(ccov > 0, (outline * (ccov - fcov) + fill * fcov) / np.maximum(ccov, 1e-6), 0) if t else fill[None, None, :].repeat(h, 0).repeat(w, 1)
+    out = colr * ccov + base * (1 - ccov)
+    out[..., 3] = np.maximum(base[..., 3], 128 * ccov[..., 0])
+    return out
+
+def plate_split(orig, pal, box, A):
+    """상자 안 불투명 판(버튼 등)이 있으면 (A', 판 복원 이미지) 반환, 없으면 None."""
+    if A['kind'] != 'alpha': return None
+    x0, y0, x1, y1 = box; H, W = orig.shape; h, w = y1 - y0, x1 - x0
+    rg = pal[orig].astype(np.float32)
+    O = rg[y0:y1, x0:x1, 3] >= 64
+    lab, n = ndimage.label(O, np.ones((3, 3)))
+    if not n: return None
+    sizes = ndimage.sum(O, lab, range(1, n + 1)); k = int(np.argmax(sizes)) + 1
+    comp = ndimage.binary_fill_holes(lab == k)
+    ys, xs = np.nonzero(comp)
+    bw, bh = xs.max() - xs.min() + 1, ys.max() - ys.min() + 1
+    if bw < 0.85 * w or comp.sum() < 0.55 * w * h or comp.sum() / (bw * bh) < 0.85: return None
+    # 판 위 글자 픽셀: 줄마다 판 색(중앙값)과 크게 다른 곳 → 그 줄의 판 색으로 메움(버튼 광택 유지)
+    sub = rg[y0:y1, x0:x1]
+    base = sub.copy(); T = np.zeros((h, w), bool); rowc = np.zeros((h, 4), np.float32)
+    for yy in range(h):
+        r = sub[yy][comp[yy]]
+        if len(r) < 3: continue
+        med = np.median(r, 0)
+        for _ in range(2):
+            k = np.abs(r[:, :3] - med[:3]).sum(1) < 60
+            if k.sum() >= 3: med = np.median(r[k], 0)
+        rowc[yy] = med
+        T[yy] = comp[yy] & ((np.abs(sub[yy, :, :3] - med[:3]).sum(1) > 70) | (np.abs(sub[yy, :, 3] - med[3]) > 40))
+    good = np.nonzero(rowc[:, 3] > 0)[0]
+    if not len(good): return None
+    for yy in range(h):
+        if rowc[yy, 3] == 0: rowc[yy] = rowc[good[np.abs(good - yy).argmin()]]
+    lab2, n2 = ndimage.label(T, np.ones((3, 3)))
+    for c, sl in enumerate(ndimage.find_objects(lab2), 1):
+        if sl is None: continue
+        hh_, ww_ = sl[0].stop - sl[0].start, sl[1].stop - sl[1].start
+        if (ww_ > 0.8 * w and hh_ <= 3) or (hh_ > 0.8 * h and ww_ <= 3): T[lab2 == c] = False
+    if T.sum() < 10: return None
+    Td = ndimage.binary_dilation(T, iterations=1) & comp
+    base[Td] = np.repeat(rowc[:, None, :], w, 1)[Td]
+    # 판 밖으로 삐져나온 글자 테두리(판 아닌 불투명 픽셀)는 투명으로
+    out_ = (sub[..., 3] > 8) & ~comp
+    base[out_] = 0
+    Tb = T
+    yy, xx = np.nonzero(Tb)
+    plate = np.median(base[comp], 0)
+    A2 = dict(A, kind='panel', bg=plate, m=Tb, dist=ndimage.distance_transform_edt(Tb), sub=sub,
+              gx0=int(xx.min()), gx1=int(xx.max() + 1), gy=int(yy.min()), gh=int(yy.max() - yy.min() + 1))
+    return A2, base
+
 def paint(idx, pal, orig, box, text, bgi, it):
     if it.get('mode') == 'exact': return paint_exact(idx, pal, orig, box, text, bgi, it)
     if it.get('mode') == 'chip': return paint_chip(idx, pal, orig, tuple(box), text, it)
@@ -427,6 +567,13 @@ def paint(idx, pal, orig, box, text, bgi, it):
     if A is None: return
     S = 4
     region = idx[y0:y1, x0:x1]
+    P_ = None if not it.get('plate') else plate_split(orig, pal, box, A)
+    if P_ is not None:
+        # 투명 바탕 위 버튼·판: 판은 살리고 글자 픽셀만 지운 뒤 다시 씀
+        A, base = P_
+        out = base if (it.get('mode') == 'clear' or not text.strip()) else paint_fit(A, base, w, h, text, it)
+        region[:] = texedit.quantize(out, pal)
+        return
     if A['kind'] == 'alpha':
         # 상자에 닿은 원래 글자 조각(테두리·그림자)이 상자 밖으로 삐져나온 부분까지 투명으로
         H_, W_ = orig.shape
@@ -453,6 +600,8 @@ def paint(idx, pal, orig, box, text, bgi, it):
         base = A['bgimg'].copy()
     if it.get('mode') == 'clear' or not text.strip():
         out = base
+    elif not os.environ.get('OLDPAINT'):
+        out = paint_fit(A, base, w, h, text, it)
     else:
         fill = np.array(list(it['fill'])[:3] + [128], np.float32) if 'fill' in it else A['fill'].copy()
         outline = np.array(list(it['outline'])[:3] + [128], np.float32) if 'outline' in it else A['outline'].copy()

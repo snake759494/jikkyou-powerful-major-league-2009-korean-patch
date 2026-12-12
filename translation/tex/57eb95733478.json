@@ -3,263 +3,627 @@
  "items": [
   {
    "box": [
-    2,
-    3,
-    96,
-    27
+    4,
+    4,
+    94,
+    25
    ],
    "ko": "H슬라이더",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    100,
-    3,
-    193,
-    27
+    102,
+    4,
+    191,
+    25
    ],
    "ko": "커터",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    2,
-    31,
-    96,
-    55
+    4,
+    32,
+    94,
+    53
    ],
    "ko": "슈트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    100,
-    31,
-    193,
-    55
+    102,
+    32,
+    191,
+    53
    ],
    "ko": "H슈트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    2,
-    59,
-    96,
-    83
+    4,
+    60,
+    94,
+    81
    ],
    "ko": "싱킹F",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    100,
-    59,
-    193,
-    83
+    102,
+    60,
+    191,
+    81
    ],
    "ko": "포크",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    2,
-    87,
-    96,
-    111
+    4,
+    88,
+    94,
+    109
    ],
    "ko": "팜볼",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    100,
-    87,
-    193,
-    111
+    102,
+    88,
+    191,
+    109
    ],
    "ko": "체인지업",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    2,
-    115,
-    96,
-    139
+    4,
+    116,
+    94,
+    137
    ],
    "ko": "서클체인지",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    100,
-    115,
-    193,
-    139
+    102,
+    116,
+    191,
+    137
    ],
    "ko": "V슬라이더",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    2,
-    143,
-    96,
-    167
+    4,
+    144,
+    94,
+    165
    ],
    "ko": "투심",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    100,
-    143,
-    193,
-    167
+    102,
+    144,
+    191,
+    165
    ],
    "ko": "슬라이더",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    2,
-    171,
-    96,
-    195
+    4,
+    172,
+    94,
+    193
    ],
    "ko": "드롭",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    100,
-    171,
-    193,
-    195
+    102,
+    172,
+    191,
+    193
    ],
    "ko": "슬로커브",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    2,
-    199,
-    96,
-    223
+    4,
+    200,
+    94,
+    221
    ],
    "ko": "드롭커브",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    100,
-    199,
-    193,
-    223
+    102,
+    200,
+    191,
+    221
    ],
    "ko": "S슬라이더",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    2,
-    227,
-    96,
-    251
+    4,
+    228,
+    94,
+    249
    ],
    "ko": "슬러브",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    100,
-    227,
-    193,
-    251
+    102,
+    228,
+    191,
+    249
    ],
    "ko": "너클커브",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    2,
-    255,
-    96,
-    279
+    4,
+    256,
+    94,
+    277
    ],
    "ko": "싱커",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    100,
-    255,
-    193,
-    279
+    102,
+    256,
+    191,
+    277
    ],
    "ko": "H싱커",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    2,
-    283,
-    96,
-    307
+    4,
+    284,
+    94,
+    305
    ],
    "ko": "스크루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    100,
-    283,
-    193,
-    307
+    102,
+    284,
+    191,
+    305
    ],
    "ko": "오리지널",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    2,
-    311,
-    96,
-    335
+    4,
+    312,
+    94,
+    333
    ],
    "ko": "포시",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    100,
-    311,
-    193,
-    335
+    102,
+    312,
+    191,
+    333
    ],
    "ko": "커브",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    2,
-    339,
-    96,
-    363
+    4,
+    340,
+    94,
+    361
    ],
    "ko": "너클",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    2,
-    367,
-    96,
-    391
+    4,
+    368,
+    94,
+    389
    ],
    "ko": "무빙패스트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 246,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    0,
+    25,
+    160
+   ],
+   "t": 2,
+   "gh": 15
   }
  ]
 }

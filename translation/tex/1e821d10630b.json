@@ -1,15 +1,1 @@
-{
- "hash": "1e821d10630b",
- "items": [
-  {
-   "box": [
-    11,
-    96,
-    118,
-    116
-   ],
-   "ko": "교외 볼파크",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"1e821d10630b","items":[{"mode":"exact","box":[7,90,117,124],"base_tile":[117,90,118,124],"text_box":[7,94,117,120],"ko":"교외 볼파크","weight":"heavy","fill":[40,90,190],"outline":[255,255,255],"t":2,"gh":17,"nores":true}]}

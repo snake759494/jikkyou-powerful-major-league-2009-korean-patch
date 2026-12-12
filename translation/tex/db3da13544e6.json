@@ -3,168 +3,198 @@
  "items": [
   {
    "box": [
-    1,
     0,
-    88,
-    14
+    0,
+    90,
+    15
    ],
    "ko": "오버핸드",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
-    1,
-    17,
-    102,
+    0,
+    16,
+    104,
     31
    ],
    "ko": "스리쿼터",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
-    1,
-    33,
-    76,
-    46
+    0,
+    32,
+    78,
+    47
    ],
    "ko": "사이드암",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
-    1,
-    47,
-    63,
-    62
+    0,
+    48,
+    65,
+    63
    ],
    "ko": "서브마린",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
-    1,
+    0,
     64,
-    39,
+    62,
     79
    ],
    "ko": "이투류",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
-    1,
+    0,
     80,
-    75,
-    94
+    77,
+    95
    ],
    "ko": "스탠더드",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
-    1,
+    0,
     96,
-    50,
-    110
+    62,
+    111
    ],
    "ko": "오픈",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
-    1,
+    0,
     112,
-    63,
-    126
+    65,
+    127
    ],
    "ko": "클로즈드",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
     0,
     128,
-    52,
+    62,
     143
    ],
    "ko": "가미누시",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
-    1,
-    143,
-    77,
-    158
+    0,
+    144,
+    79,
+    159
    ],
    "ko": "크라우칭",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
     0,
     160,
-    39,
+    62,
     175
    ],
    "ko": "진자",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
-    1,
+    0,
     176,
-    51,
-    190
+    62,
+    191
    ],
    "ko": "버스터",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
-    1,
+    0,
     192,
-    38,
+    62,
     207
    ],
    "ko": "외다리",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
-    1,
+    0,
     208,
-    64,
-    222
+    66,
+    223
    ],
    "ko": "오리지널",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   },
   {
    "box": [
-    1,
+    0,
     224,
-    88,
+    90,
     239
    ],
    "ko": "고유 모션",
-   "weight": "xbold",
-   "align": "left"
+   "weight": "bold",
+   "align": "left",
+   "gh": 12,
+   "nosnap": true
   }
  ]
 }

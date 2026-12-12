@@ -3,73 +3,249 @@
  "items": [
   {
    "box": [
-    2,
+    4,
     34,
-    133,
-    59
+    132,
+    60
    ],
    "ko": "COM 조작",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    124,
+    34,
+    126,
+    60
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    150,
+    40,
+    30
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
+    4,
+    64,
+    132,
+    92
+   ],
+   "ko": "공격",
+   "weight": "heavy",
+   "obox": [
     0,
     64,
     136,
     92
    ],
-   "ko": "공격",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    124,
+    64,
+    126,
+    92
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    82,
+    50,
+    75
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
+    4,
+    96,
+    132,
+    124
+   ],
+   "ko": "수비",
+   "weight": "heavy",
+   "obox": [
     0,
     96,
     136,
     124
    ],
-   "ko": "수비",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    124,
+    96,
+    126,
+    124
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    66,
+    74,
+    54
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
+    4,
+    128,
+    132,
+    156
+   ],
+   "ko": "작전",
+   "weight": "heavy",
+   "obox": [
     0,
     128,
     136,
     156
    ],
-   "ko": "작전",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    124,
+    128,
+    126,
+    156
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    75,
+    62,
+    47
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
+    4,
+    160,
+    132,
+    188
+   ],
+   "ko": "초기 설정",
+   "weight": "heavy",
+   "obox": [
     0,
     160,
     136,
     188
    ],
-   "ko": "초기 설정",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    124,
+    160,
+    126,
+    188
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    54,
+    62,
+    74
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
+    4,
+    192,
+    132,
+    220
+   ],
+   "ko": "취소",
+   "weight": "heavy",
+   "obox": [
     0,
     192,
     136,
     220
    ],
-   "ko": "취소",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    124,
+    192,
+    126,
+    220
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    70,
+    50,
+    73
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
+    4,
+    224,
+    132,
+    252
+   ],
+   "ko": "컨트롤러",
+   "weight": "heavy",
+   "obox": [
     0,
     224,
     136,
     252
    ],
-   "ko": "컨트롤러",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    124,
+    224,
+    126,
+    252
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    76,
+    64,
+    51
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17
   }
  ]
 }

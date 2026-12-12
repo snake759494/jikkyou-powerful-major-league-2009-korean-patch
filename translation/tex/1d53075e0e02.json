@@ -3,53 +3,123 @@
  "items": [
   {
    "box": [
-    3,
-    42,
-    38,
-    62
+    2,
+    40,
+    40,
+    64
    ],
    "ko": "근력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    17,
+    52,
+    131
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    42,
-    42,
-    80,
-    62
+    41,
+    40,
+    81,
+    64
    ],
    "ko": "민첩",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    17,
+    52,
+    131
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
     82,
-    42,
-    119,
-    62
+    40,
+    121,
+    64
    ],
    "ko": "기술",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    17,
+    52,
+    131
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
     122,
-    42,
-    160,
-    62
+    40,
+    161,
+    64
    ],
    "ko": "변화구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    17,
+    52,
+    131
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    163,
-    42,
-    197,
-    62
+    162,
+    40,
+    199,
+    64
    ],
    "ko": "정신",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    17,
+    52,
+    131
+   ],
+   "t": 2,
+   "gh": 15
   }
  ]
 }

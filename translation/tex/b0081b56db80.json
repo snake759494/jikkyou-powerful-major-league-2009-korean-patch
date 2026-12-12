@@ -2,104 +2,264 @@
  "hash": "b0081b56db80",
  "items": [
   {
+   "mode": "exact",
    "box": [
     62,
-    98,
-    118,
-    116
+    97,
+    123,
+    122
    ],
+   "background_index": 0,
    "ko": "경기 수",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    100,
+    140
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 13
   },
   {
+   "mode": "exact",
    "box": [
-    130,
-    98,
-    180,
-    116
+    127,
+    97,
+    188,
+    122
    ],
+   "background_index": 0,
    "ko": "승수",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    68,
-    122,
-    115,
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    100,
     140
    ],
+   "t": 3,
+   "align": "center",
+   "gh": 13
+  },
+  {
+   "mode": "exact",
+   "box": [
+    62,
+    121,
+    123,
+    146
+   ],
+   "background_index": 0,
    "ko": "타율",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    130,
-    122,
-    180,
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    100,
     140
    ],
+   "t": 3,
+   "align": "center",
+   "gh": 13
+  },
+  {
+   "mode": "exact",
+   "box": [
+    127,
+    121,
+    188,
+    146
+   ],
+   "background_index": 0,
    "ko": "방어율",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    100,
+    140
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 13
   },
   {
+   "mode": "exact",
    "box": [
-    68,
-    146,
-    115,
-    164
+    62,
+    145,
+    123,
+    170
    ],
+   "background_index": 0,
    "ko": "패수",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    100,
+    140
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 13
   },
   {
+   "mode": "exact",
    "box": [
-    132,
-    146,
-    180,
-    164
+    127,
+    145,
+    188,
+    170
    ],
+   "background_index": 0,
    "ko": "승률",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    100,
+    140
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 13
   },
   {
+   "mode": "exact",
    "box": [
-    58,
-    172,
-    122,
-    190
+    62,
+    169,
+    123,
+    194
    ],
+   "background_index": 0,
    "ko": "홈런율",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    128,
-    172,
-    183,
-    190
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "탈삼진율",
-   "weight": "xbold"
+   "outline": [
+    30,
+    100,
+    140
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 13
   },
   {
+   "mode": "exact",
+   "box": [
+    127,
+    169,
+    188,
+    194
+   ],
+   "background_index": 0,
+   "ko": "탈삼진율",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    100,
+    140
+   ],
+   "t": 3,
+   "align": "center",
+   "gh": 13
+  },
+  {
+   "mode": "exact",
    "box": [
     20,
-    285,
-    175,
-    330
+    289,
+    180,
+    326
+   ],
+   "base_tile": [
+    172,
+    289,
+    184,
+    326
    ],
    "ko": "프로필",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    60
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 24
   },
   {
+   "mode": "exact",
    "box": [
     20,
-    460,
+    463,
     250,
-    505
+    506
+   ],
+   "base_tile": [
+    14,
+    463,
+    22,
+    506
    ],
    "ko": "프로필명 입력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    60
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 26
   }
  ]
 }

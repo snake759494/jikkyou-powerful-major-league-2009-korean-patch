@@ -2,14 +2,33 @@
  "hash": "bbfa52ef2de2",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    110,
-    2,
-    161,
+    52,
+    1,
+    165,
     31
    ],
-   "ko": "파크",
-   "weight": "heavy"
+   "background_index": 0,
+   "text_box": [
+    54,
+    3,
+    163,
+    29
+   ],
+   "ko": "PNC 파크",
+   "weight": "heavy",
+   "fill": [
+    40,
+    140,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2
   }
  ]
 }

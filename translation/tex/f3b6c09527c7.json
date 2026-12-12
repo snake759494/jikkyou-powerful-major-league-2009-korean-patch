@@ -4,92 +4,272 @@
   {
    "box": [
     3,
-    2,
-    85,
-    17
+    0,
+    86,
+    20
    ],
    "ko": "모자",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    60,
+    0,
+    61,
+    20
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    50,
+    95
+   ],
+   "t": 1.5,
+   "align": "left",
+   "gh": 13
   },
   {
    "box": [
     3,
-    22,
-    85,
-    37
+    20,
+    86,
+    40
    ],
    "ko": "모자 챙",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    60,
+    0,
+    61,
+    20
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    50,
+    95
+   ],
+   "t": 1.5,
+   "align": "left",
+   "gh": 13
   },
   {
    "box": [
     3,
-    42,
-    85,
-    57
+    40,
+    86,
+    60
    ],
    "ko": "마크 색",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    60,
+    0,
+    61,
+    20
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    50,
+    95
+   ],
+   "t": 1.5,
+   "align": "left",
+   "gh": 13
   },
   {
    "box": [
     3,
-    62,
-    95,
-    77
+    60,
+    97,
+    80
    ],
    "ko": "소매·벨트·스파이크",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    60,
+    0,
+    61,
+    20
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    50,
+    95
+   ],
+   "t": 1.5,
+   "align": "left",
+   "gh": 13
   },
   {
    "box": [
     3,
-    82,
-    85,
-    97
+    80,
+    86,
+    100
    ],
    "ko": "상의",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    60,
+    0,
+    61,
+    20
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    50,
+    95
+   ],
+   "t": 1.5,
+   "align": "left",
+   "gh": 13
   },
   {
    "box": [
     3,
-    102,
-    85,
-    117
+    100,
+    86,
+    120
    ],
    "ko": "하의",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    60,
+    0,
+    61,
+    20
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    50,
+    95
+   ],
+   "t": 1.5,
+   "align": "left",
+   "gh": 13
   },
   {
    "box": [
     3,
-    122,
-    85,
-    137
+    120,
+    86,
+    140
    ],
    "ko": "등번호",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    60,
+    0,
+    61,
+    20
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    50,
+    95
+   ],
+   "t": 1.5,
+   "align": "left",
+   "gh": 13
   },
   {
    "box": [
     3,
-    142,
-    85,
-    157
+    140,
+    97,
+    160
    ],
    "ko": "등번호 테두리",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    60,
+    0,
+    61,
+    20
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    50,
+    95
+   ],
+   "t": 1.5,
+   "align": "left",
+   "gh": 13
   },
   {
    "box": [
     3,
-    162,
-    85,
-    177
+    160,
+    86,
+    180
    ],
    "ko": "라인",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    60,
+    0,
+    61,
+    20
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    50,
+    95
+   ],
+   "t": 1.5,
+   "align": "left",
+   "gh": 13
   }
  ]
 }

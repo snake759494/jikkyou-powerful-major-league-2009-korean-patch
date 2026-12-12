@@ -69,7 +69,8 @@
     58
    ],
    "ko": "구종",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 17
   },
   {
    "box": [
@@ -79,7 +80,8 @@
     58
    ],
    "ko": "코스",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 17
   },
   {
    "box": [
@@ -152,74 +154,146 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
    "box": [
-    450,
-    296,
-    508,
-    330
+    440,
+    295,
+    512,
+    331
    ],
-   "ko": "헛스윙 유도",
-   "weight": "xbold"
+   "ko": "헛스윙\n유도",
+   "background_index": 2,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    170
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    440,
+    332,
+    512,
+    368
+   ],
+   "ko": "삼진\n잡음",
+   "background_index": 2,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    170
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    440,
+    369,
+    512,
+    405
+   ],
+   "ko": "범타\n유도",
+   "background_index": 2,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    170
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    440,
+    405,
+    512,
+    441
+   ],
+   "ko": "안타를\n맞음",
+   "background_index": 2,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    170
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    440,
+    441,
+    512,
+    478
+   ],
+   "ko": "홈런을\n맞음",
+   "background_index": 2,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    40,
+    60,
+    170
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "center"
   },
   {
    "box": [
-    452,
-    334,
-    506,
-    366
-   ],
-   "ko": "삼진 잡음",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    456,
-    370,
-    500,
-    400
-   ],
-   "ko": "범타 유도",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    450,
-    406,
-    508,
-    436
-   ],
-   "ko": "피안타",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    446,
-    442,
-    510,
-    474
-   ],
-   "ko": "피홈런",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    4,
-    190,
+    2,
+    186,
     100,
-    210
+    212
    ],
    "ko": "프로필",
-   "weight": "xbold"
+   "weight": "xbold",
+   "gh": 22
   },
   {
    "box": [
     4,
-    216,
-    164,
-    234
+    215,
+    170,
+    235
    ],
    "ko": "사용 중인 프로필",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 19
   },
   {
    "box": [
@@ -243,153 +317,380 @@
   },
   {
    "box": [
-    254,
-    214,
-    312,
-    228
+    252,
+    213,
+    316,
+    229
    ],
    "ko": "직구",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 11,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    140
+   ],
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "t": 2,
+   "pad": 1
   },
   {
    "box": [
-    320,
-    214,
-    374,
-    228
+    318,
+    213,
+    378,
+    229
    ],
    "ko": "투심",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 11,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    140
+   ],
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "t": 2,
+   "pad": 1
   },
   {
    "box": [
-    382,
-    214,
-    438,
-    228
+    380,
+    213,
+    442,
+    229
    ],
    "ko": "포심",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 11,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    140
+   ],
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "t": 2,
+   "pad": 1
   },
   {
    "box": [
-    396,
-    198,
-    428,
-    212
+    380,
+    197,
+    442,
+    213
    ],
    "ko": "실투",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 11,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    140
+   ],
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "t": 2,
+   "pad": 1
   },
   {
    "box": [
-    334,
-    198,
-    358,
-    212
+    318,
+    197,
+    378,
+    213
    ],
    "ko": "하1",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 11,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    140
+   ],
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "t": 2,
+   "pad": 1
   },
   {
    "box": [
-    268,
+    252,
     230,
-    294,
+    316,
     246
    ],
    "ko": "좌1",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 15,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    140
+   ],
+   "nosnap": true
   },
   {
    "box": [
-    334,
+    318,
     230,
-    358,
+    378,
     246
    ],
    "ko": "좌2",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 15,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    140
+   ],
+   "nosnap": true
   },
   {
    "box": [
-    392,
+    380,
     230,
-    432,
+    442,
     246
    ],
    "ko": "좌하1",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 15,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    140
+   ],
+   "nosnap": true
   },
   {
    "box": [
-    264,
+    252,
     246,
-    302,
+    316,
     262
    ],
    "ko": "좌하2",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 15,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    140
+   ],
+   "nosnap": true
   },
   {
    "box": [
-    334,
+    318,
     246,
-    358,
+    378,
     262
    ],
    "ko": "우1",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 15,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    140
+   ],
+   "nosnap": true
   },
   {
    "box": [
-    398,
+    380,
     246,
-    424,
+    442,
     262
    ],
    "ko": "우2",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 15,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    140
+   ],
+   "nosnap": true
   },
   {
    "box": [
-    264,
+    252,
     262,
-    302,
+    316,
     278
    ],
    "ko": "우하1",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 15,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    140
+   ],
+   "nosnap": true
   },
   {
    "box": [
-    326,
+    318,
     262,
-    366,
+    378,
     278
    ],
    "ko": "우하2",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 15,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    140
+   ],
+   "nosnap": true
   },
   {
    "box": [
-    398,
+    380,
     262,
-    424,
+    442,
     278
    ],
    "ko": "하2",
-   "weight": "bold"
+   "weight": "heavy",
+   "gh": 15,
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    140
+   ],
+   "nosnap": true
   },
   {
    "box": [
-    26,
-    278,
-    184,
-    312
+    0,
+    275,
+    188,
+    318
    ],
    "ko": "프로필",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    188,
+    275,
+    196,
+    318
+   ],
+   "fill": [
+    255,
+    130,
+    20
+   ],
+   "outline": [
+    90,
+    90,
+    90
+   ],
+   "t": 2,
+   "gh": 26,
+   "text_box": [
+    24,
+    278,
+    188,
+    313
+   ]
   },
   {
    "box": [

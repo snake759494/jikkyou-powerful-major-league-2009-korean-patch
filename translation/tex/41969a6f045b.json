@@ -3,13 +3,46 @@
  "items": [
   {
    "box": [
-    15,
-    3,
-    270,
-    35
+    24,
+    0,
+    272,
+    43
    ],
    "ko": "홈런 경쟁",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    24,
+    0,
+    272,
+    43
+   ],
+   "fill": [
+    245,
+    245,
+    245
+   ],
+   "outline": [
+    20,
+    20,
+    20
+   ],
+   "t": 3,
+   "align": "left",
+   "gh": 50,
+   "pad": 1
+  },
+  {
+   "box": [
+    214,
+    43,
+    280,
+    62
+   ],
+   "ko": " ",
+   "mode": "exact",
+   "background_index": 0
   }
  ]
 }

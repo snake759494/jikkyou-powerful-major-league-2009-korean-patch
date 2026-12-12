@@ -9,7 +9,23 @@
     50
    ],
    "ko": "타격",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    140,
+    40
+   ],
+   "outline": [
+    25,
+    25,
+    70
+   ],
+   "t": 3,
+   "gh": 40,
+   "align": "left",
+   "pad": 2
   },
   {
    "box": [
@@ -19,7 +35,23 @@
     99
    ],
    "ko": "주루",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    140,
+    40
+   ],
+   "outline": [
+    25,
+    25,
+    70
+   ],
+   "t": 3,
+   "gh": 40,
+   "align": "left",
+   "pad": 2
   },
   {
    "box": [
@@ -29,17 +61,75 @@
     150
    ],
    "ko": "근력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    140,
+    40
+   ],
+   "outline": [
+    25,
+    25,
+    70
+   ],
+   "t": 3,
+   "gh": 40,
+   "align": "left",
+   "pad": 2
   },
   {
    "box": [
     0,
-    151,
-    107,
-    248
+    150,
+    110,
+    198
    ],
-   "ko": "원투\n수비",
-   "weight": "heavy"
+   "ko": "원투",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    140,
+    40
+   ],
+   "outline": [
+    25,
+    25,
+    70
+   ],
+   "t": 3,
+   "gh": 40,
+   "align": "left",
+   "pad": 2
+  },
+  {
+   "box": [
+    0,
+    198,
+    110,
+    250
+   ],
+   "ko": "수비",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    140,
+    40
+   ],
+   "outline": [
+    25,
+    25,
+    70
+   ],
+   "t": 3,
+   "gh": 40,
+   "align": "left",
+   "pad": 2
   }
  ]
 }

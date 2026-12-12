@@ -2,24 +2,116 @@
  "hash": "37d3bd765638",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    16,
-    84,
+    4,
     113,
-    103
+    124,
+    114
    ],
-   "ko": "그린애플즈",
-   "weight": "heavy"
+   "background_index": 253,
+   "ko": " ",
+   "nores": true
   },
   {
+   "mode": "exact",
    "box": [
-    32,
-    101,
-    95,
-    119
+    4,
+    114,
+    124,
+    115
+   ],
+   "background_index": 204,
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    4,
+    115,
+    124,
+    124
+   ],
+   "background_index": 0,
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    4,
+    84,
+    124,
+    99
+   ],
+   "base_tile": [
+    4,
+    81,
+    124,
+    85
+   ],
+   "text_box": [
+    4,
+    84,
+    124,
+    99
+   ],
+   "ko": "그린애플즈",
+   "weight": "heavy",
+   "fill": [
+    40,
+    90,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 13,
+   "nores": true,
+   "align": "center",
+   "pad": 1
+  },
+  {
+   "mode": "exact",
+   "box": [
+    4,
+    99,
+    124,
+    113
+   ],
+   "base_tile": [
+    4,
+    81,
+    124,
+    85
+   ],
+   "text_box": [
+    4,
+    99,
+    124,
+    113
    ],
    "ko": "스타디움",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    90,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 13,
+   "nores": true,
+   "align": "center",
+   "pad": 1
   }
  ]
 }

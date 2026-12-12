@@ -43,23 +43,55 @@
   },
   {
    "box": [
-    68,
-    228,
+    64,
+    223,
     128,
-    248
+    252
    ],
    "ko": "새 등",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 12,
+   "fill": [
+    55,
+    65,
+    175
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "right",
+   "pad": 1
   },
   {
    "box": [
-    40,
-    262,
-    95,
-    280
+    61,
+    253,
+    112,
+    283
    ],
    "ko": "번호",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 12,
+   "fill": [
+    55,
+    65,
+    175
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 17,
+   "align": "left",
+   "pad": 2
   },
   {
    "box": [

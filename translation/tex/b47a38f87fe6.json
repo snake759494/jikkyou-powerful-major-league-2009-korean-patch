@@ -1,15 +1,1 @@
-{
- "hash": "b47a38f87fe6",
- "items": [
-  {
-   "box": [
-    170,
-    284,
-    302,
-    307
-   ],
-   "ko": "멕시코시티",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"b47a38f87fe6","items":[{"mode":"exact","box":[166,285,303,307],"base_tile":[292,285,302,307],"ko":"멕시코시티","weight":"heavy","fill":[255,255,255],"outline":[90,90,90],"t":1.5,"pad":1,"align":"center","text_box":[172,286,298,306]}]}

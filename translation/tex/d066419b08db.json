@@ -123,223 +123,531 @@
   },
   {
    "box": [
-    2,
-    262,
-    76,
-    284
+    1,
+    260,
+    78,
+    287
    ],
    "ko": "종합 성적",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    60,
+    190
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    82,
-    262,
-    112,
-    284
+    80,
+    260,
+    118,
+    287
    ],
    "ko": "승패",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    60,
+    190
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    128,
-    262,
-    146,
-    284
+    125,
+    260,
+    148,
+    287
    ],
    "ko": "승",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    60,
+    190
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    150,
-    262,
-    170,
-    284
+    149,
+    260,
+    173,
+    287
    ],
    "ko": "패",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    60,
+    190
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    178,
-    262,
+    174,
+    260,
     198,
-    284
+    287
    ],
    "ko": "무",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    60,
+    190
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    204,
-    262,
-    222,
-    284
+    203,
+    260,
+    224,
+    287
    ],
    "ko": "대",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    130,
+    120
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    286,
-    262,
-    318,
-    284
+    283,
+    260,
+    321,
+    287
    ],
    "ko": "승패",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    328,
-    262,
-    346,
-    284
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "승",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    352,
-    262,
-    370,
-    284
+   "outline": [
+    20,
+    130,
+    120
    ],
-   "ko": "패",
-   "weight": "xbold"
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    380,
-    262,
-    398,
-    284
-   ],
-   "ko": "무",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    408,
-    262,
-    426,
-    284
-   ],
-   "ko": "승",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    434,
-    262,
-    452,
-    284
-   ],
-   "ko": "패",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    462,
-    262,
-    480,
-    284
-   ],
-   "ko": "무",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    222,
-    290,
-    272,
-    306
-   ],
-   "ko": "콜드",
-   "weight": "bold"
-  },
-  {
-   "box": [
-    320,
-    290,
+    324,
+    260,
     348,
-    306
+    287
    ],
    "ko": "승",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    130,
+    120
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    410,
-    290,
-    436,
-    306
+    349,
+    260,
+    374,
+    287
    ],
    "ko": "패",
-   "weight": "bold"
-  },
-  {
-   "box": [
-    8,
-    318,
-    56,
-    334
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "콜드",
-   "weight": "bold"
+   "outline": [
+    20,
+    130,
+    120
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    106,
-    318,
-    134,
-    334
+    375,
+    260,
+    401,
+    287
+   ],
+   "ko": "무",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    130,
+    120
+   ],
+   "t": 2,
+   "gh": 17
+  },
+  {
+   "box": [
+    405,
+    260,
+    428,
+    287
    ],
    "ko": "승",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    170,
+    40,
+    130
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    200,
-    318,
-    226,
-    334
+    429,
+    260,
+    454,
+    287
    ],
    "ko": "패",
-   "weight": "bold"
-  },
-  {
-   "box": [
-    238,
-    318,
-    290,
-    334
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "콜드",
-   "weight": "bold"
+   "outline": [
+    170,
+    40,
+    130
+   ],
+   "t": 2,
+   "gh": 17
   },
   {
    "box": [
-    334,
-    318,
-    362,
-    334
+    457,
+    260,
+    483,
+    287
+   ],
+   "ko": "무",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    170,
+    40,
+    130
+   ],
+   "t": 2,
+   "gh": 17
+  },
+  {
+   "box": [
+    214,
+    288,
+    276,
+    309
+   ],
+   "ko": "(콜드",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    60,
+    190
+   ],
+   "t": 2,
+   "gh": 15
+  },
+  {
+   "box": [
+    316,
+    288,
+    352,
+    309
    ],
    "ko": "승",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    60,
+    190
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
-    406,
-    318,
-    434,
-    334
+    404,
+    288,
+    446,
+    309
    ],
-   "ko": "패",
-   "weight": "bold"
+   "ko": "패)",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    60,
+    190
+   ],
+   "t": 2,
+   "gh": 15
+  },
+  {
+   "box": [
+    0,
+    316,
+    60,
+    337
+   ],
+   "ko": "(콜드",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    130,
+    120
+   ],
+   "t": 2,
+   "gh": 15
+  },
+  {
+   "box": [
+    102,
+    316,
+    138,
+    337
+   ],
+   "ko": "승",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    130,
+    120
+   ],
+   "t": 2,
+   "gh": 15
+  },
+  {
+   "box": [
+    194,
+    316,
+    234,
+    337
+   ],
+   "ko": "패)",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    130,
+    120
+   ],
+   "t": 2,
+   "gh": 15
+  },
+  {
+   "box": [
+    234,
+    316,
+    294,
+    337
+   ],
+   "ko": "(콜드",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    170,
+    40,
+    130
+   ],
+   "t": 2,
+   "gh": 15
+  },
+  {
+   "box": [
+    330,
+    316,
+    366,
+    337
+   ],
+   "ko": "승",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    170,
+    40,
+    130
+   ],
+   "t": 2,
+   "gh": 15
+  },
+  {
+   "box": [
+    402,
+    316,
+    444,
+    337
+   ],
+   "ko": "패)",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    170,
+    40,
+    130
+   ],
+   "t": 2,
+   "gh": 15
   },
   {
    "box": [
@@ -363,23 +671,51 @@
   },
   {
    "box": [
-    96,
-    376,
-    160,
-    392
+    104,
+    375,
+    153,
+    395
    ],
    "ko": "슬롯",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    40,
+    100,
+    210
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 14
   },
   {
    "box": [
-    96,
-    398,
-    160,
-    414
+    104,
+    397,
+    153,
+    417
    ],
    "ko": "슬롯",
-   "weight": "bold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 7,
+   "fill": [
+    40,
+    100,
+    210
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 14
   },
   {
    "box": [

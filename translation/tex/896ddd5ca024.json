@@ -2,134 +2,346 @@
  "hash": "896ddd5ca024",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    7,
-    4,
-    145,
-    18
+    16,
+    0,
+    147,
+    20
+   ],
+   "base_tile": [
+    148,
+    0,
+    150,
+    20
    ],
    "ko": "스타팅 오더",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    230,
+    80,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    175,
-    29,
-    225,
-    43
+    172,
+    25,
+    229,
+    47
+   ],
+   "base_tile": [
+    231,
+    25,
+    233,
+    47
    ],
    "ko": "벤치",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    20,
+    120,
+    130
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    22,
-    54,
-    62,
-    69
+    19,
+    50,
+    65,
+    72
+   ],
+   "base_tile": [
+    67,
+    50,
+    69,
+    72
    ],
    "ko": "선발",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    210,
+    30,
+    150
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
     0,
-    106,
-    65,
-    122
-   ],
-   "ko": "스타터",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    15,
-    132,
-    95,
-    145
-   ],
-   "ko": "전 시합 등판 투수",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    27,
-    155,
-    95,
-    170
-   ],
-   "ko": "마크는",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    7,
-    172,
-    95,
-    187
-   ],
-   "ko": "전 시합에 등판한",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    7,
-    190,
-    95,
-    205
-   ],
-   "ko": "투수에 붙습니다.",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    132,
-    75,
-    240,
-    90
-   ],
-   "ko": "를 누르면 투수 정보를",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    112,
-    92,
-    245,
-    107
-   ],
-   "ko": "전환할 수 있습니다.",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    152,
-    114,
-    220,
+    104,
+    66,
     125
    ],
-   "ko": "컨디션 마크",
-   "weight": "xbold"
+   "background_index": 0,
+   "ko": "스타터",
+   "weight": "heavy",
+   "fill": [
+    240,
+    100,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "left"
   },
   {
+   "mode": "exact",
    "box": [
-    150,
-    161,
-    222,
-    172
+    12,
+    131,
+    93,
+    148
+   ],
+   "base_tile": [
+    93,
+    131,
+    94,
+    148
+   ],
+   "ko": "전 경기 등판 투수",
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    24,
+    152,
+    96,
+    171
+   ],
+   "background_index": 253,
+   "ko": "마크는",
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    4,
+    171,
+    96,
+    189
+   ],
+   "background_index": 253,
+   "ko": "전 경기에 등판한",
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    4,
+    189,
+    97,
+    207
+   ],
+   "background_index": 253,
+   "ko": "투수에게 붙습니다.",
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    128,
+    73,
+    244,
+    91
+   ],
+   "background_index": 246,
+   "ko": "를 누르면 투수 정보를",
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    108,
+    91,
+    246,
+    109
+   ],
+   "background_index": 246,
+   "ko": "전환할 수 있습니다.",
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "left"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    146,
+    112,
+    226,
+    129
+   ],
+   "base_tile": [
+    226,
+    112,
+    228,
+    129
+   ],
+   "ko": "컨디션 마크",
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    146,
+    159,
+    228,
+    176
+   ],
+   "base_tile": [
+    228,
+    159,
+    230,
+    176
    ],
    "ko": "스태미나 게이지",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    137,
-    205,
-    242,
-    217
+    134,
+    203,
+    244,
+    219
    ],
+   "background_index": 253,
    "ko": "선발 로테이션 번호",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    50,
+    50,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
   }
  ]
 }

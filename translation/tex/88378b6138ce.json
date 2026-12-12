@@ -180,13 +180,15 @@
   {
    "box": [
     2,
-    355,
-    61,
-    369
+    353,
+    70,
+    371
    ],
    "ko": "스크롤",
    "weight": "bold",
-   "align": "left"
+   "align": "left",
+   "gh": 16,
+   "nosnap": true
   },
   {
    "box": [

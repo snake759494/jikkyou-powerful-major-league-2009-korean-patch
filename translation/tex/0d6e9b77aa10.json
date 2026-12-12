@@ -2,14 +2,40 @@
  "hash": "0d6e9b77aa10",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    5,
-    96,
+    4,
+    92,
     124,
-    115
+    121
+   ],
+   "base_tile": [
+    18,
+    92,
+    19,
+    121
+   ],
+   "text_box": [
+    6,
+    96,
+    122,
+    117
    ],
    "ko": "U.S. 셀룰러 필드",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    80,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 15,
+   "align": "center"
   }
  ]
 }

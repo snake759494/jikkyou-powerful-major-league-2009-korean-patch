@@ -2,34 +2,84 @@
  "hash": "91ca65508ebb",
  "items": [
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "center",
    "box": [
-    0,
-    0,
-    88,
-    26
+    20,
+    2,
+    68,
+    24
+   ],
+   "base_tile": [
+    4,
+    2,
+    18,
+    24
    ],
    "ko": "순위",
-   "weight": "heavy"
+   "fill": [
+    200,
+    225,
+    250
+   ],
+   "outline": [
+    40,
+    70,
+    140
+   ],
+   "gh": 18
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "left",
    "box": [
     0,
-    42,
-    59,
+    41,
+    60,
     68
    ],
+   "background_index": 0,
    "ko": "지구 우승",
-   "weight": "heavy"
+   "fill": [
+    250,
+    200,
+    0
+   ],
+   "outline": [
+    150,
+    40,
+    0
+   ],
+   "gh": 20
   },
   {
+   "mode": "exact",
+   "weight": "heavy",
+   "t": 2,
+   "align": "left",
    "box": [
     0,
-    70,
-    55,
-    95
+    69,
+    60,
+    96
    ],
+   "background_index": 0,
    "ko": "와일드카드",
-   "weight": "heavy"
+   "fill": [
+    250,
+    200,
+    0
+   ],
+   "outline": [
+    150,
+    40,
+    0
+   ],
+   "gh": 20
   }
  ]
 }

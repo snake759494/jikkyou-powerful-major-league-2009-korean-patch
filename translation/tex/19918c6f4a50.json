@@ -4,322 +4,1148 @@
   {
    "box": [
     0,
+    0,
+    30,
+    19
+   ],
+   "ko": "타석",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    0,
     2,
     30,
     17
    ],
-   "ko": "타석",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    40,
+    0,
+    70,
+    19
+   ],
+   "ko": "타율",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     40,
     2,
     70,
     17
    ],
-   "ko": "타율",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    120,
+    0,
+    150,
+    19
+   ],
+   "ko": "타점",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     120,
     2,
     150,
     17
    ],
-   "ko": "타점",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    155,
+    0,
+    182,
+    19
+   ],
+   "ko": "탄도",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     155,
     2,
     182,
     17
    ],
-   "ko": "탄도",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    183,
+    0,
+    208,
+    19
+   ],
+   "ko": "미트",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     183,
     2,
     208,
     17
    ],
-   "ko": "미트",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    212,
+    0,
+    237,
+    19
+   ],
+   "ko": "파워",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     212,
     2,
     237,
     17
    ],
-   "ko": "파워",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    242,
+    0,
+    257,
+    19
+   ],
+   "ko": "주",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     242,
     2,
     257,
     17
    ],
-   "ko": "주",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
-    268,
-    2,
-    283,
-    17
+    262,
+    0,
+    289,
+    19
    ],
    "ko": "어깨",
-   "weight": "bold"
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    262,
+    2,
+    289,
+    17
+   ],
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    295,
+    0,
+    310,
+    19
+   ],
+   "ko": "수",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     295,
     2,
     310,
     17
    ],
-   "ko": "수",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    318,
+    0,
+    378,
+    19
+   ],
+   "ko": "수비 위치",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     318,
     2,
     378,
     17
    ],
-   "ko": "수비 위치",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    385,
+    0,
+    460,
+    19
+   ],
+   "ko": "오늘 성적",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     385,
     2,
     460,
     17
    ],
-   "ko": "오늘 성적",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    463,
+    0,
+    478,
+    19
+   ],
+   "ko": "주",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     463,
     2,
     478,
     17
    ],
-   "ko": "주",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    385,
+    23,
+    455,
+    42
+   ],
+   "ko": "오늘 성적",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     385,
     25,
     455,
     40
    ],
-   "ko": "오늘 성적",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    2,
+    45,
+    30,
+    65
+   ],
+   "ko": "타석",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     2,
     47,
     30,
     63
    ],
-   "ko": "타석",
-   "weight": "bold"
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    37,
+    45,
+    68,
+    65
+   ],
+   "ko": "타율",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     37,
     47,
     68,
     63
    ],
-   "ko": "타율",
-   "weight": "bold"
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    110,
+    45,
+    140,
+    65
+   ],
+   "ko": "타점",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     110,
     47,
     140,
     63
    ],
-   "ko": "타점",
-   "weight": "bold"
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    145,
+    45,
+    173,
+    65
+   ],
+   "ko": "탄도",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     145,
     47,
     173,
     63
    ],
-   "ko": "탄도",
-   "weight": "bold"
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    175,
+    45,
+    200,
+    65
+   ],
+   "ko": "미트",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     175,
     47,
     200,
     63
    ],
-   "ko": "미트",
-   "weight": "bold"
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    202,
+    45,
+    227,
+    65
+   ],
+   "ko": "파워",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     202,
     47,
     227,
     63
    ],
-   "ko": "파워",
-   "weight": "bold"
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    230,
+    45,
+    247,
+    65
+   ],
+   "ko": "주",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     230,
     47,
     247,
     63
    ],
-   "ko": "주",
-   "weight": "bold"
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
-    253,
-    47,
-    270,
-    63
+    247,
+    45,
+    276,
+    65
    ],
    "ko": "어깨",
-   "weight": "bold"
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    247,
+    47,
+    276,
+    63
+   ],
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    278,
+    45,
+    293,
+    65
+   ],
+   "ko": "수",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     278,
     47,
     293,
     63
    ],
-   "ko": "수",
-   "weight": "bold"
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    300,
+    45,
+    360,
+    65
+   ],
+   "ko": "수비 위치",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     300,
     47,
     360,
     63
    ],
-   "ko": "수비 위치",
-   "weight": "bold"
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    367,
+    45,
+    398,
+    65
+   ],
+   "ko": "타점",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     367,
     47,
     398,
     63
    ],
-   "ko": "타점",
-   "weight": "bold"
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    403,
+    45,
+    433,
+    65
+   ],
+   "ko": "득점",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     403,
     47,
     433,
     63
    ],
-   "ko": "득점",
-   "weight": "bold"
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    435,
+    45,
+    467,
+    65
+   ],
+   "ko": "1루",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     435,
     47,
     467,
     63
    ],
-   "ko": "1루",
-   "weight": "bold"
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    367,
+    66,
+    398,
+    85
+   ],
+   "ko": "도루",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     367,
     68,
     398,
     83
    ],
-   "ko": "도루",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    402,
+    66,
+    432,
+    85
+   ],
+   "ko": "실책",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     402,
     68,
     432,
     83
    ],
-   "ko": "실책",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    435,
+    66,
+    467,
+    85
+   ],
+   "ko": "2루",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     435,
     68,
     467,
     83
    ],
-   "ko": "2루",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    367,
+    85,
+    425,
+    105
+   ],
+   "ko": "후보 야수",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     367,
     87,
     425,
     103
    ],
-   "ko": "후보 야수",
-   "weight": "bold"
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    435,
+    85,
+    467,
+    105
+   ],
+   "ko": "3루",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     435,
     87,
     467,
     103
    ],
-   "ko": "3루",
-   "weight": "bold"
+   "gh": 14,
+   "align": "center",
+   "pad": 0
   },
   {
    "box": [
+    367,
+    106,
+    425,
+    125
+   ],
+   "ko": "타자",
+   "weight": "heavy",
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "nosnap": true,
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     367,
     108,
     425,
     123
    ],
-   "ko": "타자",
-   "weight": "bold"
+   "gh": 13,
+   "align": "center",
+   "pad": 0
+  },
+  {
+   "box": [
+    484,
+    2,
+    510,
+    23
+   ],
+   "text_box": [
+    485,
+    3,
+    509,
+    22
+   ],
+   "ko": "공",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "center"
+  },
+  {
+   "box": [
+    484,
+    23,
+    510,
+    44
+   ],
+   "text_box": [
+    485,
+    24,
+    509,
+    43
+   ],
+   "ko": "격",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "center"
+  },
+  {
+   "box": [
+    484,
+    44,
+    510,
+    65
+   ],
+   "text_box": [
+    485,
+    45,
+    509,
+    64
+   ],
+   "ko": "중",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    20,
+    60,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "center"
   }
  ]
 }

@@ -23,13 +23,27 @@
   },
   {
    "box": [
-    64,
-    58,
-    98,
-    78
+    62,
+    56,
+    101,
+    85
    ],
    "ko": "체력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    190,
+    225,
+    255
+   ],
+   "outline": [
+    45,
+    80,
+    150
+   ],
+   "t": 2,
+   "gh": 16
   },
   {
    "box": [
@@ -43,13 +57,27 @@
   },
   {
    "box": [
-    4,
-    87,
-    30,
-    108
+    2,
+    86,
+    32,
+    110
    ],
    "ko": "달러",
-   "weight": "xbold"
+   "weight": "xbold",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    205,
+    150,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "gh": 13
   }
  ]
 }

@@ -1,1 +1,1 @@
-{"hash": "6dff41658ce4", "items": [{"box": [77, 3, 140, 29], "ko": "미에", "weight": "heavy"}]}
+{"hash":"6dff41658ce4","items":[{"mode":"exact","box":[77,1,143,30],"background_index":0,"text_box":[77,3,143,26],"ko":"미  에","weight":"heavy","fill":[40,140,40],"outline":[255,255,255],"t":2,"pad":1}]}

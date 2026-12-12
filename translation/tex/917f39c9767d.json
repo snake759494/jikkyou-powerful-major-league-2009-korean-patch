@@ -9,7 +9,22 @@
     29
    ],
    "ko": "1년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -19,7 +34,22 @@
     61
    ],
    "ko": "2년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -29,7 +59,22 @@
     93
    ],
    "ko": "3년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -39,7 +84,22 @@
     125
    ],
    "ko": "4년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -49,7 +109,22 @@
     157
    ],
    "ko": "5년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -59,7 +134,22 @@
     189
    ],
    "ko": "6년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -69,7 +159,22 @@
     221
    ],
    "ko": "7년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -79,7 +184,22 @@
     253
    ],
    "ko": "8년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -89,7 +209,22 @@
     285
    ],
    "ko": "9년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -99,7 +234,22 @@
     317
    ],
    "ko": "10년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -109,7 +259,22 @@
     349
    ],
    "ko": "11년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -119,7 +284,22 @@
     381
    ],
    "ko": "12년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -129,7 +309,22 @@
     413
    ],
    "ko": "13년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -139,7 +334,22 @@
     445
    ],
    "ko": "14년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -149,7 +359,22 @@
     477
    ],
    "ko": "15년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -159,7 +384,22 @@
     509
    ],
    "ko": "16년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -169,7 +409,22 @@
     29
    ],
    "ko": "17년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -179,7 +434,22 @@
     61
    ],
    "ko": "18년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -189,7 +459,22 @@
     93
    ],
    "ko": "19년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -199,7 +484,22 @@
     125
    ],
    "ko": "20년째",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -209,7 +509,22 @@
     157
    ],
    "ko": "시작 시",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -219,7 +534,22 @@
     189
    ],
    "ko": "현재",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   },
   {
    "box": [
@@ -229,7 +559,22 @@
     221
    ],
    "ko": "은퇴 시",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    110
+   ],
+   "outline": [
+    110,
+    55,
+    5
+   ],
+   "t": 1.5,
+   "mode": "exact",
+   "background_index": 0,
+   "gh": 17,
+   "align": "left"
   }
  ]
 }

@@ -3,75 +3,251 @@
  "items": [
   {
    "box": [
+    0,
+    0,
+    40,
+    23
+   ],
+   "ko": "구속",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
     1,
-    2,
-    38,
+    1,
+    39,
     22
    ],
-   "ko": "구속"
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    125,
+    20,
+    85
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 2
   },
   {
    "box": [
-    67,
-    4,
-    116,
+    64,
+    1,
+    118,
+    24
+   ],
+   "ko": "현재 능력",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    65,
+    2,
+    117,
     23
    ],
-   "ko": "현재 능력"
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    125,
+    20,
+    85
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "center",
+   "pad": 2
   },
   {
    "box": [
     0,
+    25,
+    63,
+    48
+   ],
+   "ko": "컨트롤",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
     26,
-    60,
-    45
+    58,
+    47
    ],
-   "ko": "컨트롤"
-  },
-  {
-   "box": [
-    72,
-    34,
-    110,
-    50
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "능력"
+   "outline": [
+    125,
+    20,
+    85
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 2
   },
   {
    "box": [
     70,
-    50,
-    113,
-    68
+    34,
+    112,
+    50
    ],
-   "ko": "UP 후"
+   "ko": "능력",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    70,
+    34,
+    112,
+    50
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    125,
+    20,
+    85
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "center",
+   "pad": 2
+  },
+  {
+   "box": [
+    68,
+    50,
+    115,
+    70
+   ],
+   "ko": "UP 후",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    69,
+    51,
+    114,
+    69
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    125,
+    20,
+    85
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "center",
+   "pad": 2
   },
   {
    "box": [
     0,
-    50,
     48,
+    48,
+    71
+   ],
+   "ko": "스태미나",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    49,
+    47,
     70
    ],
-   "ko": "스태미나"
-  },
-  {
-   "box": [
-    2,
-    123,
-    71,
-    150
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "현재 능력"
+   "outline": [
+    125,
+    20,
+    85
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 2
   },
   {
    "box": [
-    2,
+    0,
+    121,
+    92,
+    152
+   ],
+   "ko": "현재 능력",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
+    122,
+    91,
+    151
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    125,
+    20,
+    85
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 2
+  },
+  {
+   "box": [
+    0,
+    151,
+    128,
+    184
+   ],
+   "ko": "능력 UP 후",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    1,
     152,
-    126,
-    182
+    127,
+    183
    ],
-   "ko": "능력 UP 후"
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    125,
+    20,
+    85
+   ],
+   "t": 2,
+   "weight": "heavy",
+   "align": "left",
+   "pad": 2
   }
  ]
 }

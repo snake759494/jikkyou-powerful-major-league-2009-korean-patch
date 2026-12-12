@@ -1,45 +1,6 @@
-{
- "hash": "e6618c85aca0",
- "items": [
-  {
-   "box": [
-    3,
-    2,
-    135,
-    28
-   ],
-   "ko": "고교",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    140,
-    2,
-    272,
-    28
-   ],
-   "ko": "대학",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    278,
-    2,
-    410,
-    28
-   ],
-   "ko": "독립 리그",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    1,
-    32,
-    484,
-    67
-   ],
-   "ko": "경력을 정하세요",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"e6618c85aca0","items":[
+{"mode":"exact","box":[14,2,126,28],"base_tile":[10,2,11,28],"text_box":[16,4,124,27],"ko":"고교","weight":"heavy","align":"center","fill":[235,140,0],"outline":[255,255,255],"t":2,"gh":20},
+{"mode":"exact","box":[151,2,263,28],"base_tile":[147,2,148,28],"text_box":[153,4,261,27],"ko":"대학","weight":"heavy","align":"center","fill":[70,160,30],"outline":[255,255,255],"t":2,"gh":20},
+{"mode":"exact","box":[289,2,401,28],"base_tile":[285,2,286,28],"text_box":[291,4,399,27],"ko":"독립 리그","weight":"heavy","align":"center","fill":[30,110,220],"outline":[255,255,255],"t":2,"gh":20},
+{"mode":"exact","box":[12,33,474,62],"base_tile":[12,33,13,62],"text_box":[14,35,472,61],"ko":"경력을 정하세요","weight":"heavy","align":"center","fill":[255,255,255],"outline":[30,40,90],"t":2,"gh":20}
+]}

@@ -8,108 +8,328 @@
     325,
     27
    ],
-   "ko": "선수 능력 평균치",
+   "ko": "선수능력평균치",
    "weight": "heavy"
   },
   {
    "box": [
-    8,
-    35,
-    73,
-    58
+    11,
+    37,
+    70,
+    56
    ],
    "ko": "탄도",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    12,
+    37,
+    13,
+    56
+   ],
+   "fill": [
+    70,
+    170,
+    30
+   ],
+   "outline": [
+    20,
+    60,
+    10
+   ],
+   "t": 1,
+   "gh": 16,
+   "pad": 1,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [
-    78,
-    35,
-    153,
-    58
+    81,
+    37,
+    150,
+    56
    ],
    "ko": "미트",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    82,
+    37,
+    83,
+    56
+   ],
+   "fill": [
+    70,
+    170,
+    30
+   ],
+   "outline": [
+    20,
+    60,
+    10
+   ],
+   "t": 1,
+   "gh": 16,
+   "pad": 1,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [
-    158,
-    35,
-    243,
-    58
+    161,
+    37,
+    240,
+    56
    ],
    "ko": "파워",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    162,
+    37,
+    163,
+    56
+   ],
+   "fill": [
+    70,
+    170,
+    30
+   ],
+   "outline": [
+    20,
+    60,
+    10
+   ],
+   "t": 1,
+   "gh": 16,
+   "pad": 1,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [
-    248,
-    35,
-    323,
-    58
+    251,
+    37,
+    320,
+    56
    ],
    "ko": "주력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    252,
+    37,
+    253,
+    56
+   ],
+   "fill": [
+    70,
+    170,
+    30
+   ],
+   "outline": [
+    20,
+    60,
+    10
+   ],
+   "t": 1,
+   "gh": 16,
+   "pad": 1,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [
-    328,
-    35,
-    403,
-    58
+    331,
+    37,
+    400,
+    56
    ],
    "ko": "어깨",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    332,
+    37,
+    333,
+    56
+   ],
+   "fill": [
+    70,
+    170,
+    30
+   ],
+   "outline": [
+    20,
+    60,
+    10
+   ],
+   "t": 1,
+   "gh": 16,
+   "pad": 1,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [
-    408,
-    35,
-    486,
-    58
+    411,
+    37,
+    483,
+    56
    ],
    "ko": "수비력",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    412,
+    37,
+    413,
+    56
+   ],
+   "fill": [
+    70,
+    170,
+    30
+   ],
+   "outline": [
+    20,
+    60,
+    10
+   ],
+   "t": 1,
+   "gh": 16,
+   "pad": 1,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [
-    10,
-    90,
-    120,
-    112
+    13,
+    92,
+    117,
+    110
    ],
    "ko": "구속",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    14,
+    92,
+    15,
+    110
+   ],
+   "fill": [
+    210,
+    50,
+    170
+   ],
+   "outline": [
+    90,
+    10,
+    70
+   ],
+   "t": 1,
+   "gh": 16,
+   "pad": 1,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [
-    128,
-    90,
-    240,
-    112
+    131,
+    92,
+    237,
+    110
    ],
    "ko": "제구",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    132,
+    92,
+    133,
+    110
+   ],
+   "fill": [
+    210,
+    50,
+    170
+   ],
+   "outline": [
+    90,
+    10,
+    70
+   ],
+   "t": 1,
+   "gh": 16,
+   "pad": 1,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [
-    248,
-    90,
-    362,
-    112
+    251,
+    92,
+    359,
+    110
    ],
    "ko": "스태미나",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    252,
+    92,
+    253,
+    110
+   ],
+   "fill": [
+    210,
+    50,
+    170
+   ],
+   "outline": [
+    90,
+    10,
+    70
+   ],
+   "t": 1,
+   "gh": 16,
+   "pad": 1,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [
-    368,
-    90,
-    484,
-    112
+    371,
+    92,
+    481,
+    110
    ],
    "ko": "총변화량",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    372,
+    92,
+    373,
+    110
+   ],
+   "fill": [
+    210,
+    50,
+    170
+   ],
+   "outline": [
+    90,
+    10,
+    70
+   ],
+   "t": 1,
+   "gh": 16,
+   "pad": 1,
+   "nores": true,
+   "align": "center"
   },
   {
    "box": [
@@ -133,13 +353,34 @@
   },
   {
    "box": [
-    265,
+    266,
     143,
-    400,
-    165
+    379,
+    163
    ],
    "ko": "30~34세",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    268,
+    143,
+    269,
+    163
+   ],
+   "fill": [
+    30,
+    40,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "gh": 15,
+   "pad": 1,
+   "nores": true
   },
   {
    "box": [
@@ -183,213 +424,628 @@
   },
   {
    "box": [
-    405,
-    142,
-    420,
-    156
+    404,
+    141,
+    417,
+    158
    ],
-   "ko": "세",
-   "weight": "heavy"
+   "ko": "위",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    20,
+    20,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "weight": "heavy",
+   "nores": true
   },
   {
    "box": [
-    52,
+    57,
     65,
     69,
-    82
+    84
    ],
    "ko": "위",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    55,
+    65,
+    56,
+    84
+   ],
+   "fill": [
+    2,
+    2,
+    2
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
   },
   {
    "box": [
-    134,
+    137,
     65,
-    151,
-    82
+    149,
+    84
    ],
    "ko": "위",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    135,
+    65,
+    136,
+    84
+   ],
+   "fill": [
+    2,
+    2,
+    2
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
+  },
+  {
+   "box": [
+    226,
+    65,
+    238,
+    84
+   ],
+   "ko": "위",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    224,
+    65,
+    225,
+    84
+   ],
+   "fill": [
+    2,
+    2,
+    2
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
+  },
+  {
+   "box": [
+    306,
+    65,
+    318,
+    84
+   ],
+   "ko": "위",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    304,
+    65,
+    305,
+    84
+   ],
+   "fill": [
+    2,
+    2,
+    2
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
+  },
+  {
+   "box": [
+    386,
+    65,
+    398,
+    84
+   ],
+   "ko": "위",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    384,
+    65,
+    385,
+    84
+   ],
+   "fill": [
+    2,
+    2,
+    2
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
+  },
+  {
+   "box": [
+    466,
+    65,
+    478,
+    84
+   ],
+   "ko": "위",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    464,
+    65,
+    465,
+    84
+   ],
+   "fill": [
+    2,
+    2,
+    2
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
+  },
+  {
+   "box": [
+    91,
+    119,
+    103,
+    139
+   ],
+   "ko": "위",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    89,
+    119,
+    90,
+    139
+   ],
+   "fill": [
+    2,
+    2,
+    2
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
   },
   {
    "box": [
     212,
-    65,
+    119,
+    224,
+    139
+   ],
+   "ko": "위",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    210,
+    119,
+    211,
+    139
+   ],
+   "fill": [
+    2,
+    2,
+    2
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
+  },
+  {
+   "box": [
+    332,
+    119,
+    344,
+    139
+   ],
+   "ko": "위",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    330,
+    119,
+    331,
+    139
+   ],
+   "fill": [
+    2,
+    2,
+    2
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
+  },
+  {
+   "box": [
+    453,
+    119,
+    465,
+    139
+   ],
+   "ko": "위",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    451,
+    119,
+    452,
+    139
+   ],
+   "fill": [
+    2,
+    2,
+    2
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
+  },
+  {
+   "box": [
+    160,
+    172,
+    177,
+    188
+   ],
+   "ko": "명",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    158,
+    172,
+    159,
+    188
+   ],
+   "fill": [
+    46,
+    112,
+    4
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
+  },
+  {
+   "box": [
+    160,
+    196,
+    177,
+    212
+   ],
+   "ko": "명",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    158,
+    196,
+    159,
+    212
+   ],
+   "fill": [
+    46,
+    112,
+    4
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
+  },
+  {
+   "box": [
+    160,
+    220,
+    177,
+    236
+   ],
+   "ko": "명",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    158,
+    220,
+    159,
+    236
+   ],
+   "fill": [
+    46,
+    112,
+    4
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
+  },
+  {
+   "box": [
     229,
-    82
-   ],
-   "ko": "위",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    294,
-    65,
-    311,
-    82
-   ],
-   "ko": "위",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    374,
-    65,
-    391,
-    82
-   ],
-   "ko": "위",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    454,
-    65,
-    471,
-    82
-   ],
-   "ko": "위",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    92,
-    120,
-    109,
-    136
-   ],
-   "ko": "위",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    214,
-    120,
-    231,
-    136
-   ],
-   "ko": "위",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    334,
-    120,
-    351,
-    136
-   ],
-   "ko": "위",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    454,
-    120,
-    471,
-    136
-   ],
-   "ko": "위",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    152,
-    170,
-    169,
-    186
+    172,
+    246,
+    188
    ],
    "ko": "명",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    152,
-    195,
-    169,
-    211
-   ],
-   "ko": "명",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    152,
-    219,
-    169,
-    235
-   ],
-   "ko": "명",
-   "weight": "xbold"
-  },
-  {
-   "box": [
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
     227,
-    170,
-    244,
-    186
+    172,
+    228,
+    188
    ],
-   "ko": "명",
-   "weight": "xbold"
+   "fill": [
+    149,
+    0,
+    35
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
   },
   {
    "box": [
+    229,
+    196,
+    246,
+    212
+   ],
+   "ko": "명",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
     227,
-    195,
-    244,
-    211
+    196,
+    228,
+    212
    ],
-   "ko": "명",
-   "weight": "xbold"
+   "fill": [
+    149,
+    0,
+    35
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
   },
   {
    "box": [
+    229,
+    220,
+    246,
+    236
+   ],
+   "ko": "명",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
     227,
-    219,
-    244,
-    235
+    220,
+    228,
+    236
    ],
-   "ko": "명",
-   "weight": "xbold"
+   "fill": [
+    149,
+    0,
+    35
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
   },
   {
    "box": [
-    292,
-    195,
-    309,
-    211
+    299,
+    196,
+    316,
+    212
    ],
    "ko": "명",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    297,
+    196,
+    298,
+    212
+   ],
+   "fill": [
+    46,
+    112,
+    4
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
   },
   {
    "box": [
-    292,
-    219,
-    309,
-    235
+    299,
+    220,
+    316,
+    236
    ],
    "ko": "명",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    297,
+    220,
+    298,
+    236
+   ],
+   "fill": [
+    46,
+    112,
+    4
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
   },
   {
    "box": [
+    368,
+    196,
+    385,
+    212
+   ],
+   "ko": "명",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    366,
+    196,
     367,
-    195,
-    384,
-    211
+    212
    ],
-   "ko": "명",
-   "weight": "xbold"
+   "fill": [
+    149,
+    0,
+    35
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
   },
   {
    "box": [
-    367,
-    219,
-    384,
-    235
+    368,
+    220,
+    385,
+    236
    ],
    "ko": "명",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    366,
+    220,
+    367,
+    236
+   ],
+   "fill": [
+    149,
+    0,
+    35
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "pad": 0,
+   "nores": true
   }
  ]
 }

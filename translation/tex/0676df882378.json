@@ -13,91 +13,195 @@
   },
   {
    "box": [
-    246,
-    52,
-    464,
-    81
+    247,
+    47,
+    468,
+    86
    ],
    "ko": "대기 투수의 준비가 끝나면",
-   "weight": "xbold",
-   "align": "left"
+   "mode": "plate",
+   "fill": [
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 19,
+   "align": "left",
+   "weight": "heavy"
   },
   {
    "box": [
-    246,
-    81,
-    464,
-    106
+    247,
+    86,
+    466,
+    112
    ],
    "ko": "자막으로 알려 준다구.",
-   "weight": "xbold",
-   "align": "left"
+   "mode": "plate",
+   "fill": [
+    225,
+    50,
+    60
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 19,
+   "align": "left",
+   "weight": "heavy"
   },
   {
    "box": [
-    246,
-    126,
-    454,
-    153
+    247,
+    124,
+    456,
+    152
    ],
    "ko": "이렇게 되면 교체 OK!",
-   "weight": "xbold",
-   "align": "left"
+   "mode": "plate",
+   "fill": [
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 19,
+   "align": "left",
+   "weight": "heavy"
   },
   {
    "box": [
-    246,
-    153,
-    454,
+    247,
+    152,
+    456,
     180
    ],
    "ko": "최고의 힘을 발휘할 수 있다!",
-   "weight": "xbold",
-   "align": "left"
+   "mode": "plate",
+   "fill": [
+    225,
+    50,
+    60
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 19,
+   "align": "left",
+   "weight": "heavy"
   },
   {
    "box": [
-    246,
-    194,
-    444,
+    247,
+    190,
+    466,
     222
    ],
    "ko": "불펜에 계속 둔 채로",
-   "weight": "xbold",
-   "align": "left"
+   "mode": "plate",
+   "fill": [
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 19,
+   "align": "left",
+   "weight": "heavy"
   },
   {
    "box": [
-    246,
+    247,
     222,
-    458,
-    249
+    466,
+    248
    ],
    "ko": "계속 투구 연습을 하면",
-   "weight": "xbold",
-   "align": "left"
+   "mode": "plate",
+   "fill": [
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 19,
+   "align": "left",
+   "weight": "heavy"
   },
   {
    "box": [
-    246,
-    249,
-    470,
-    277
+    247,
+    248,
+    472,
+    276
    ],
    "ko": "스태미나를 소모해 버리니",
-   "weight": "xbold",
-   "align": "left"
+   "mode": "plate",
+   "fill": [
+    30,
+    130,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 19,
+   "align": "left",
+   "weight": "heavy"
   },
   {
    "box": [
-    246,
-    277,
-    362,
+    247,
+    276,
+    472,
     304
    ],
    "ko": "조심하자!",
-   "weight": "xbold",
-   "align": "left"
+   "mode": "plate",
+   "fill": [
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 19,
+   "align": "left",
+   "weight": "heavy"
   },
   {
    "box": [

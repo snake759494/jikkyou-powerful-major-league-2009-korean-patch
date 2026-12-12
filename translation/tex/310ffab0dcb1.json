@@ -2,14 +2,51 @@
  "hash": "310ffab0dcb1",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    4,
+    0,
+    95,
+    128,
+    116
+   ],
+   "base_tile": [
+    0,
+    74,
+    128,
+    95
+   ],
+   "text_box": [
+    2,
     96,
-    124,
-    115
+    126,
+    116
    ],
    "ko": "몬몬몽키즈 스타디움",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    70,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 14,
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    116,
+    128,
+    119
+   ],
+   "background_index": 255,
+   "ko": " "
   }
  ]
 }

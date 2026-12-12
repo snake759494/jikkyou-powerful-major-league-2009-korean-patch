@@ -12,224 +12,555 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
    "box": [
     310,
-    2,
-    405,
+    0,
+    404,
     52
    ],
-   "ko": "배트 컨트롤",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    408,
-    2,
-    495,
-    52
+   "background_index": 0,
+   "ko": "배트\n컨트롤",
+   "weight": "heavy",
+   "fill": [
+    245,
+    110,
+    20
    ],
-   "ko": "조작 보임",
-   "weight": "heavy"
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    15,
-    65,
-    95,
-    112
+    406,
+    0,
+    498,
+    53
+   ],
+   "background_index": 0,
+   "ko": "조작\n보임",
+   "weight": "heavy",
+   "fill": [
+    245,
+    110,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    7,
+    60,
+    87,
+    110
+   ],
+   "base_tile": [
+    8,
+    60,
+    10,
+    110
    ],
    "ko": "타격",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    190,
+    60,
+    10
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 26
   },
   {
+   "mode": "exact",
    "box": [
     110,
-    65,
-    195,
-    112
+    60,
+    190,
+    110
+   ],
+   "base_tile": [
+    111,
+    60,
+    113,
+    110
    ],
    "ko": "투구",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    210,
-    65,
-    290,
-    112
-   ],
-   "ko": "수비",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    310,
-    62,
-    405,
-    92
-   ],
-   "ko": "YOMI 중시!",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    408,
-    62,
-    505,
-    92
-   ],
-   "ko": "타이밍 중시!",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    330,
-    95,
-    398,
-    145
-   ],
-   "ko": "조작 숨김",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    398,
-    95,
-    492,
-    145
-   ],
-   "ko": "전부 맡김",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    300,
-    150,
-    370,
-    180
-   ],
-   "ko": "실전파",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    372,
-    150,
-    455,
+   "weight": "heavy",
+   "fill": [
+    20,
+    70,
     200
    ],
-   "ko": "간단 조작",
-   "weight": "heavy"
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 26
   },
   {
+   "mode": "exact",
+   "box": [
+    215,
+    60,
+    293,
+    110
+   ],
+   "base_tile": [
+    216,
+    60,
+    218,
+    110
+   ],
+   "ko": "수비",
+   "weight": "heavy",
+   "fill": [
+    30,
+    120,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "gh": 26
+  },
+  {
+   "mode": "exact",
+   "box": [
+    310,
+    60,
+    407,
+    92
+   ],
+   "background_index": 0,
+   "ko": "YOMI 중시!",
+   "weight": "heavy",
+   "fill": [
+    245,
+    110,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    408,
+    60,
+    507,
+    92
+   ],
+   "background_index": 0,
+   "ko": "타이밍 중시!",
+   "weight": "heavy",
+   "fill": [
+    245,
+    110,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    310,
+    93,
+    402,
+    147
+   ],
+   "background_index": 0,
+   "ko": "조작\n숨김",
+   "weight": "heavy",
+   "fill": [
+    245,
+    110,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    402,
+    93,
+    490,
+    147
+   ],
+   "background_index": 0,
+   "ko": "전부\n맡김",
+   "weight": "heavy",
+   "fill": [
+    245,
+    110,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    297,
+    148,
+    369,
+    182
+   ],
+   "background_index": 0,
+   "ko": "실전파",
+   "weight": "heavy",
+   "fill": [
+    245,
+    110,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "mode": "exact",
    "box": [
     370,
-    208,
-    440,
-    262
+    148,
+    460,
+    202
    ],
-   "ko": "전부 직접",
-   "weight": "heavy"
+   "background_index": 0,
+   "ko": "간단\n조작",
+   "weight": "heavy",
+   "fill": [
+    245,
+    110,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
+   "mode": "exact",
+   "box": [
+    352,
+    207,
+    443,
+    264
+   ],
+   "background_index": 0,
+   "ko": "전부\n직접",
+   "weight": "heavy",
+   "fill": [
+    245,
+    110,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
+  },
+  {
+   "mode": "exact",
    "box": [
     255,
-    270,
-    318,
-    305
+    269,
+    320,
+    307
    ],
-   "ko": "전부 직접",
-   "weight": "xbold"
+   "background_index": 0,
+   "ko": "전부\n직접",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    60
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
     320,
-    270,
-    385,
-    305
+    269,
+    386,
+    307
    ],
-   "ko": "조작 보임",
-   "weight": "xbold"
+   "background_index": 0,
+   "ko": "조작\n보임",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    60
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    388,
-    270,
-    440,
-    305
+    386,
+    269,
+    453,
+    307
    ],
-   "ko": "전부 맡김",
-   "weight": "xbold"
+   "background_index": 0,
+   "ko": "전부\n맡김",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    60
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
     255,
-    310,
-    320,
-    350
+    309,
+    321,
+    352
    ],
-   "ko": "간단 조작",
-   "weight": "xbold"
+   "background_index": 0,
+   "ko": "간단\n조작",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    60
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    320,
-    310,
-    385,
-    350
+    321,
+    309,
+    387,
+    352
    ],
-   "ko": "조작 숨김",
-   "weight": "xbold"
+   "background_index": 0,
+   "ko": "조작\n숨김",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    60
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    385,
-    310,
+    387,
+    309,
     465,
-    350
+    352
    ],
-   "ko": "배트 컨트롤",
-   "weight": "xbold"
+   "background_index": 0,
+   "ko": "배트\n컨트롤",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    60
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
     0,
-    354,
-    82,
-    372
+    353,
+    83,
+    374
    ],
+   "background_index": 0,
    "ko": "YOMI 중시!",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    60
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    82,
-    354,
+    83,
+    353,
     132,
-    372
+    374
    ],
+   "background_index": 0,
    "ko": "실전파",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    60
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    135,
-    354,
-    215,
-    372
+    133,
+    353,
+    218,
+    374
    ],
+   "background_index": 0,
    "ko": "타이밍 중시!",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    60,
+    60,
+    60
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    385,
-    357,
+    388,
+    358,
     470,
-    410
+    408
    ],
-   "ko": "수비·주루",
-   "weight": "heavy"
+   "base_tile": [
+    388,
+    358,
+    390,
+    408
+   ],
+   "ko": "수비·\n주루",
+   "weight": "heavy",
+   "fill": [
+    30,
+    110,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [

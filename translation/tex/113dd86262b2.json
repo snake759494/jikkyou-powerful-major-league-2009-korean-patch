@@ -4,32 +4,92 @@
   {
    "box": [
     154,
-    132,
-    264,
-    155
+    133,
+    263,
+    156
    ],
    "ko": "마이클 감독",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "fill": [
+    70,
+    70,
+    70
+   ],
+   "outline": [
+    255,
+    250,
+    250
+   ],
+   "t": 1,
+   "gh": 17,
+   "align": "left",
+   "base_tile": [
+    255,
+    133,
+    263,
+    156
+   ]
   },
   {
    "box": [
     154,
-    162,
-    264,
+    165,
+    263,
     188
    ],
    "ko": "랭크 감독",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "fill": [
+    70,
+    70,
+    70
+   ],
+   "outline": [
+    255,
+    250,
+    250
+   ],
+   "t": 1,
+   "gh": 17,
+   "align": "left",
+   "base_tile": [
+    255,
+    165,
+    263,
+    188
+   ]
   },
   {
    "box": [
     154,
-    194,
-    264,
+    197,
+    263,
     219
    ],
    "ko": "스카우트",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "fill": [
+    70,
+    70,
+    70
+   ],
+   "outline": [
+    255,
+    250,
+    250
+   ],
+   "t": 1,
+   "gh": 17,
+   "align": "left",
+   "base_tile": [
+    255,
+    197,
+    263,
+    219
+   ]
   },
   {
    "box": [
@@ -39,7 +99,19 @@
     209
    ],
    "ko": "해고",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    215,
+    0
+   ],
+   "outline": [
+    0,
+    0,
+    0
+   ],
+   "t": 2,
+   "plate": true
   }
  ]
 }

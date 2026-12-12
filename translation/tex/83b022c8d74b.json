@@ -3,83 +3,243 @@
  "items": [
   {
    "box": [
+    10,
+    48,
+    248,
+    80
+   ],
+   "ko": "올해의 투수",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    250,
+    170,
+    40
+   ],
+   "outline": [
+    90,
+    40,
+    10
+   ],
+   "t": 2,
+   "align": "left",
+   "text_box": [
     14,
     52,
     242,
     76
-   ],
-   "ko": "올해의 투수",
-   "weight": "heavy"
+   ]
   },
   {
    "box": [
+    10,
+    93,
+    228,
+    125
+   ],
+   "ko": "행크 에런상",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    250,
+    170,
+    40
+   ],
+   "outline": [
+    90,
+    40,
+    10
+   ],
+   "t": 2,
+   "align": "left",
+   "text_box": [
     14,
     97,
     222,
     121
-   ],
-   "ko": "행크 에런상",
-   "weight": "heavy"
+   ]
   },
   {
    "box": [
+    8,
+    138,
+    248,
+    170
+   ],
+   "ko": "올해의 구원 투수",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    250,
+    170,
+    40
+   ],
+   "outline": [
+    90,
+    40,
+    10
+   ],
+   "t": 2,
+   "align": "left",
+   "text_box": [
     12,
     142,
     242,
     166
-   ],
-   "ko": "올해의 구원 투수",
-   "weight": "heavy"
+   ]
   },
   {
    "box": [
+    10,
+    183,
+    238,
+    215
+   ],
+   "ko": "올해의 신인",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    250,
+    170,
+    40
+   ],
+   "outline": [
+    90,
+    40,
+    10
+   ],
+   "t": 2,
+   "align": "left",
+   "text_box": [
     14,
     187,
     232,
     211
-   ],
-   "ko": "올해의 신인",
-   "weight": "heavy"
+   ]
   },
   {
    "box": [
+    12,
+    224,
+    252,
+    256
+   ],
+   "ko": "월드 시리즈 MVP",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    250,
+    170,
+    40
+   ],
+   "outline": [
+    90,
+    40,
+    10
+   ],
+   "t": 2,
+   "align": "left",
+   "text_box": [
     16,
     228,
     246,
     252
-   ],
-   "ko": "월드 시리즈 MVP",
-   "weight": "heavy"
+   ]
   },
   {
    "box": [
+    74,
+    258,
+    338,
+    290
+   ],
+   "ko": "올해의 타자",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    250,
+    170,
+    40
+   ],
+   "outline": [
+    90,
+    40,
+    10
+   ],
+   "t": 2,
+   "align": "left",
+   "text_box": [
     78,
     262,
     332,
     286
-   ],
-   "ko": "올해의 타자",
-   "weight": "heavy"
+   ]
   },
   {
    "box": [
+    50,
+    294,
+    358,
+    326
+   ],
+   "ko": "올해의 야수",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    250,
+    170,
+    40
+   ],
+   "outline": [
+    90,
+    40,
+    10
+   ],
+   "t": 2,
+   "align": "left",
+   "text_box": [
     54,
     298,
     352,
     322
-   ],
-   "ko": "올해의 야수",
-   "weight": "heavy"
+   ]
   },
   {
    "box": [
+    12,
+    332,
+    226,
+    364
+   ],
+   "ko": "올스타 MVP",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    250,
+    170,
+    40
+   ],
+   "outline": [
+    90,
+    40,
+    10
+   ],
+   "t": 2,
+   "align": "left",
+   "text_box": [
     16,
     336,
     220,
     360
-   ],
-   "ko": "올스타 MVP",
-   "weight": "heavy"
+   ]
   },
   {
    "box": [
@@ -93,13 +253,33 @@
   },
   {
    "box": [
+    288,
+    53,
+    398,
+    81
+   ],
+   "ko": "플레이오프",
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    60,
+    180,
+    60
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center",
+   "text_box": [
     292,
     56,
     394,
     78
-   ],
-   "ko": "플레이오프",
-   "weight": "heavy"
+   ]
   }
  ]
 }

@@ -1,15 +1,1 @@
-{
- "hash": "472ebd111145",
- "items": [
-  {
-   "box": [
-    70,
-    133,
-    123,
-    167
-   ],
-   "ko": "원래대로",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"472ebd111145","items":[{"mode":"exact","box":[70,133,124,168],"background_index":93,"ko":"원래\n대로","weight":"heavy","fill":[255,255,255],"outline":[20,50,140],"t":2,"align":"center","pad":1}]}

@@ -2,14 +2,40 @@
  "hash": "2539501b7af6",
  "items": [
   {
+   "mode": "exact",
    "box": [
+    4,
+    92,
+    124,
+    121
+   ],
+   "base_tile": [
+    76,
+    92,
+    77,
+    121
+   ],
+   "text_box": [
     8,
     96,
     120,
-    115
+    117
    ],
    "ko": "세이프코 필드",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    40,
+    80,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 15,
+   "align": "center"
   }
  ]
 }

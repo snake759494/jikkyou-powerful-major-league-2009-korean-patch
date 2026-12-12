@@ -9,7 +9,18 @@
     41
    ],
    "ko": "홈타운 이름을",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "align": "left"
   },
   {
    "box": [
@@ -19,7 +30,18 @@
     79
    ],
    "ko": "입력하세요",
-   "weight": "heavy"
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    50,
+    50
+   ],
+   "align": "left"
   }
  ]
 }

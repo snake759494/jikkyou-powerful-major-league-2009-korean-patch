@@ -44,22 +44,50 @@
   {
    "box": [
     195,
-    35,
-    212,
-    52
+    33,
+    211,
+    53
    ],
    "ko": "명",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    20,
+    40,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "gh": 13
   },
   {
    "box": [
-    212,
-    35,
-    229,
-    52
+    211,
+    33,
+    227,
+    53
    ],
    "ko": "명",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    30,
+    130,
+    50
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "gh": 13
   },
   {
    "box": [

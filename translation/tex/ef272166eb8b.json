@@ -2,148 +2,388 @@
  "hash": "ef272166eb8b",
  "items": [
   {
+   "mode": "exact",
    "box": [
     26,
-    5,
+    10,
     43,
-    28
+    29
    ],
-   "ko": "월"
+   "background_index": 0,
+   "ko": "월",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    67,
-    5,
-    87,
-    28
+    74,
+    10,
+    91,
+    29
    ],
-   "ko": "월"
+   "background_index": 0,
+   "ko": "월",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    117,
-    5,
-    137,
-    28
+    122,
+    10,
+    139,
+    29
    ],
-   "ko": "월"
+   "background_index": 0,
+   "ko": "월",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    168,
-    5,
-    188,
-    28
+    170,
+    10,
+    187,
+    29
    ],
-   "ko": "월"
+   "background_index": 0,
+   "ko": "월",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    218,
-    5,
-    238,
-    28
+    219,
+    10,
+    236,
+    29
    ],
-   "ko": "월"
+   "background_index": 0,
+   "ko": "월",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    268,
-    5,
-    288,
-    28
+    267,
+    10,
+    284,
+    29
    ],
-   "ko": "월"
+   "background_index": 0,
+   "ko": "월",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
     311,
-    5,
-    345,
-    28
+    10,
+    347,
+    29
    ],
-   "ko": "주차"
+   "background_index": 0,
+   "ko": "주차",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    377,
-    5,
-    408,
-    28
+    375,
+    10,
+    409,
+    29
    ],
-   "ko": "주차"
+   "background_index": 0,
+   "ko": "주차",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    20,
-    36,
+    27,
+    41,
     42,
-    59
+    60
    ],
-   "ko": "월"
+   "background_index": 0,
+   "ko": "월",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    76,
-    36,
-    93,
-    59
+    75,
+    41,
+    90,
+    60
    ],
-   "ko": "월"
+   "background_index": 0,
+   "ko": "월",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    123,
-    36,
-    142,
-    59
+    122,
+    41,
+    139,
+    60
    ],
-   "ko": "월"
+   "background_index": 0,
+   "ko": "월",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    171,
-    36,
-    191,
-    59
+    170,
+    41,
+    187,
+    60
    ],
-   "ko": "월"
+   "background_index": 0,
+   "ko": "월",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    221,
-    36,
-    239,
-    59
+    220,
+    41,
+    236,
+    60
    ],
-   "ko": "월"
+   "background_index": 0,
+   "ko": "월",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    268,
-    36,
-    288,
-    59
+    267,
+    41,
+    284,
+    60
    ],
-   "ko": "월"
+   "background_index": 0,
+   "ko": "월",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
     311,
-    36,
-    345,
-    59
+    41,
+    347,
+    60
    ],
-   "ko": "주차"
+   "background_index": 0,
+   "ko": "주차",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   },
   {
+   "mode": "exact",
    "box": [
-    377,
-    36,
-    408,
-    59
+    375,
+    41,
+    409,
+    60
    ],
-   "ko": "주차"
+   "background_index": 0,
+   "ko": "주차",
+   "weight": "heavy",
+   "fill": [
+    25,
+    25,
+    25
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1
   }
  ]
 }

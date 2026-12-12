@@ -2,54 +2,158 @@
  "hash": "4a0a59af0923",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    1,
-    0,
-    480,
-    35
+    18,
+    3,
+    462,
+    28
+   ],
+   "base_tile": [
+    5,
+    3,
+    15,
+    28
    ],
    "ko": "생일을 정하세요",
-   "weight": "heavy"
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    60,
+    110
+   ],
+   "t": 2,
+   "gh": 19,
+   "weight": "heavy",
+   "align": "center"
   },
   {
+   "mode": "exact",
+   "base_tile": [
+    416,
+    52,
+    424,
+    78
+   ],
+   "fill": [
+    40,
+    70,
+    170
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 15,
+   "weight": "heavy",
+   "align": "center",
    "box": [
     126,
-    55,
-    140,
-    75
+    53,
+    143,
+    77
    ],
    "ko": "년",
-   "weight": "heavy"
+   "pad": 0
   },
   {
+   "mode": "exact",
+   "base_tile": [
+    416,
+    52,
+    424,
+    78
+   ],
+   "fill": [
+    40,
+    70,
+    170
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 15,
+   "weight": "heavy",
+   "align": "center",
    "box": [
     197,
-    55,
-    212,
-    75
+    53,
+    213,
+    77
    ],
    "ko": "월",
-   "weight": "heavy"
+   "pad": 0
   },
   {
-   "box": [
-    266,
-    55,
-    338,
-    75
+   "mode": "exact",
+   "base_tile": [
+    416,
+    52,
+    424,
+    78
    ],
-   "ko": "일생",
-   "weight": "heavy"
+   "fill": [
+    40,
+    70,
+    170
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 15,
+   "weight": "heavy",
+   "align": "center",
+   "box": [
+    268,
+    53,
+    339,
+    77
+   ],
+   "ko": "일 출생",
+   "pad": 0
   },
   {
+   "mode": "exact",
+   "base_tile": [
+    416,
+    52,
+    424,
+    78
+   ],
+   "fill": [
+    40,
+    70,
+    170
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "gh": 15,
+   "weight": "heavy",
+   "align": "center",
    "box": [
-    390,
-    55,
-    410,
-    75
+    392,
+    53,
+    409,
+    77
    ],
    "ko": "세",
-   "weight": "heavy"
+   "pad": 0
   }
  ]
 }

@@ -3,13 +3,55 @@
  "items": [
   {
    "box": [
-    5,
-    96,
+    4,
+    114,
     124,
-    115
+    124
+   ],
+   "ko": " ",
+   "mode": "exact",
+   "background_index": 0
+  },
+  {
+   "box": [
+    4,
+    111,
+    124,
+    114
+   ],
+   "ko": " ",
+   "mode": "exact",
+   "background_index": 255
+  },
+  {
+   "box": [
+    4,
+    95,
+    124,
+    111
    ],
    "ko": "프로그레시브 필드",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    4,
+    86,
+    124,
+    94
+   ],
+   "weight": "heavy",
+   "fill": [
+    30,
+    85,
+    190
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "align": "center"
   }
  ]
 }

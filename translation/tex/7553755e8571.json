@@ -1,15 +1,6 @@
 {
  "hash": "7553755e8571",
  "items": [
-  {
-   "box": [
-    175,
-    284,
-    300,
-    307
-   ],
-   "ko": "토론토",
-   "weight": "heavy"
-  }
+  {"mode":"exact","box":[197,286,268,307],"background_index":16,"ko":"토론토","weight":"heavy","fill":[255,255,255],"outline":[120,120,120],"t":1.5,"pad":1}
  ]
 }

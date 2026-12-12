@@ -22,54 +22,125 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
+   "background_index": 0,
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    200
+   ],
+   "t": 1.5,
+   "pad": 1,
    "box": [
-    145,
-    110,
-    158,
-    125
+    144,
+    108,
+    160,
+    127
    ],
    "ko": "회",
-   "weight": "xbold"
+   "gh": 13
   },
   {
+   "mode": "exact",
+   "background_index": 0,
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    200
+   ],
+   "t": 1.5,
+   "pad": 1,
    "box": [
-    158,
-    110,
-    172,
-    125
+    163,
+    108,
+    185,
+    127
    ],
    "ko": "초",
-   "weight": "xbold"
+   "gh": 13
   },
   {
+   "mode": "exact",
+   "background_index": 0,
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    40,
+    200
+   ],
+   "t": 1.5,
+   "pad": 1,
    "box": [
-    189,
-    111,
-    200,
-    120
+    186,
+    108,
+    207,
+    127
    ],
    "ko": "말",
-   "weight": "bold"
+   "gh": 13
   },
   {
+   "mode": "exact",
+   "background_index": 0,
    "box": [
     82,
-    132,
-    170,
-    150
+    131,
+    172,
+    151
    ],
    "ko": "오늘은 경기가",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    245,
+    140,
+    190
+   ],
+   "outline": [
+    110,
+    20,
+    70
+   ],
+   "t": 1.5
   },
   {
+   "mode": "exact",
+   "background_index": 0,
    "box": [
     82,
-    152,
-    170,
-    170
+    151,
+    172,
+    171
    ],
    "ko": "없습니다",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    245,
+    140,
+    190
+   ],
+   "outline": [
+    110,
+    20,
+    70
+   ],
+   "t": 1.5
   }
  ]
 }

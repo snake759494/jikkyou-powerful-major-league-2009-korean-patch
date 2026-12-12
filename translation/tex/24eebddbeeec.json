@@ -53,13 +53,15 @@
   },
   {
    "box": [
-    38,
+    32,
     188,
-    80,
+    86,
     207
    ],
    "ko": "이동",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 21,
+   "nosnap": true
   },
   {
    "box": [
@@ -73,13 +75,15 @@
   },
   {
    "box": [
-    38,
+    32,
     226,
-    80,
+    86,
     245
    ],
    "ko": "연습",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 21,
+   "nosnap": true
   },
   {
    "box": [
@@ -109,7 +113,9 @@
     283
    ],
    "ko": "계약 갱신",
-   "weight": "heavy"
+   "weight": "heavy",
+   "gh": 21,
+   "nosnap": true
   },
   {
    "box": [

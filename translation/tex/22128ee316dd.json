@@ -13,33 +13,90 @@
   },
   {
    "box": [
-    5,
+    7,
     28,
-    145,
-    50
+    143,
+    52
    ],
    "ko": "라스트 네임(성)",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    6,
+    28,
+    7,
+    52
+   ],
+   "fill": [
+    40,
+    150,
+    30
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    5,
+    7,
     55,
-    145,
-    78
+    143,
+    79
    ],
    "ko": "등록명",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    9,
+    55,
+    11,
+    79
+   ],
+   "fill": [
+    30,
+    80,
+    200
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    5,
+    7,
     82,
-    145,
-    104
+    143,
+    106
    ],
    "ko": "종료",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    9,
+    82,
+    11,
+    106
+   ],
+   "fill": [
+    230,
+    40,
+    20
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [

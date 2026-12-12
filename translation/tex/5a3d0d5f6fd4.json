@@ -1,15 +1,1 @@
-{
- "hash": "5a3d0d5f6fd4",
- "items": [
-  {
-   "box": [
-    40,
-    2,
-    178,
-    30
-   ],
-   "ko": "잭슨빌",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"5a3d0d5f6fd4","items":[{"mode":"exact","box":[36,0,182,32],"background_index":0,"text_box":[40,3,176,29],"ko":"잭슨빌","weight":"heavy","fill":[40,130,30],"outline":[255,255,255],"t":2,"align":"center","nores":true}]}

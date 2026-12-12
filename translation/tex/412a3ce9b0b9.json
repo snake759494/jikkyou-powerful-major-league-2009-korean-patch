@@ -3,23 +3,77 @@
  "items": [
   {
    "box": [
-    68,
-    5,
-    127,
-    40
+    70,
+    2,
+    126,
+    42
    ],
    "ko": "취소",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    67,
+    2,
+    129,
+    42
+   ],
+   "mode": "exact",
+   "base_tile": [
+    136,
+    2,
+    137,
+    42
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    110
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 20,
+   "nores": true
   },
   {
    "box": [
-    133,
-    5,
-    190,
-    40
+    135,
+    2,
+    191,
+    42
    ],
    "ko": "검색",
-   "weight": "heavy"
+   "weight": "heavy",
+   "obox": [
+    132,
+    2,
+    194,
+    42
+   ],
+   "mode": "exact",
+   "base_tile": [
+    136,
+    2,
+    137,
+    42
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    10,
+    30,
+    110
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 20,
+   "nores": true
   }
  ]
 }

@@ -5,8 +5,8 @@
    "box": [
     28,
     10,
-    190,
-    40
+    197,
+    43
    ],
    "ko": "선수 데이터 저장",
    "weight": "heavy"
@@ -22,14 +22,28 @@
    "weight": "heavy"
   },
   {
+   "mode": "exact",
    "box": [
-    66,
-    58,
-    128,
-    92
+    69,
+    60,
+    124,
+    93
    ],
-   "ko": "패스워드 표시",
-   "weight": "heavy"
+   "background_index": 141,
+   "ko": "패스워드\n표시",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    110,
+    80
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [

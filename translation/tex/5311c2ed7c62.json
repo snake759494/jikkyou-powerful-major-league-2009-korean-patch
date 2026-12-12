@@ -13,53 +13,164 @@
   },
   {
    "box": [
+    10,
+    58,
+    71,
+    88
+   ],
+   "ko": "전체",
+   "weight": "heavy",
+   "obox": [
     5,
     58,
     76,
     88
    ],
-   "ko": "전체",
-   "weight": "heavy"
+   "mode": "exact",
+   "base_tile": [
+    68,
+    58,
+    70,
+    88
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    45,
+    48,
+    51
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 18,
+   "nores": true
   },
   {
    "box": [
-    79,
-    58,
-    157,
+    85,
+    63,
+    151,
     88
    ],
    "ko": "메모리얼",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    68,
+    63,
+    70,
+    88
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    51,
+    52
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17,
+   "nores": true
   },
   {
    "box": [
-    159,
-    58,
-    237,
+    164,
+    63,
+    231,
     88
    ],
    "ko": "타이틀",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    68,
+    63,
+    70,
+    88
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    44,
+    40,
+    34
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17,
+   "nores": true
   },
   {
    "box": [
-    239,
-    58,
-    316,
+    244,
+    63,
+    310,
     88
    ],
    "ko": "프라이빗",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    68,
+    63,
+    70,
+    88
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    32,
+    1,
+    26
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17,
+   "nores": true
   },
   {
    "box": [
-    318,
-    58,
-    394,
+    323,
+    63,
+    389,
     88
    ],
    "ko": "기타",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    68,
+    63,
+    70,
+    88
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    48,
+    46,
+    49
+   ],
+   "align": "center",
+   "t": 2,
+   "gh": 17,
+   "nores": true
   },
   {
    "box": [

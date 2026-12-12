@@ -33,13 +33,28 @@
   },
   {
    "box": [
-    97,
+    95,
     0,
-    113,
-    18
+    116,
+    21
    ],
    "ko": "년",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    49,
+    171,
+    19
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 17
   },
   {
    "box": [
@@ -73,13 +88,28 @@
   },
   {
    "box": [
-    96,
+    94,
     22,
-    120,
-    45
+    125,
+    46
    ],
    "ko": "(목)",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    9,
+    80,
+    171
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 16
   },
   {
    "box": [
@@ -113,53 +143,128 @@
   },
   {
    "box": [
-    97,
-    45,
-    113,
-    68
+    95,
+    46,
+    115,
+    70
    ],
    "ko": "월",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    49,
+    171,
+    19
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 17
   },
   {
    "box": [
-    2,
-    95,
-    18,
-    118
+    0,
+    94,
+    19,
+    120
    ],
    "ko": "년",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    9,
+    80,
+    171
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 17
   },
   {
    "box": [
-    34,
-    95,
-    49,
-    118
+    31,
+    94,
+    51,
+    120
    ],
    "ko": "월",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    9,
+    80,
+    171
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 17
   },
   {
    "box": [
-    66,
-    95,
-    81,
-    118
+    65,
+    94,
+    85,
+    120
    ],
    "ko": "일",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    9,
+    80,
+    171
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 17
   },
   {
    "box": [
-    97,
-    95,
-    113,
-    118
+    96,
+    94,
+    116,
+    120
    ],
    "ko": "일",
-   "weight": "xbold"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    49,
+    171,
+    19
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "gh": 17
   }
  ]
 }

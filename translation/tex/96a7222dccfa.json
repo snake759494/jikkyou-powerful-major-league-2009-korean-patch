@@ -3,33 +3,75 @@
  "items": [
   {
    "box": [
-    4,
-    2,
+    0,
+    0,
     128,
-    38
+    40
    ],
    "ko": "로고 컬러를",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    30,
+    30
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
     0,
-    42,
+    40,
     128,
-    70
+    77
    ],
    "ko": "입력해",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    30,
+    30
+   ],
+   "t": 2,
+   "align": "left"
   },
   {
    "box": [
     0,
-    78,
-    100,
-    105
+    77,
+    110,
+    114
    ],
    "ko": "주세요",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    30,
+    30
+   ],
+   "t": 2,
+   "align": "left"
   }
  ]
 }

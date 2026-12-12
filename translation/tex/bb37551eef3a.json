@@ -2,14 +2,307 @@
  "hash": "bb37551eef3a",
  "items": [
   {
+   "mode": "exact",
    "box": [
     4,
-    96,
+    92,
     124,
-    115
+    106
+   ],
+   "base_tile": [
+    4,
+    82,
+    124,
+    95
    ],
    "ko": "카우프먼 스타디움",
-   "weight": "heavy"
+   "text_box": [
+    8,
+    92,
+    120,
+    106
+   ],
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    30,
+    70,
+    160
+   ],
+   "t": 1.5,
+   "pad": 1,
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    101,
+    5,
+    102
+   ],
+   "base_tile": [
+    0,
+    9,
+    5,
+    10
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    123,
+    101,
+    128,
+    102
+   ],
+   "base_tile": [
+    123,
+    9,
+    128,
+    10
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    102,
+    6,
+    103
+   ],
+   "base_tile": [
+    0,
+    8,
+    6,
+    9
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    122,
+    102,
+    128,
+    103
+   ],
+   "base_tile": [
+    122,
+    8,
+    128,
+    9
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    103,
+    7,
+    104
+   ],
+   "base_tile": [
+    0,
+    7,
+    7,
+    8
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    121,
+    103,
+    128,
+    104
+   ],
+   "base_tile": [
+    121,
+    7,
+    128,
+    8
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    104,
+    8,
+    105
+   ],
+   "base_tile": [
+    0,
+    6,
+    8,
+    7
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    120,
+    104,
+    128,
+    105
+   ],
+   "base_tile": [
+    120,
+    6,
+    128,
+    7
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    105,
+    10,
+    106
+   ],
+   "base_tile": [
+    0,
+    5,
+    10,
+    6
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    118,
+    105,
+    128,
+    106
+   ],
+   "base_tile": [
+    118,
+    5,
+    128,
+    6
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    106,
+    128,
+    107
+   ],
+   "base_tile": [
+    0,
+    4,
+    128,
+    5
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    107,
+    128,
+    108
+   ],
+   "base_tile": [
+    0,
+    3,
+    128,
+    4
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    108,
+    128,
+    109
+   ],
+   "base_tile": [
+    0,
+    2,
+    128,
+    3
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    109,
+    128,
+    110
+   ],
+   "base_tile": [
+    0,
+    1,
+    128,
+    2
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    110,
+    128,
+    111
+   ],
+   "base_tile": [
+    0,
+    0,
+    128,
+    1
+   ],
+   "ko": " ",
+   "nores": true
+  },
+  {
+   "mode": "exact",
+   "box": [
+    0,
+    111,
+    128,
+    124
+   ],
+   "background_index": 0,
+   "ko": " ",
+   "nores": true
   }
  ]
 }

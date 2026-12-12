@@ -1,15 +1,1 @@
-{
- "hash": "a0013a975a3f",
- "items": [
-  {
-   "box": [
-    71,
-    2,
-    147,
-    30
-   ],
-   "ko": "더럼",
-   "weight": "heavy"
-  }
- ]
-}
+{"hash":"a0013a975a3f","items":[{"mode":"exact","box":[62,0,160,32],"text_box":[70,2,150,30],"background_index":0,"ko":"더럼","weight":"heavy","fill":[40,140,40],"outline":[255,255,255],"t":2}]}

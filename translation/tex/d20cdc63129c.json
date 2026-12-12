@@ -33,93 +33,228 @@
   },
   {
    "box": [
-    3,
-    53,
-    22,
-    71
+    2,
+    51,
+    26,
+    74
    ],
    "ko": "유",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    140
+   ],
+   "t": 2,
+   "pad": 2,
+   "gh": 16
   },
   {
    "box": [
-    29,
-    53,
-    48,
-    71
+    27,
+    51,
+    51,
+    74
    ],
    "ko": "중",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    140
+   ],
+   "t": 2,
+   "pad": 2,
+   "gh": 16
   },
   {
    "box": [
-    56,
     53,
-    74,
-    71
+    51,
+    77,
+    74
    ],
    "ko": "투",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    140
+   ],
+   "t": 2,
+   "pad": 2,
+   "gh": 16
   },
   {
    "box": [
-    79,
-    53,
-    97,
-    71
+    77,
+    51,
+    101,
+    74
    ],
    "ko": "포",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    140
+   ],
+   "t": 2,
+   "pad": 2,
+   "gh": 16
   },
   {
    "box": [
-    3,
-    76,
-    21,
-    93
+    1,
+    75,
+    26,
+    97
    ],
    "ko": "1",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    140
+   ],
+   "t": 2,
+   "pad": 2,
+   "gh": 16
   },
   {
    "box": [
-    30,
-    76,
-    48,
-    93
+    27,
+    75,
+    52,
+    97
    ],
    "ko": "2",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    140
+   ],
+   "t": 2,
+   "pad": 2,
+   "gh": 16
   },
   {
    "box": [
-    56,
+    53,
     75,
-    74,
-    93
+    77,
+    97
    ],
    "ko": "3",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    140
+   ],
+   "t": 2,
+   "pad": 2,
+   "gh": 16
   },
   {
    "box": [
-    79,
+    77,
     75,
-    97,
-    93
+    101,
+    97
    ],
    "ko": "우",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    140
+   ],
+   "t": 2,
+   "pad": 2,
+   "gh": 16
   },
   {
    "box": [
-    103,
+    101,
     75,
-    122,
-    93
+    125,
+    97
    ],
    "ko": "좌",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    30,
+    140
+   ],
+   "t": 2,
+   "pad": 2,
+   "gh": 16
   }
  ]
 }

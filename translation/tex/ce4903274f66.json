@@ -3,53 +3,178 @@
  "items": [
   {
    "box": [
+    0,
+    1,
+    128,
+    29
+   ],
+   "ko": "골든 애플스",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    0,
+    141,
+    128,
+    169
+   ],
+   "text_box": [
     5,
     4,
     123,
-    24
+    26
    ],
-   "ko": "골든 애플스",
-   "weight": "heavy"
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    110,
+    55,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
+    0,
+    29,
+    128,
+    57
+   ],
+   "ko": "기간테스",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    0,
+    141,
+    128,
+    169
+   ],
+   "text_box": [
     5,
     32,
     123,
-    52
+    54
    ],
-   "ko": "기간테스",
-   "weight": "heavy"
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    110,
+    55,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
+    0,
+    57,
+    128,
+    85
+   ],
+   "ko": "구아바 스트로베리스",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    0,
+    141,
+    128,
+    169
+   ],
+   "text_box": [
     5,
     60,
     123,
-    80
+    82
    ],
-   "ko": "구아바 스트로베리스",
-   "weight": "heavy"
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    110,
+    55,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
+    0,
+    85,
+    128,
+    113
+   ],
+   "ko": "몬몬몽키스",
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    0,
+    141,
+    128,
+    169
+   ],
+   "text_box": [
     5,
     88,
     123,
-    108
+    110
    ],
-   "ko": "몬몬몽키스",
-   "weight": "heavy"
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    110,
+    55,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   },
   {
    "box": [
-    5,
-    117,
-    123,
-    137
+    0,
+    113,
+    128,
+    141
    ],
    "ko": "갤럭시 샤크스",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "base_tile": [
+    0,
+    141,
+    128,
+    169
+   ],
+   "text_box": [
+    5,
+    116,
+    123,
+    138
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    110,
+    55,
+    0
+   ],
+   "t": 2,
+   "align": "center"
   }
  ]
 }

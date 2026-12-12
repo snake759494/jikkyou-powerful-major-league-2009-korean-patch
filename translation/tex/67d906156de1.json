@@ -2,94 +2,201 @@
  "hash": "67d906156de1",
  "items": [
   {
+   "mode": "exact",
    "box": [
-    16,
-    35,
-    125,
-    61
+    20,
+    33,
+    124,
+    62
    ],
+   "background_index": 105,
    "ko": "라디오 왕국",
-   "weight": "heavy"
-  },
-  {
-   "box": [
-    131,
-    31,
-    190,
-    45
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "운동화의",
-   "weight": "xbold"
+   "outline": [
+    110,
+    10,
+    10
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    131,
-    46,
-    204,
+    128,
+    30,
+    206,
+    62
+   ],
+   "background_index": 33,
+   "ko": "운동화의\n터벅터벅 상회",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    50,
+    60,
     60
    ],
-   "ko": "터벅터벅 상회",
-   "weight": "xbold"
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    9,
-    98,
-    119,
+    8,
+    97,
+    120,
     115
    ],
+   "background_index": 207,
    "ko": "쥐라기 미술관",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    70,
+    60,
+    50
+   ],
+   "outline": [
+    245,
+    234,
+    99
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    7,
-    147,
-    56,
-    163
+    6,
+    145,
+    58,
+    165
    ],
+   "background_index": 88,
    "ko": "붉은 산맥",
-   "weight": "xbold"
+   "weight": "heavy",
+   "fill": [
+    250,
+    220,
+    200
+   ],
+   "outline": [
+    90,
+    40,
+    20
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    6,
-    197,
-    59,
-    211
+    5,
+    195,
+    61,
+    213
    ],
+   "background_index": 143,
    "ko": "보름달산의",
-   "weight": "xbold"
-  },
-  {
-   "box": [
-    6,
-    238,
-    59,
-    252
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
    ],
-   "ko": "천연수",
-   "weight": "xbold"
+   "outline": [
+    20,
+    50,
+    120
+   ],
+   "t": 1,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    74,
-    228,
-    116,
+    5,
+    235,
+    61,
+    254
+   ],
+   "background_index": 143,
+   "ko": "천연수",
+   "weight": "heavy",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    50,
+    120
+   ],
+   "t": 1,
+   "align": "center"
+  },
+  {
+   "mode": "exact",
+   "box": [
+    72,
+    225,
+    119,
+    251
+   ],
+   "background_index": 31,
+   "ko": "피시\n엠퍼러",
+   "weight": "heavy",
+   "fill": [
+    10,
+    10,
+    10
+   ],
+   "outline": [
+    238,
+    238,
     238
    ],
-   "ko": "피시",
-   "weight": "xbold"
+   "t": 0,
+   "align": "center"
   },
   {
+   "mode": "exact",
    "box": [
-    74,
-    238,
-    116,
-    248
+    139,
+    199,
+    185,
+    218
    ],
-   "ko": "엠퍼러",
-   "weight": "xbold"
+   "base_tile": [
+    139,
+    219,
+    185,
+    222
+   ],
+   "ko": "앱솔루트\n시큐리티",
+   "weight": "heavy",
+   "fill": [
+    60,
+    40,
+    40
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ],
+   "t": 1,
+   "align": "center"
   }
  ]
 }

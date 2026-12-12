@@ -1,1 +1,1 @@
-{"hash": "2c8dbd5cbe63", "items": [{"box": [70, 3, 147, 29], "ko": "나고야", "weight": "heavy"}]}
+{"hash":"2c8dbd5cbe63","items":[{"mode":"exact","box":[70,1,145,30],"background_index":0,"text_box":[70,3,145,26],"ko":"나고야","weight":"heavy","fill":[40,140,40],"outline":[255,255,255],"t":2,"pad":1}]}

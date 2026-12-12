@@ -4,52 +4,162 @@
   {
    "box": [
     2,
-    2,
-    60,
-    21
+    1,
+    62,
+    23
    ],
    "ko": "A타입",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    3,
+    2,
+    60,
+    22
+   ],
+   "gh": 15,
+   "t": 2,
+   "pad": 0,
+   "align": "left",
+   "fill": [
+    30,
+    60,
+    160
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ]
   },
   {
    "box": [
     65,
-    2,
-    131,
-    21
+    1,
+    133,
+    23
    ],
    "ko": "라인 있음",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    66,
+    2,
+    131,
+    22
+   ],
+   "gh": 15,
+   "t": 2,
+   "pad": 0,
+   "align": "center",
+   "fill": [
+    30,
+    60,
+    160
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ]
   },
   {
    "box": [
     143,
-    2,
-    202,
-    21
+    1,
+    204,
+    23
    ],
    "ko": "C타입",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    144,
+    2,
+    202,
+    22
+   ],
+   "gh": 15,
+   "t": 2,
+   "pad": 0,
+   "align": "left",
+   "fill": [
+    30,
+    60,
+    160
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ]
   },
   {
    "box": [
     1,
-    28,
-    60,
-    47
+    27,
+    62,
+    49
    ],
    "ko": "B타입",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    2,
+    28,
+    60,
+    48
+   ],
+   "gh": 15,
+   "t": 2,
+   "pad": 0,
+   "align": "left",
+   "fill": [
+    30,
+    60,
+    160
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ]
   },
   {
    "box": [
     65,
-    28,
-    131,
-    47
+    27,
+    133,
+    49
    ],
    "ko": "라인 없음",
-   "weight": "heavy"
+   "weight": "heavy",
+   "mode": "exact",
+   "background_index": 0,
+   "text_box": [
+    66,
+    28,
+    131,
+    48
+   ],
+   "gh": 15,
+   "t": 2,
+   "pad": 0,
+   "align": "center",
+   "fill": [
+    30,
+    60,
+    160
+   ],
+   "outline": [
+    255,
+    255,
+    255
+   ]
   }
  ]
 }

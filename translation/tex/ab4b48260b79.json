@@ -2,94 +2,283 @@
  "hash": "ab4b48260b79",
  "items": [
   {
+   "mode": "exact",
+   "background_index": 5,
    "box": [
-    2,
     1,
-    23,
+    1,
+    25,
+    23
+   ],
+   "text_box": [
+    2,
+    2,
+    24,
     22
    ],
    "ko": "유",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    130
+   ],
+   "t": 2,
+   "gh": 18
   },
   {
+   "mode": "exact",
+   "background_index": 5,
    "box": [
-    27,
+    26,
     1,
-    46,
+    50,
+    23
+   ],
+   "text_box": [
+    27,
+    2,
+    49,
     22
    ],
    "ko": "중",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    130
+   ],
+   "t": 2,
+   "gh": 18
   },
   {
+   "mode": "exact",
+   "background_index": 5,
    "box": [
-    52,
+    51,
     1,
-    72,
+    75,
+    23
+   ],
+   "text_box": [
+    52,
+    2,
+    74,
     22
    ],
    "ko": "포",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    130
+   ],
+   "t": 2,
+   "gh": 18
   },
   {
+   "mode": "exact",
+   "background_index": 5,
    "box": [
-    77,
+    76,
     1,
-    96,
+    100,
+    23
+   ],
+   "text_box": [
+    77,
+    2,
+    99,
     22
    ],
    "ko": "투",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    130
+   ],
+   "t": 2,
+   "gh": 18
   },
   {
+   "mode": "exact",
+   "background_index": 5,
    "box": [
+    1,
+    23,
+    25,
+    45
+   ],
+   "text_box": [
     2,
-    23,
-    23,
+    24,
+    24,
     44
    ],
    "ko": "일",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    130
+   ],
+   "t": 2,
+   "gh": 18
   },
   {
+   "mode": "exact",
+   "background_index": 5,
    "box": [
     26,
     23,
-    47,
+    50,
+    45
+   ],
+   "text_box": [
+    27,
+    24,
+    49,
     44
    ],
    "ko": "이",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    130
+   ],
+   "t": 2,
+   "gh": 18
   },
   {
+   "mode": "exact",
+   "background_index": 5,
    "box": [
-    52,
+    51,
     23,
-    72,
+    75,
+    45
+   ],
+   "text_box": [
+    52,
+    24,
+    74,
     44
    ],
    "ko": "삼",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    130
+   ],
+   "t": 2,
+   "gh": 18
   },
   {
+   "mode": "exact",
+   "background_index": 5,
    "box": [
-    77,
+    76,
     23,
+    100,
+    45
+   ],
+   "text_box": [
+    77,
+    24,
     99,
     44
    ],
    "ko": "우",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    130
+   ],
+   "t": 2,
+   "gh": 18
   },
   {
+   "mode": "exact",
+   "background_index": 5,
    "box": [
-    103,
+    101,
     23,
+    125,
+    45
+   ],
+   "text_box": [
+    102,
+    24,
     124,
     44
    ],
    "ko": "좌",
-   "weight": "heavy"
+   "weight": "heavy",
+   "align": "center",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "outline": [
+    20,
+    20,
+    130
+   ],
+   "t": 2,
+   "gh": 18
   }
  ]
 }
